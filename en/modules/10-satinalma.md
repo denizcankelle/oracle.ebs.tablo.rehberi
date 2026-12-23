@@ -239,7 +239,7 @@ Purchase order and agreement headers
 | `SHIP_TO_LOCATION_ID` | NUMBER |  | Ship to location |
 | `BILL_TO_LOCATION_ID` | NUMBER |  | Bill-to location |
 | `DOCUMENT_CREATION_METHOD` | VARCHAR2 |  | Document creation method |
-| `TERMS_ID` | NUMBER |  | Terms |
+| `TERMS_ID` | NUMBER |  | Payment terms (payables) |
 | `BLANKET_TOTAL_AMOUNT` | NUMBER |  | Blanket total amount |
 | `CLM_DOCUMENT_NUMBER` | VARCHAR2 |  | CLM document number |
 | `END_DATE` | DATE |  | End date |

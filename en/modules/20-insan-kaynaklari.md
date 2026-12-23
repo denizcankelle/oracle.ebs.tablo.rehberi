@@ -362,7 +362,7 @@ Absence records
 | `ABSENCE_DAYS` | NUMBER |  | Absence days |
 | `ABSENCE_HOURS` | NUMBER |  | Absence hours |
 | `ABS_ATTENDANCE_REASON_ID` | NUMBER |  | Absence attendance reason |
-| `AUTHORISING_PERSON_ID` | NUMBER |  | Authorising person |
+| `AUTHORISING_PERSON_ID` | NUMBER |  | Authorizing person |
 | `DATE_END` | DATE |  | End date (record) |
 | `DATE_NOTIFICATION` | DATE |  | Date notification |
 | `DATE_PROJECTED_END` | DATE |  | Date projected end |

@@ -1,10 +1,10 @@
--- Unpaid supplier invoices and their instalments
+-- Unpaid supplier invoices and their installments
 -- Amounts are in the invoice currency. Cancelled invoices are left out.
 WITH p AS (
     SELECT 204 AS org_id, TRUNC(SYSDATE) AS as_of FROM dual
 )
 SELECT s.segment1 AS supplier_no, s.vendor_name AS supplier, i.invoice_num AS invoice_no,
-       i.invoice_date AS invoice_date, ps.payment_num AS instalment, ps.due_date AS due_date,
+       i.invoice_date AS invoice_date, ps.payment_num AS installment, ps.due_date AS due_date,
        p.as_of - TRUNC(ps.due_date) AS days_overdue,
        ps.amount_remaining AS remaining, i.invoice_currency_code AS currency, ps.hold_flag AS payment_hold
 FROM p

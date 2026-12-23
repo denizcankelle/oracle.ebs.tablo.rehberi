@@ -26,7 +26,7 @@
 | [`BOM_OPERATION_SEQUENCES`](#bom_operation_sequences) | Operations of a routing |
 | [`BOM_OPERATION_RESOURCES`](#bom_operation_resources) | Resources of a routing operation |
 | [`BOM_STANDARD_OPERATIONS`](#bom_standard_operations) | Standard operations |
-| [`BOM_RESOURCES`](#bom_resources) | Resources (machines, labour) |
+| [`BOM_RESOURCES`](#bom_resources) | Resources (machines, labor) |
 | [`BOM_DEPARTMENTS`](#bom_departments) | Production departments |
 | [`BOM_DEPARTMENT_RESOURCES`](#bom_department_resources) | Resources of a department |
 | [`BOM_CALENDAR_DATES`](#bom_calendar_dates) | Dates of the workday calendar |
@@ -218,7 +218,7 @@ Resources of an operation
 |---|---|---|---|
 | `ORGANIZATION_ID` | NUMBER |  | Organization |
 | `WIP_ENTITY_ID` | NUMBER |  | Job (work order) |
-| `RESOURCE_ID` | NUMBER |  | Resource (person, machine or labour) |
+| `RESOURCE_ID` | NUMBER |  | Resource (person, machine or labor) |
 | `RESOURCE_SEQ_NUM` | NUMBER |  | Resource sequence number |
 | `OPERATION_SEQ_NUM` | NUMBER |  | Operation sequence number |
 | `APPLIED_RESOURCE_UNITS` | NUMBER |  | Applied resource units |
@@ -260,7 +260,7 @@ Resource and cost transactions
 | `PO_HEADER_ID` | NUMBER |  | Purchase order header |
 | `PRIMARY_QUANTITY` | NUMBER |  | Quantity (primary unit) |
 | `RCV_TRANSACTION_ID` | NUMBER |  | Receiving transaction |
-| `RESOURCE_ID` | NUMBER |  | Resource (person, machine or labour) |
+| `RESOURCE_ID` | NUMBER |  | Resource (person, machine or labor) |
 | `STANDARD_RATE_FLAG` | VARCHAR2 |  | Standard rate flag |
 | `ACTUAL_RESOURCE_RATE` | NUMBER |  | Actual resource rate |
 | `ACCT_PERIOD_ID` | NUMBER |  | Account period |
@@ -684,7 +684,7 @@ Resources of a routing operation
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `BASIS_TYPE` | VARCHAR2 |  | Basis type (item, lot) |
-| `RESOURCE_ID` | NUMBER |  | Resource (person, machine or labour) |
+| `RESOURCE_ID` | NUMBER |  | Resource (person, machine or labor) |
 | `RESOURCE_SEQ_NUM` | NUMBER |  | Resource sequence number |
 | `USAGE_RATE_OR_AMOUNT` | NUMBER |  | Usage rate or amount |
 | `ACTIVITY_ID` | NUMBER |  | Activity |
@@ -720,7 +720,7 @@ Standard operations
 
 ## BOM_RESOURCES
 
-Resources (machines, labour)
+Resources (machines, labor)
 
 > Fields seen in queries, without a description: `RATE_VARIANCE_ACCOUNT`
 
@@ -730,7 +730,7 @@ Resources (machines, labour)
 
 | Field | Type | Length | Description |
 |---|---|---|---|
-| `RESOURCE_ID` | NUMBER |  | Resource (person, machine or labour) |
+| `RESOURCE_ID` | NUMBER |  | Resource (person, machine or labor) |
 | `RESOURCE_CODE` | VARCHAR2 |  | Resource code |
 | `UNIT_OF_MEASURE` | VARCHAR2 |  | Unit of measure |
 | `COST_ELEMENT_ID` | NUMBER |  | Cost element |
@@ -780,7 +780,7 @@ Resources of a department
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `DEPARTMENT_ID` | NUMBER |  | Department |
-| `RESOURCE_ID` | NUMBER |  | Resource (person, machine or labour) |
+| `RESOURCE_ID` | NUMBER |  | Resource (person, machine or labor) |
 | `AVAILABLE_24_HOURS_FLAG` | VARCHAR2 |  | Is it available 24 hours? |
 | `CAPACITY_UNITS` | NUMBER |  | Number of capacity units * |
 

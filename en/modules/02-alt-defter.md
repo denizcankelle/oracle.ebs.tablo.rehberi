@@ -103,7 +103,7 @@ Subledger journal entry headers
 | `COMPLETED_DATE` | DATE |  | Completed date |
 | `GROUP_ID` | NUMBER |  | Group |
 | `REQUEST_ID` | NUMBER |  | Request |
-| `UPG_BATCH_ID` | NUMBER |  | Upg batch |
+| `UPG_BATCH_ID` | NUMBER |  | Upgrade batch |
 | `CLOSE_ACCT_SEQ_VALUE` | VARCHAR2 |  | Close sequence value |
 | `DOC_SEQUENCE_ID` | NUMBER |  | Document sequence |
 | `PROGRAM_UPDATE_DATE` | DATE |  | Program update date |

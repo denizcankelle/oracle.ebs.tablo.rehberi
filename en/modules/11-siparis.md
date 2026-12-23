@@ -54,7 +54,7 @@ Sales order headers
 | `SHIP_FROM_ORG_ID` | NUMBER |  | Ship-from organization |
 | `SHIP_TO_ORG_ID` | NUMBER |  | Ship-to site (customer) |
 | `FLOW_STATUS_CODE` | VARCHAR2 |  | Order status (ENTERED, BOOKED, CLOSED, CANCELLED) |
-| `SALESREP_ID` | NUMBER |  | Salesrep |
+| `SALESREP_ID` | NUMBER |  | Salesperson |
 | `ORIG_SYS_DOCUMENT_REF` | VARCHAR2 |  | Original system document reference |
 | `PRICE_LIST_ID` | NUMBER |  | Price list |
 | `SOURCE_DOCUMENT_ID` | NUMBER |  | Source document |
@@ -139,7 +139,7 @@ Sales order lines
 | `CUST_PO_NUMBER` | VARCHAR2 |  | Customer purchase order number |
 | `ITEM_TYPE_CODE` | VARCHAR2 |  | Line type (standard, kit) |
 | `OPEN_FLAG` | VARCHAR2 |  | Open flag |
-| `SALESREP_ID` | NUMBER |  | Salesrep |
+| `SALESREP_ID` | NUMBER |  | Salesperson |
 | `SCHEDULE_ARRIVAL_DATE` | DATE |  | Schedule arrival date |
 | `SHIP_SET_ID` | NUMBER |  | Ship set |
 | `TAX_VALUE` | NUMBER |  | Taxable value |
@@ -503,11 +503,11 @@ Salespeople
 
 | Field | Type | Length | Description |
 |---|---|---|---|
-| `SALESREP_ID` | NUMBER |  | Salesrep |
+| `SALESREP_ID` | NUMBER |  | Salesperson |
 | `ORG_ID` | NUMBER |  | Operating unit (org_id) |
 | `RESOURCE_ID` | NUMBER |  | Resource person (CRM) |
 | `NAME` | VARCHAR2 |  | Name |
-| `SALESREP_NUMBER` | VARCHAR2 |  | Salesrep number |
+| `SALESREP_NUMBER` | VARCHAR2 |  | Salesperson number |
 | `END_DATE_ACTIVE` | DATE |  | End date active |
 | `GL_ID_REC` | NUMBER |  | Receivable account |
 | `GL_ID_REV` | NUMBER |  | Revenue account |

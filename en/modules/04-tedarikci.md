@@ -40,7 +40,7 @@ Suppliers (release 12 and later)
 | `NUM_1099` | VARCHAR2 |  | Taxpayer ID (1099) |
 | `PAYMENT_CURRENCY_CODE` | VARCHAR2 |  | Payment currency |
 | `ENABLED_FLAG` | VARCHAR2 |  | Enabled flag |
-| `TERMS_ID` | NUMBER |  | Terms |
+| `TERMS_ID` | NUMBER |  | Payment terms (payables) |
 | `VENDOR_NAME_ALT` | VARCHAR2 |  | Vendor name (alternate) |
 | `EMPLOYEE_ID` | NUMBER |  | Employee |
 | `PAY_DATE_BASIS_LOOKUP_CODE` | VARCHAR2 |  | Pay date basis |
@@ -116,7 +116,7 @@ Supplier sites
 | `VENDOR_SITE_CODE_ALT` | VARCHAR2 |  | Vendor site code (alternate) |
 | `PAY_GROUP_LOOKUP_CODE` | VARCHAR2 |  | Payment group |
 | `RFQ_ONLY_SITE_FLAG` | VARCHAR2 |  | RFQ only site flag |
-| `TERMS_ID` | NUMBER |  | Terms |
+| `TERMS_ID` | NUMBER |  | Payment terms (payables) |
 | `ACCTS_PAY_CODE_COMBINATION_ID` | NUMBER |  | Payables liability account |
 | `HOLD_ALL_PAYMENTS_FLAG` | VARCHAR2 |  | Hold all payments flag |
 | `PREPAY_CODE_COMBINATION_ID` | NUMBER |  | Prepayment account |
@@ -217,7 +217,7 @@ Suppliers of release 11i (a view in release 12)
 | `NUM_1099` | VARCHAR2 |  | Taxpayer ID (1099) |
 | `PARENT_VENDOR_ID` | NUMBER |  | Parent vendor |
 | `PARTY_ID` | NUMBER |  | Party |
-| `TERMS_ID` | NUMBER |  | Terms |
+| `TERMS_ID` | NUMBER |  | Payment terms (payables) |
 | `TYPE_1099` | VARCHAR2 |  | Tax reporting type (1099) |
 | `VAT_CODE` | VARCHAR2 |  | Tax code (11i) |
 | `VAT_REGISTRATION_NUM` | VARCHAR2 |  | VAT registration number |
