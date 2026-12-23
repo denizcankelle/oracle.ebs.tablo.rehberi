@@ -7,7 +7,7 @@
 | [`CST_ITEM_COSTS`](#cst_item_costs) | Item costs |
 | [`CST_ITEM_COST_DETAILS`](#cst_item_cost_details) | Components of item costs |
 | [`CST_COST_TYPES`](#cst_cost_types) | Cost types |
-| [`CST_COST_ELEMENTS`](#cst_cost_elements) | Cost elements (material, labour) |
+| [`CST_COST_ELEMENTS`](#cst_cost_elements) | Cost elements (material, labor) |
 | [`CST_COST_GROUPS`](#cst_cost_groups) | Cost groups |
 | [`CST_COST_UPDATES`](#cst_cost_updates) | Standard cost updates |
 | [`CST_ELEMENTAL_COSTS`](#cst_elemental_costs) | Current cost by element |
@@ -72,7 +72,7 @@ Components of item costs
 | `COST_TYPE_ID` | NUMBER |  | Cost type |
 | `INVENTORY_ITEM_ID` | NUMBER |  | Inventory item ID |
 | `ITEM_COST` | NUMBER |  | Item cost |
-| `RESOURCE_ID` | NUMBER |  | Resource (person, machine or labour) |
+| `RESOURCE_ID` | NUMBER |  | Resource (person, machine or labor) |
 | `COST_ELEMENT_ID` | NUMBER |  | Cost element (1 material, 2 material overhead, 3 resource, 4 outside processing, 5 overhead) |
 | `ROLLUP_SOURCE_TYPE` | VARCHAR2 |  | Rollup source type |
 | `BASIS_TYPE` | VARCHAR2 |  | Basis type (item, lot) |
@@ -123,7 +123,7 @@ Cost types
 
 ## CST_COST_ELEMENTS
 
-Cost elements (material, labour)
+Cost elements (material, labor)
 
 **Primary key:** `COST_ELEMENT_ID`
 
@@ -288,7 +288,7 @@ Resource costs
 |---|---|---|---|
 | `RESOURCE_RATE` | NUMBER |  | Resource rate |
 | `COST_TYPE_ID` | NUMBER |  | Cost type |
-| `RESOURCE_ID` | NUMBER |  | Resource (person, machine or labour) |
+| `RESOURCE_ID` | NUMBER |  | Resource (person, machine or labor) |
 | `ORGANIZATION_ID` | NUMBER |  | Organization |
 
 **Related tables**
@@ -343,7 +343,7 @@ Accounting entries of WIP transactions
 | `REFERENCE_ACCOUNT` | NUMBER |  | Offset account |
 | `TRANSACTION_DATE` | DATE |  | Transaction date |
 | `RATE_OR_AMOUNT` | VARCHAR2 |  | Rate or amount |
-| `RESOURCE_ID` | NUMBER |  | Resource (person, machine or labour) |
+| `RESOURCE_ID` | NUMBER |  | Resource (person, machine or labor) |
 | `BASIS_TYPE` | VARCHAR2 |  | Basis type (item, lot) |
 | `CURRENCY_CODE` | VARCHAR2 |  | Currency |
 | `CURRENCY_CONVERSION_RATE` | NUMBER |  | Currency conversion rate |

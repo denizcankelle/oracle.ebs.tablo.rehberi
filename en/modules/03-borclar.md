@@ -7,7 +7,7 @@
 | [`AP_INVOICES_ALL`](#ap_invoices_all) | Supplier invoice headers |
 | [`AP_INVOICE_LINES_ALL`](#ap_invoice_lines_all) | Supplier invoice lines (release 12 and later) |
 | [`AP_INVOICE_DISTRIBUTIONS_ALL`](#ap_invoice_distributions_all) | Invoice accounting distributions |
-| [`AP_PAYMENT_SCHEDULES_ALL`](#ap_payment_schedules_all) | Invoice instalments and due dates |
+| [`AP_PAYMENT_SCHEDULES_ALL`](#ap_payment_schedules_all) | Invoice installments and due dates |
 | [`AP_INVOICE_PAYMENTS_ALL`](#ap_invoice_payments_all) | Payments applied to invoices |
 | [`AP_CHECKS_ALL`](#ap_checks_all) | Payments (checks, wires, EFT) |
 | [`AP_HOLDS_ALL`](#ap_holds_all) | Invoice holds |
@@ -67,8 +67,8 @@ Supplier invoice headers
 | `AMOUNT_PAID` | NUMBER |  | Amount paid |
 | `PAYMENT_CURRENCY_CODE` | VARCHAR2 |  | Payment currency |
 | `ACCTS_PAY_CODE_COMBINATION_ID` | NUMBER |  | Payables liability account |
-| `TERMS_ID` | NUMBER |  | Terms |
-| `WFAPPROVAL_STATUS` | VARCHAR2 |  | Wfapproval status |
+| `TERMS_ID` | NUMBER |  | Payment terms (payables) |
+| `WFAPPROVAL_STATUS` | VARCHAR2 |  | Workflow approval status |
 | `SOURCE` | VARCHAR2 |  | Source |
 | `TERMS_DATE` | DATE |  | Terms date (start of the due date) |
 | `VALIDATION_REQUEST_ID` | NUMBER |  | Validation request |
@@ -251,7 +251,7 @@ Invoice accounting distributions
 
 ## AP_PAYMENT_SCHEDULES_ALL
 
-Invoice instalments and due dates
+Invoice installments and due dates
 
 > Fields seen in queries, without a description: `PAYMENT_METHOD_LOOKUP_CODE`
 
@@ -262,7 +262,7 @@ Invoice instalments and due dates
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `INVOICE_ID` | NUMBER |  | Invoice |
-| `PAYMENT_NUM` | NUMBER |  | Instalment number |
+| `PAYMENT_NUM` | NUMBER |  | Installment number |
 | `DUE_DATE` | DATE |  | Due date |
 | `AMOUNT_REMAINING` | NUMBER |  | Amount remaining |
 | `HOLD_FLAG` | VARCHAR2 |  | Hold flag |
@@ -312,7 +312,7 @@ Payments applied to invoices
 | `INVOICE_ID` | NUMBER |  | Invoice |
 | `AMOUNT` | NUMBER |  | Amount |
 | `ACCOUNTING_DATE` | DATE |  | Accounting date |
-| `PAYMENT_NUM` | NUMBER |  | Instalment number |
+| `PAYMENT_NUM` | NUMBER |  | Installment number |
 | `ORG_ID` | NUMBER |  | Operating unit (org_id) |
 | `DISCOUNT_TAKEN` | NUMBER |  | Discount taken |
 | `SET_OF_BOOKS_ID` | NUMBER |  | Set of books (11i) |
@@ -486,7 +486,7 @@ Payment terms
 
 | Field | Type | Length | Description |
 |---|---|---|---|
-| `TERM_ID` | NUMBER |  | Term |
+| `TERM_ID` | NUMBER |  | Payment terms ID |
 | `LANGUAGE` | VARCHAR2 |  | Language * |
 | `NAME` | VARCHAR2 |  | Name |
 | `DESCRIPTION` | VARCHAR2 |  | Description |
@@ -509,7 +509,7 @@ Payment term lines
 
 | Field | Type | Length | Description |
 |---|---|---|---|
-| `TERM_ID` | NUMBER |  | Term |
+| `TERM_ID` | NUMBER |  | Payment terms ID |
 | `DUE_DAYS` | NUMBER |  | Due days |
 | `DUE_PERCENT` | NUMBER |  | Due percent |
 | `CREATED_BY` | NUMBER |  | Created by |
@@ -788,7 +788,7 @@ Invoices selected for payment
 | `CHECKRUN_NAME` | VARCHAR2 |  | Payment batch name * |
 | `INVOICE_ID` | NUMBER |  | Invoice * |
 | `INVOICE_NUM` | VARCHAR2 |  | Invoice number * |
-| `PAYMENT_NUM` | NUMBER |  | Instalment number * |
+| `PAYMENT_NUM` | NUMBER |  | Installment number * |
 | `VENDOR_ID` | NUMBER |  | Vendor * |
 | `VENDOR_SITE_ID` | NUMBER |  | Vendor site * |
 | `PAYMENT_AMOUNT` | NUMBER |  | Payment amount * |

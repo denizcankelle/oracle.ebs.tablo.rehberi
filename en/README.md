@@ -55,7 +55,7 @@ Search across all programs and table equivalents: [ERP Table Guide](https://deni
 - **Types are estimates:** the sources had no type information, so types were derived from naming rules (`_ID` is a number, `_DATE` a date). Lengths are not given.
 - **Field lists are not complete:** the fields used in queries were taken. `ATTRIBUTE`, `GLOBAL_ATTRIBUTE` and most `SEGMENT` columns are not listed.
 - **Not included:** EBS has tens of thousands of tables; the most used ones were selected. Country-specific tables and modules such as CRM, training and benefits are missing.
-- "Ledger currency" is Oracle's functional currency, "instalment" is a payment schedule row, and "job" is a discrete WIP job unless the page is about human resources.
+- "Ledger currency" is Oracle's functional currency, "installment" is a payment schedule row, and "job" is a discrete WIP job unless the page is about human resources.
 - The sample queries are for Oracle Database and only read data.
 
 ## How it was prepared

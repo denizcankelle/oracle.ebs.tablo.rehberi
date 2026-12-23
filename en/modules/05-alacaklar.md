@@ -18,7 +18,7 @@
 | [`RA_INTERFACE_LINES_ALL`](#ra_interface_lines_all) | Invoice import lines (AutoInvoice) |
 | [`RA_INTERFACE_DISTRIBUTIONS_ALL`](#ra_interface_distributions_all) | Invoice import distributions |
 | [`RA_INTERFACE_ERRORS_ALL`](#ra_interface_errors_all) | Invoice import errors |
-| [`AR_PAYMENT_SCHEDULES_ALL`](#ar_payment_schedules_all) | Receivable instalments, due dates and remaining amount |
+| [`AR_PAYMENT_SCHEDULES_ALL`](#ar_payment_schedules_all) | Receivable installments, due dates and remaining amount |
 | [`AR_CASH_RECEIPTS_ALL`](#ar_cash_receipts_all) | Receipts |
 | [`AR_CASH_RECEIPT_HISTORY_ALL`](#ar_cash_receipt_history_all) | Receipt history |
 | [`AR_RECEIVABLE_APPLICATIONS_ALL`](#ar_receivable_applications_all) | Applications of receipts and credit memos |
@@ -66,13 +66,13 @@ Customer invoice and memo headers
 | `BATCH_SOURCE_ID` | NUMBER |  | Batch source |
 | `DOC_SEQUENCE_VALUE` | NUMBER |  | Document sequence number |
 | `INVOICE_CURRENCY_CODE` | VARCHAR2 |  | Invoice currency |
-| `PRIMARY_SALESREP_ID` | NUMBER |  | Primary salesrep |
+| `PRIMARY_SALESREP_ID` | NUMBER |  | Primary salesperson |
 | `PURCHASE_ORDER` | VARCHAR2 |  | Customer order number on the invoice |
 | `INTERFACE_HEADER_CONTEXT` | VARCHAR2 |  | Interface header context |
 | `SHIP_TO_CUSTOMER_ID` | NUMBER |  | Ship to customer |
 | `INVOICING_RULE_ID` | NUMBER |  | Invoicing rule |
 | `SHIP_TO_SITE_USE_ID` | NUMBER |  | Ship to site use |
-| `TERM_ID` | NUMBER |  | Term |
+| `TERM_ID` | NUMBER |  | Payment terms ID |
 | `PREVIOUS_CUSTOMER_TRX_ID` | NUMBER |  | Invoice credited by the memo |
 | `CT_REFERENCE` | VARCHAR2 |  | Invoice reference |
 | `STATUS_TRX` | VARCHAR2 |  | Transaction status (invoice) |
@@ -222,7 +222,7 @@ Salespeople credited on invoice lines
 | `CUST_TRX_LINE_SALESREP_ID` | NUMBER |  | Sales credit record * |
 | `CUSTOMER_TRX_ID` | NUMBER |  | Invoice (transaction) ID * |
 | `CUSTOMER_TRX_LINE_ID` | NUMBER |  | Invoice line ID * |
-| `SALESREP_ID` | NUMBER |  | Salesrep * |
+| `SALESREP_ID` | NUMBER |  | Salesperson * |
 | `REVENUE_AMOUNT_SPLIT` | NUMBER |  | Revenue credited to the salesperson * |
 | `REVENUE_PERCENT_SPLIT` | NUMBER |  | Revenue percentage credited to the salesperson * |
 | `ORG_ID` | NUMBER |  | Operating unit (org_id) * |
@@ -334,7 +334,7 @@ Customer payment terms
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `NAME` | VARCHAR2 |  | Name |
-| `TERM_ID` | NUMBER |  | Term |
+| `TERM_ID` | NUMBER |  | Payment terms ID |
 | `DESCRIPTION` | VARCHAR2 |  | Description |
 | `LANGUAGE` | VARCHAR2 |  | Language |
 
@@ -354,10 +354,10 @@ Base record of customer payment terms
 
 | Field | Type | Length | Description |
 |---|---|---|---|
-| `TERM_ID` | NUMBER |  | Term |
+| `TERM_ID` | NUMBER |  | Payment terms ID |
 | `BASE_AMOUNT` | NUMBER |  | Amount (ledger currency) |
 | `CREDIT_CHECK_FLAG` | VARCHAR2 |  | Is credit checked? |
-| `FIRST_INSTALLMENT_CODE` | VARCHAR2 |  | How tax and freight are split over instalments |
+| `FIRST_INSTALLMENT_CODE` | VARCHAR2 |  | How tax and freight are split over installments |
 | `PREPAYMENT_FLAG` | VARCHAR2 |  | Is it a prepayment? |
 | `PRINTING_LEAD_DAYS` | NUMBER |  | Printing lead days |
 | `BILLING_CYCLE_ID` | NUMBER |  | Billing cycle * |
@@ -380,9 +380,9 @@ Lines of a customer payment term
 | `DUE_DAYS` | NUMBER |  | Due days * |
 | `DUE_DAY_OF_MONTH` | NUMBER |  | Due day of the month * |
 | `DUE_MONTHS_FORWARD` | NUMBER |  | Months ahead for the due date * |
-| `RELATIVE_AMOUNT` | NUMBER |  | Relative amount of the instalment * |
+| `RELATIVE_AMOUNT` | NUMBER |  | Relative amount of the installment * |
 | `SEQUENCE_NUM` | NUMBER |  | Sequence number * |
-| `TERM_ID` | NUMBER |  | Term * |
+| `TERM_ID` | NUMBER |  | Payment terms ID * |
 
 **Related tables**
 
@@ -495,7 +495,7 @@ Invoice import errors
 
 ## AR_PAYMENT_SCHEDULES_ALL
 
-Receivable instalments, due dates and remaining amount
+Receivable installments, due dates and remaining amount
 
 > Holds all operating units together: filter on `ORG_ID`.
 
@@ -507,7 +507,7 @@ Receivable instalments, due dates and remaining amount
 
 | Field | Type | Length | Description |
 |---|---|---|---|
-| `PAYMENT_SCHEDULE_ID` | NUMBER |  | Instalment record |
+| `PAYMENT_SCHEDULE_ID` | NUMBER |  | Installment record |
 | `CUSTOMER_TRX_ID` | NUMBER |  | Invoice (transaction) ID |
 | `AMOUNT_DUE_ORIGINAL` | NUMBER |  | Original amount |
 | `GL_DATE` | DATE |  | Accounting (GL) date |
@@ -530,7 +530,7 @@ Receivable instalments, due dates and remaining amount
 | `ACCTD_AMOUNT_DUE_REMAINING` | NUMBER |  | Remaining amount (ledger currency) |
 | `ACTUAL_DATE_CLOSED` | DATE |  | Actual date closed |
 | `EXCHANGE_RATE` | NUMBER |  | Exchange rate |
-| `TERM_ID` | NUMBER |  | Term |
+| `TERM_ID` | NUMBER |  | Payment terms ID |
 | `AMOUNT_ADJUSTED` | NUMBER |  | Amount adjusted |
 | `CONS_INV_ID` | NUMBER |  | Consolidated invoice |
 | `TAX_ORIGINAL` | NUMBER |  | Tax original |
@@ -673,7 +673,7 @@ Applications of receipts and credit memos
 | `CUSTOMER_TRX_ID` | NUMBER |  | Invoice (transaction) ID |
 | `ORG_ID` | NUMBER |  | Operating unit (org_id) |
 | `APPLICATION_TYPE` | VARCHAR2 |  | Application type (cash, credit memo) |
-| `PAYMENT_SCHEDULE_ID` | NUMBER |  | Instalment record |
+| `PAYMENT_SCHEDULE_ID` | NUMBER |  | Installment record |
 | `CODE_COMBINATION_ID` | NUMBER |  | Account combination ID |
 | `CONFIRMED_FLAG` | VARCHAR2 |  | Confirmed flag |
 | `ACCTD_AMOUNT_APPLIED_TO` | NUMBER |  | Applied amount (ledger currency) |
@@ -745,7 +745,7 @@ Receivable adjustments
 | `AMOUNT` | NUMBER |  | Amount |
 | `APPLY_DATE` | DATE |  | Apply date |
 | `GL_DATE` | DATE |  | Accounting (GL) date |
-| `PAYMENT_SCHEDULE_ID` | NUMBER |  | Instalment record |
+| `PAYMENT_SCHEDULE_ID` | NUMBER |  | Installment record |
 | `STATUS` | VARCHAR2 |  | Status |
 | `TYPE` | VARCHAR2 |  | Type |
 | `CREATED_BY` | NUMBER |  | Created by |
@@ -1106,9 +1106,9 @@ Salespeople (older view)
 |---|---|---|---|
 | `NAME` | VARCHAR2 |  | Name |
 | `ORG_ID` | NUMBER |  | Operating unit (org_id) |
-| `SALESREP_ID` | NUMBER |  | Salesrep |
+| `SALESREP_ID` | NUMBER |  | Salesperson |
 | `RESOURCE_ID` | NUMBER |  | Resource person (CRM) |
-| `SALESREP_NUMBER` | VARCHAR2 |  | Salesrep number * |
+| `SALESREP_NUMBER` | VARCHAR2 |  | Salesperson number * |
 | `STATUS` | VARCHAR2 |  | Status (A active, I inactive) * |
 
 **Related tables**

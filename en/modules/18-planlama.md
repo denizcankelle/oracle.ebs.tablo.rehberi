@@ -110,7 +110,7 @@ Source of a sourcing rule
 |---|---|---|---|
 | `SR_RECEIPT_ID` | NUMBER |  | Receiving organization record |
 | `SOURCE_ORGANIZATION_ID` | NUMBER |  | Source organization |
-| `SR_SOURCE_ID` | NUMBER |  | Sourcing source record * |
+| `SR_SOURCE_ID` | NUMBER |  | Sourcing rule source * |
 | `SOURCE_TYPE` | VARCHAR2 |  | Source type * |
 | `VENDOR_ID` | NUMBER |  | Vendor * |
 | `VENDOR_SITE_ID` | NUMBER |  | Vendor site * |

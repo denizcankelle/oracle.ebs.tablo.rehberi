@@ -250,7 +250,7 @@ Accounting entries of material transactions
 | `INVENTORY_ITEM_ID` | NUMBER |  | Inventory item ID |
 | `TRANSACTION_SOURCE_ID` | NUMBER |  | Transaction source |
 | `RATE_OR_AMOUNT` | VARCHAR2 |  | Rate or amount |
-| `RESOURCE_ID` | NUMBER |  | Resource (person, machine or labour) |
+| `RESOURCE_ID` | NUMBER |  | Resource (person, machine or labor) |
 | `BASIS_TYPE` | VARCHAR2 |  | Basis type (item, lot) |
 | `CURRENCY_CONVERSION_RATE` | NUMBER |  | Currency conversion rate |
 | `CREATION_DATE` | DATE |  | Creation date |

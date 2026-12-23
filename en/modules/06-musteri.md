@@ -164,7 +164,7 @@ Purposes of a customer site (bill-to, ship-to)
 | `PRIMARY_FLAG` | VARCHAR2 |  | Primary flag |
 | `GL_ID_REC` | NUMBER |  | Receivable account |
 | `PAYMENT_TERM_ID` | NUMBER |  | Payment term |
-| `PRIMARY_SALESREP_ID` | NUMBER |  | Primary salesrep |
+| `PRIMARY_SALESREP_ID` | NUMBER |  | Primary salesperson |
 | `TAX_CODE` | VARCHAR2 |  | Tax code |
 | `BILL_TO_SITE_USE_ID` | NUMBER |  | Bill-to site use |
 | `GL_ID_REV` | NUMBER |  | Revenue account |
