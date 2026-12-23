@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AP_SUPPLIERS tablosu: Tedarikçiler (12 ve sonrası) | Oracle EBS</title>
+<meta name="description" content="Oracle EBS AP_SUPPLIERS tablosu: Tedarikçiler (12 ve sonrası). 43 alanın Türkçe açıklaması ve tipi: VENDOR_ID, VENDOR_NAME, VAT_REGISTRATION_NUM, VENDOR_TYPE_LOOKUP_CODE, PARTY_ID, END_DATE_ACTIVE.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/AP_SUPPLIERS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/AP_SUPPLIERS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/AP_SUPPLIERS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Tablo Rehberi", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "AP_SUPPLIERS", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/AP_SUPPLIERS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Tablo Rehberi</a> / <a href="../tablolar.html#m3">Tedarikçi ve Ödeme Bilgileri</a></nav>
+<h1><code>AP_SUPPLIERS</code> tablosu</h1>
+<p>Tedarikçiler (12 ve sonrası). Oracle EBS veritabanında, Tedarikçi ve Ödeme Bilgileri modülünde yer alır.</p>
+<p class="not">Sorgularda görülen, açıklaması yazılmayan alanlar: <code>ALLOW_SUBSTITUTE_RECEIPTS_FLAG</code>, <code>ALLOW_UNORDERED_RECEIPTS_FLAG</code>, <code>DAYS_EARLY_RECEIPT_ALLOWED</code>, <code>DAYS_LATE_RECEIPT_ALLOWED</code>, <code>ENFORCE_SHIP_TO_LOCATION_CODE</code>, <code>EXCLUDE_FREIGHT_FROM_DISCOUNT</code>, <code>INVOICE_AMOUNT_LIMIT</code>, <code>MIN_ORDER_AMOUNT</code>, <code>ORGANIZATION_TYPE_LOOKUP_CODE</code>, <code>PRICE_TOLERANCE</code>, <code>PURCHASING_HOLD_REASON</code>, <code>QTY_RCV_EXCEPTION_CODE</code>, <code>QTY_RCV_TOLERANCE</code>, <code>RECEIPT_DAYS_EXCEPTION_CODE</code>, <code>SMALL_BUSINESS_FLAG</code>, <code>TAX_REPORTING_NAME</code>, <code>TCA_SYNC_NUM_1099</code>, <code>TCA_SYNC_VAT_REG_NUM</code>, <code>TCA_SYNC_VENDOR_NAME</code></p>
+<p>Birincil anahtar: <code>VENDOR_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>VENDOR_ID</code></td><td>Tedarikçi</td><td>NUMBER</td></tr>
+<tr><td><code>VENDOR_NAME</code></td><td>Tedarikçi adı</td><td>VARCHAR2</td></tr>
+<tr><td><code>VAT_REGISTRATION_NUM</code></td><td>Vergi kimlik numarası</td><td>VARCHAR2</td></tr>
+<tr><td><code>VENDOR_TYPE_LOOKUP_CODE</code></td><td>Tedarikçi türü</td><td>VARCHAR2</td></tr>
+<tr><td><code>PARTY_ID</code></td><td>Taraf</td><td>NUMBER</td></tr>
+<tr><td><code>END_DATE_ACTIVE</code></td><td>Etkinliğin bitiş tarihi</td><td>DATE</td></tr>
+<tr><td><code>NUM_1099</code></td><td>Vergi numarası (1099)</td><td>VARCHAR2</td></tr>
+<tr><td><code>PAYMENT_CURRENCY_CODE</code></td><td>Ödeme para birimi</td><td>VARCHAR2</td></tr>
+<tr><td><code>ENABLED_FLAG</code></td><td>Etkin işareti</td><td>VARCHAR2</td></tr>
+<tr><td><code>TERMS_ID</code></td><td>Ödeme koşulu (borçlar)</td><td>NUMBER</td></tr>
+<tr><td><code>VENDOR_NAME_ALT</code></td><td>Tedarikçinin diğer adı</td><td>VARCHAR2</td></tr>
+<tr><td><code>EMPLOYEE_ID</code></td><td>Çalışan</td><td>NUMBER</td></tr>
+<tr><td><code>PAY_DATE_BASIS_LOOKUP_CODE</code></td><td>Ödeme tarihi esası</td><td>VARCHAR2</td></tr>
+<tr><td><code>START_DATE_ACTIVE</code></td><td>Etkinliğin başlangıç tarihi</td><td>DATE</td></tr>
+<tr><td><code>TERMS_DATE_BASIS</code></td><td>Vade başlangıç esası</td><td>VARCHAR2</td></tr>
+<tr><td><code>ALLOW_AWT_FLAG</code></td><td>Stopaj uygulanabilir mi?</td><td>VARCHAR2</td></tr>
+<tr><td><code>FEDERAL_REPORTABLE_FLAG</code></td><td>Vergi idaresine bildirilir mi?</td><td>VARCHAR2</td></tr>
+<tr><td><code>INSPECTION_REQUIRED_FLAG</code></td><td>Muayene gerekli mi?</td><td>VARCHAR2</td></tr>
+<tr><td><code>INVOICE_CURRENCY_CODE</code></td><td>Fatura para birimi</td><td>VARCHAR2</td></tr>
+<tr><td><code>MATCH_OPTION</code></td><td>Fatura eşleştirme seçeneği (sipariş, kabul)</td><td>VARCHAR2</td></tr>
+<tr><td><code>RECEIPT_REQUIRED_FLAG</code></td><td>Teslim alma gerekli mi?</td><td>VARCHAR2</td></tr>
+<tr><td><code>RECEIVING_ROUTING_ID</code></td><td>Mal kabul rotası</td><td>NUMBER</td></tr>
+<tr><td><code>TYPE_1099</code></td><td>Vergi bildirim türü (1099)</td><td>VARCHAR2</td></tr>
+<tr><td><code>VAT_CODE</code></td><td>Vergi kodu (11i)</td><td>VARCHAR2</td></tr>
+<tr><td><code>BANK_ACCOUNT_NUM</code></td><td>Banka hesap numarası</td><td>VARCHAR2</td></tr>
+<tr><td><code>CUSTOMER_NUM</code></td><td>Müşteri numarası (ekstre)</td><td>VARCHAR2</td></tr>
+<tr><td><code>HOLD_ALL_PAYMENTS_FLAG</code></td><td>Bütün ödemeler durdurulsun mu?</td><td>VARCHAR2</td></tr>
+<tr><td><code>HOLD_FLAG</code></td><td>Engelli mi?</td><td>VARCHAR2</td></tr>
+<tr><td><code>INDIVIDUAL_1099</code></td><td>Kişisel vergi numarası</td><td>VARCHAR2</td></tr>
+<tr><td><code>OFFSET_TAX_FLAG</code></td><td>Mahsup vergisi mi?</td><td>VARCHAR2</td></tr>
+<tr><td><code>ONE_TIME_FLAG</code></td><td>Tek seferlik mi?</td><td>VARCHAR2</td></tr>
+<tr><td><code>STATE_REPORTABLE_FLAG</code></td><td>Eyalete bildirilir mi?</td><td>VARCHAR2</td></tr>
+<tr><td><code>AUTO_TAX_CALC_FLAG</code></td><td>Vergi otomatik hesaplansın mı?</td><td>VARCHAR2</td></tr>
+<tr><td><code>AWT_GROUP_ID</code></td><td>Stopaj grubu</td><td>NUMBER</td></tr>
+<tr><td><code>HOLD_UNMATCHED_INVOICES_FLAG</code></td><td>Eşleşmeyen faturalar durdurulsun mu?</td><td>VARCHAR2</td></tr>
+<tr><td><code>PARENT_VENDOR_ID</code></td><td>Ana tedarikçi</td><td>NUMBER</td></tr>
+<tr><td><code>PAY_AWT_GROUP_ID</code></td><td>Ödeme stopaj grubu</td><td>NUMBER</td></tr>
+<tr><td><code>PAY_GROUP_LOOKUP_CODE</code></td><td>Ödeme grubu</td><td>VARCHAR2</td></tr>
+<tr><td><code>SEGMENT1</code></td><td>Tedarikçi numarası</td><td>VARCHAR2</td></tr>
+<tr><td><code>CREATED_BY</code></td><td>Oluşturan kullanıcı</td><td>NUMBER</td></tr>
+<tr><td><code>CREATION_DATE</code></td><td>Oluşturulma tarihi</td><td>DATE</td></tr>
+<tr><td><code>LAST_UPDATED_BY</code></td><td>Son değiştiren kullanıcı</td><td>NUMBER</td></tr>
+<tr><td><code>LAST_UPDATE_DATE</code></td><td>Son değişiklik tarihi</td><td>DATE</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>PARTY_ID</code></td><td><a href="HZ_PARTIES.html"><code>HZ_PARTIES</code></a></td><td>PARTY_ID ile eşleşir</td></tr>
+<tr><td><code>PAYMENT_CURRENCY_CODE</code></td><td><a href="FND_CURRENCIES.html"><code>FND_CURRENCIES</code></a></td><td>CURRENCY_CODE ile eşleşir</td></tr>
+<tr><td><code>TERMS_ID</code></td><td><a href="AP_TERMS_TL.html"><code>AP_TERMS_TL</code></a></td><td>TERM_ID ile eşleşir</td></tr>
+<tr><td><code>EMPLOYEE_ID</code></td><td><a href="PER_ALL_PEOPLE_F.html"><code>PER_ALL_PEOPLE_F</code></a></td><td>PERSON_ID ile eşleşir</td></tr>
+<tr><td><code>INVOICE_CURRENCY_CODE</code></td><td><a href="FND_CURRENCIES.html"><code>FND_CURRENCIES</code></a></td><td>CURRENCY_CODE ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="AP_INVOICES_ALL.html"><code>AP_INVOICES_ALL</code></a>, <a href="AP_CHECKS_ALL.html"><code>AP_CHECKS_ALL</code></a>, <a href="AP_INVOICES_INTERFACE.html"><code>AP_INVOICES_INTERFACE</code></a>, <a href="AP_INV_SELECTION_CRITERIA_ALL.html"><code>AP_INV_SELECTION_CRITERIA_ALL</code></a>, <a href="AP_SELECTED_INVOICES_ALL.html"><code>AP_SELECTED_INVOICES_ALL</code></a>, <a href="AP_AWT_TAX_RATES_ALL.html"><code>AP_AWT_TAX_RATES_ALL</code></a>, <a href="AP_SUPPLIER_SITES_ALL.html"><code>AP_SUPPLIER_SITES_ALL</code></a>, <a href="PO_VENDORS.html"><code>PO_VENDORS</code></a>, <a href="PO_VENDOR_SITES_ALL.html"><code>PO_VENDOR_SITES_ALL</code></a>, <a href="PO_REQUISITION_LINES_ALL.html"><code>PO_REQUISITION_LINES_ALL</code></a>, <a href="PO_HEADERS_ALL.html"><code>PO_HEADERS_ALL</code></a>, <a href="PO_HEADERS_ARCHIVE_ALL.html"><code>PO_HEADERS_ARCHIVE_ALL</code></a>, <a href="PO_APPROVED_SUPPLIER_LIST.html"><code>PO_APPROVED_SUPPLIER_LIST</code></a>, <a href="PO_HEADERS_INTERFACE.html"><code>PO_HEADERS_INTERFACE</code></a>, <a href="RCV_TRANSACTIONS.html"><code>RCV_TRANSACTIONS</code></a>, <a href="QA_SPECS.html"><code>QA_SPECS</code></a>, <a href="MRP_SR_SOURCE_ORG.html"><code>MRP_SR_SOURCE_ORG</code></a></p>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/moduller/04-tedarikci.md#ap_suppliers">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo ve alan adları herkese açık EBS sorgularından derlendi, açıklamalar bu rehber için yazıldı. Tipler tahminidir, alan listeleri eksiksiz değildir. Oracle'ın resmî dokümanı değildir. Oracle ve E-Business Suite, Oracle'ın markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/AP_SUPPLIERS.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

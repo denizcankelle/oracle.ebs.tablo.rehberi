@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MTL_ITEM_SUB_INVENTORIES tablosu: Stokun alt depo ayarları (en az, en çok) | Oracle EBS</title>
+<meta name="description" content="Oracle EBS MTL_ITEM_SUB_INVENTORIES tablosu: Stokun alt depo ayarları (en az, en çok). 10 alanın Türkçe açıklaması ve tipi: INVENTORY_ITEM_ID, ORGANIZATION_ID, SECONDARY_INVENTORY, MIN_MINMAX_QUANTITY, MAX_MINMAX_QUANTITY, MINIMUM_ORDER_QUANTITY.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/MTL_ITEM_SUB_INVENTORIES.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/MTL_ITEM_SUB_INVENTORIES.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/MTL_ITEM_SUB_INVENTORIES.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Tablo Rehberi", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "MTL_ITEM_SUB_INVENTORIES", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/MTL_ITEM_SUB_INVENTORIES.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Tablo Rehberi</a> / <a href="../tablolar.html#m12">Stok Kartı ve Tanımlar (INV)</a></nav>
+<h1><code>MTL_ITEM_SUB_INVENTORIES</code> tablosu</h1>
+<p>Stokun alt depo ayarları (en az, en çok). Oracle EBS veritabanında, Stok Kartı ve Tanımlar (INV) modülünde yer alır.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>INVENTORY_ITEM_ID</code></td><td>Stok kimliği *</td><td>NUMBER</td></tr>
+<tr><td><code>ORGANIZATION_ID</code></td><td>Organizasyon *</td><td>NUMBER</td></tr>
+<tr><td><code>SECONDARY_INVENTORY</code></td><td>Alt depo (ayar) *</td><td>VARCHAR2</td></tr>
+<tr><td><code>MIN_MINMAX_QUANTITY</code></td><td>En az stok miktarı *</td><td>NUMBER</td></tr>
+<tr><td><code>MAX_MINMAX_QUANTITY</code></td><td>En çok stok miktarı *</td><td>NUMBER</td></tr>
+<tr><td><code>MINIMUM_ORDER_QUANTITY</code></td><td>En az sipariş miktarı *</td><td>NUMBER</td></tr>
+<tr><td><code>MAXIMUM_ORDER_QUANTITY</code></td><td>En çok sipariş miktarı *</td><td>NUMBER</td></tr>
+<tr><td><code>PRIMARY_SUBINVENTORY_FLAG</code></td><td>Ana alt depo mu? *</td><td>VARCHAR2</td></tr>
+<tr><td><code>SOURCE_TYPE</code></td><td>Kaynak türü (belge) *</td><td>VARCHAR2</td></tr>
+<tr><td><code>SOURCE_ORGANIZATION_ID</code></td><td>Kaynak organizasyon *</td><td>NUMBER</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>INVENTORY_ITEM_ID</code></td><td><a href="MTL_SYSTEM_ITEMS_B.html"><code>MTL_SYSTEM_ITEMS_B</code></a></td><td>INVENTORY_ITEM_ID ile eşleşir</td></tr>
+<tr><td><code>SOURCE_ORGANIZATION_ID</code></td><td><a href="MTL_PARAMETERS.html"><code>MTL_PARAMETERS</code></a></td><td>ORGANIZATION_ID ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/moduller/13-stok-tanim.md#mtl_item_sub_inventories">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo ve alan adları herkese açık EBS sorgularından derlendi, açıklamalar bu rehber için yazıldı. Tipler tahminidir, alan listeleri eksiksiz değildir. Oracle'ın resmî dokümanı değildir. Oracle ve E-Business Suite, Oracle'ın markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/MTL_ITEM_SUB_INVENTORIES.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FA_RETIREMENTS table: Asset retirements | Oracle EBS</title>
+<meta name="description" content="Oracle EBS table FA_RETIREMENTS: Asset retirements. Descriptions and types of its 17 fields: RETIREMENT_ID, BOOK_TYPE_CODE, ASSET_ID, TRANSACTION_HEADER_ID_IN, TRANSACTION_HEADER_ID_OUT, DATE_RETIRED.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/FA_RETIREMENTS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/FA_RETIREMENTS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/FA_RETIREMENTS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Table Guide", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "FA_RETIREMENTS", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/FA_RETIREMENTS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Table Guide</a> / <a href="../tablolar.html#m8">Fixed Assets (FA)</a></nav>
+<h1><code>FA_RETIREMENTS</code> table</h1>
+<p>Asset retirements. Part of the Fixed Assets (FA) module in the Oracle EBS database.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>RETIREMENT_ID</code></td><td>Retirement record *</td><td>NUMBER</td></tr>
+<tr><td><code>BOOK_TYPE_CODE</code></td><td>Book type *</td><td>VARCHAR2</td></tr>
+<tr><td><code>ASSET_ID</code></td><td>Asset *</td><td>NUMBER</td></tr>
+<tr><td><code>TRANSACTION_HEADER_ID_IN</code></td><td>Asset transaction that opened the record *</td><td>NUMBER</td></tr>
+<tr><td><code>TRANSACTION_HEADER_ID_OUT</code></td><td>Asset transaction that closed the record *</td><td>NUMBER</td></tr>
+<tr><td><code>DATE_RETIRED</code></td><td>Retirement date *</td><td>DATE</td></tr>
+<tr><td><code>DATE_EFFECTIVE</code></td><td>Effective from (timestamp) *</td><td>DATE</td></tr>
+<tr><td><code>COST_RETIRED</code></td><td>Retired cost *</td><td>NUMBER</td></tr>
+<tr><td><code>UNITS</code></td><td>Units *</td><td>NUMBER</td></tr>
+<tr><td><code>STATUS</code></td><td>Status *</td><td>VARCHAR2</td></tr>
+<tr><td><code>PROCEEDS_OF_SALE</code></td><td>Proceeds of sale *</td><td>NUMBER</td></tr>
+<tr><td><code>COST_OF_REMOVAL</code></td><td>Cost of removal *</td><td>NUMBER</td></tr>
+<tr><td><code>GAIN_LOSS_AMOUNT</code></td><td>Gain or loss *</td><td>NUMBER</td></tr>
+<tr><td><code>NBV_RETIRED</code></td><td>Retired net book value *</td><td>NUMBER</td></tr>
+<tr><td><code>RETIREMENT_TYPE_CODE</code></td><td>Retirement type *</td><td>VARCHAR2</td></tr>
+<tr><td><code>REFERENCE_NUM</code></td><td>Reference number *</td><td>VARCHAR2</td></tr>
+<tr><td><code>SOLD_TO</code></td><td>Sold to *</td><td>VARCHAR2</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>BOOK_TYPE_CODE</code></td><td><a href="FA_BOOK_CONTROLS.html"><code>FA_BOOK_CONTROLS</code></a></td><td>matches BOOK_TYPE_CODE</td></tr>
+<tr><td><code>ASSET_ID</code></td><td><a href="FA_ADDITIONS_B.html"><code>FA_ADDITIONS_B</code></a></td><td>matches ASSET_ID</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/en/modules/09-duran-varlik.md#fa_retirements">Open on GitHub</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Table and field names were collected from public EBS queries; the descriptions were written for this guide. Types are estimates and field lists are not complete. Not official Oracle documentation. Oracle and E-Business Suite are trademarks of Oracle.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/FA_RETIREMENTS.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

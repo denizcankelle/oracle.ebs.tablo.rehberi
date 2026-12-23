@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WF_NOTIFICATIONS tablosu: İş akışı bildirimleri (onaylar) | Oracle EBS</title>
+<meta name="description" content="Oracle EBS WF_NOTIFICATIONS tablosu: İş akışı bildirimleri (onaylar). 21 alanın Türkçe açıklaması ve tipi: NOTIFICATION_ID, MESSAGE_TYPE, STATUS, SUBJECT, MESSAGE_NAME, BEGIN_DATE.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/WF_NOTIFICATIONS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/WF_NOTIFICATIONS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/WF_NOTIFICATIONS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Tablo Rehberi", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "WF_NOTIFICATIONS", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/WF_NOTIFICATIONS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Tablo Rehberi</a> / <a href="../tablolar.html#m21">Sistem Yönetimi (FND)</a></nav>
+<h1><code>WF_NOTIFICATIONS</code> tablosu</h1>
+<p>İş akışı bildirimleri (onaylar). Oracle EBS veritabanında, Sistem Yönetimi (FND) modülünde yer alır.</p>
+<p class="not">Sorgularda görülen, açıklaması yazılmayan alanlar: <code>RESPONDER</code></p>
+<p>Birincil anahtar: <code>NOTIFICATION_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>NOTIFICATION_ID</code></td><td>Bildirim</td><td>NUMBER</td></tr>
+<tr><td><code>MESSAGE_TYPE</code></td><td>Mesaj türü</td><td>VARCHAR2</td></tr>
+<tr><td><code>STATUS</code></td><td>Durum (OPEN açık, CLOSED kapalı, CANCELED iptal)</td><td>VARCHAR2</td></tr>
+<tr><td><code>SUBJECT</code></td><td>Konu</td><td>VARCHAR2</td></tr>
+<tr><td><code>MESSAGE_NAME</code></td><td>Mesaj adı</td><td>VARCHAR2</td></tr>
+<tr><td><code>BEGIN_DATE</code></td><td>Başlama tarihi</td><td>DATE</td></tr>
+<tr><td><code>RECIPIENT_ROLE</code></td><td>Alıcı rol</td><td>VARCHAR2</td></tr>
+<tr><td><code>END_DATE</code></td><td>Bitiş tarihi</td><td>DATE</td></tr>
+<tr><td><code>FROM_USER</code></td><td>Gönderen kullanıcı</td><td>VARCHAR2</td></tr>
+<tr><td><code>TO_USER</code></td><td>Alıcı kullanıcı</td><td>VARCHAR2</td></tr>
+<tr><td><code>DUE_DATE</code></td><td>Vade tarihi</td><td>DATE</td></tr>
+<tr><td><code>FROM_ROLE</code></td><td>Gönderen rol</td><td>VARCHAR2</td></tr>
+<tr><td><code>ITEM_KEY</code></td><td>İş akışı anahtarı</td><td>VARCHAR2</td></tr>
+<tr><td><code>MAIL_STATUS</code></td><td>E-posta gönderim durumu</td><td>VARCHAR2</td></tr>
+<tr><td><code>CONTEXT</code></td><td>Bağlam</td><td>VARCHAR2</td></tr>
+<tr><td><code>LANGUAGE</code></td><td>Dil</td><td>VARCHAR2</td></tr>
+<tr><td><code>MORE_INFO_ROLE</code></td><td>Bilgi istenen rol</td><td>VARCHAR2</td></tr>
+<tr><td><code>ORIGINAL_RECIPIENT</code></td><td>Asıl alıcı</td><td>VARCHAR2</td></tr>
+<tr><td><code>PRIORITY</code></td><td>Öncelik</td><td>NUMBER</td></tr>
+<tr><td><code>SENT_DATE</code></td><td>Gönderim tarihi</td><td>DATE</td></tr>
+<tr><td><code>USER_KEY</code></td><td>Kullanıcı anahtarı *</td><td>VARCHAR2</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="WF_ITEM_ACTIVITY_STATUSES.html"><code>WF_ITEM_ACTIVITY_STATUSES</code></a></p>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/moduller/22-sistem.md#wf_notifications">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo ve alan adları herkese açık EBS sorgularından derlendi, açıklamalar bu rehber için yazıldı. Tipler tahminidir, alan listeleri eksiksiz değildir. Oracle'ın resmî dokümanı değildir. Oracle ve E-Business Suite, Oracle'ın markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/WF_NOTIFICATIONS.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

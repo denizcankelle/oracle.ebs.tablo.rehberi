@@ -1,0 +1,20 @@
+Oracle E-Business Suite Tablo Rehberi
+Copyright 2026 Denizcan Kelle
+
+Bu çalışma Oracle'ın resmî dokümanı değildir. Oracle Corporation ile bir bağlantısı
+yoktur ve Oracle tarafından onaylanmamıştır.
+
+Hangi tabloda hangi alanın bulunduğu aşağıdaki açık lisanslı depolardaki sorgulardan
+öğrenildi. Sorgu metni, açıklama veya kod alınmadı:
+
+- https://github.com/petersun2019/222oracle-e-business-suite-sql-scripts (Apache 2.0)
+- https://github.com/abosrie13/ebs-mcp (Apache 2.0)
+- https://github.com/Enginatics/ai-skills (MIT)
+- https://github.com/jnandanavanam-byte/ebs-sql-assistant (MIT)
+- https://github.com/pawoj95/oracle-sql-library (MIT)
+- https://github.com/iwanhe/EBS-PLSQL (MIT)
+- https://github.com/hungtin3/SQL4OracleEBS (kamu malı)
+
+Açıklamalar ve hazır raporlar bu rehber için yazıldı. Oracle dokümanından metin alınmadı.
+
+Oracle ve E-Business Suite, Oracle Corporation'ın markalarıdır.

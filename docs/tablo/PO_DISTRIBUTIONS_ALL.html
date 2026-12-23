@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PO_DISTRIBUTIONS_ALL tablosu: Sipariş muhasebe dağıtımları | Oracle EBS</title>
+<meta name="description" content="Oracle EBS PO_DISTRIBUTIONS_ALL tablosu: Sipariş muhasebe dağıtımları. 39 alanın Türkçe açıklaması ve tipi: PO_DISTRIBUTION_ID, PO_HEADER_ID, LINE_LOCATION_ID, DESTINATION_TYPE_CODE, PO_LINE_ID, PROJECT_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/PO_DISTRIBUTIONS_ALL.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/PO_DISTRIBUTIONS_ALL.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/PO_DISTRIBUTIONS_ALL.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Tablo Rehberi", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PO_DISTRIBUTIONS_ALL", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/PO_DISTRIBUTIONS_ALL.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Tablo Rehberi</a> / <a href="../tablolar.html#m9">Satınalma (PO)</a></nav>
+<h1><code>PO_DISTRIBUTIONS_ALL</code> tablosu</h1>
+<p>Sipariş muhasebe dağıtımları. Oracle EBS veritabanında, Satınalma (PO) modülünde yer alır.</p>
+<p class="not">Bütün faaliyet birimlerini birlikte tutar: <code>ORG_ID</code> süzgeci yazın.</p>
+<p class="not">Sorgularda görülen, açıklaması yazılmayan alanlar: <code>RECOVERY_RATE</code>, <code>USSGL_TRANSACTION_CODE</code></p>
+<p>Birincil anahtar: <code>PO_DISTRIBUTION_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>PO_DISTRIBUTION_ID</code></td><td>Sipariş dağıtımı</td><td>NUMBER</td></tr>
+<tr><td><code>PO_HEADER_ID</code></td><td>Satınalma siparişi (kimlik)</td><td>NUMBER</td></tr>
+<tr><td><code>LINE_LOCATION_ID</code></td><td>Teslimat planı satırı</td><td>NUMBER</td></tr>
+<tr><td><code>DESTINATION_TYPE_CODE</code></td><td>Hedef türü (stok, gider, üretim)</td><td>VARCHAR2</td></tr>
+<tr><td><code>PO_LINE_ID</code></td><td>Sipariş satırı</td><td>NUMBER</td></tr>
+<tr><td><code>PROJECT_ID</code></td><td>Proje</td><td>NUMBER</td></tr>
+<tr><td><code>QUANTITY_ORDERED</code></td><td>Sipariş edilen miktar</td><td>NUMBER</td></tr>
+<tr><td><code>CODE_COMBINATION_ID</code></td><td>Hesap birleşimi kimliği</td><td>NUMBER</td></tr>
+<tr><td><code>QUANTITY_DELIVERED</code></td><td>Teslim edilen miktar</td><td>NUMBER</td></tr>
+<tr><td><code>REQ_DISTRIBUTION_ID</code></td><td>Talep dağıtımı</td><td>NUMBER</td></tr>
+<tr><td><code>DESTINATION_ORGANIZATION_ID</code></td><td>Hedef organizasyon</td><td>NUMBER</td></tr>
+<tr><td><code>DISTRIBUTION_NUM</code></td><td>Dağıtım numarası</td><td>NUMBER</td></tr>
+<tr><td><code>QUANTITY_BILLED</code></td><td>Faturalanan miktar</td><td>NUMBER</td></tr>
+<tr><td><code>WIP_ENTITY_ID</code></td><td>İş emri</td><td>NUMBER</td></tr>
+<tr><td><code>PO_RELEASE_ID</code></td><td>Çerçeve sipariş çekişi</td><td>NUMBER</td></tr>
+<tr><td><code>QUANTITY_CANCELLED</code></td><td>İptal edilen adet</td><td>NUMBER</td></tr>
+<tr><td><code>RATE</code></td><td>Oran veya kur</td><td>NUMBER</td></tr>
+<tr><td><code>BOM_RESOURCE_ID</code></td><td>Ürün ağacı kaynağı</td><td>NUMBER</td></tr>
+<tr><td><code>ORG_ID</code></td><td>Faaliyet birimi (org_id)</td><td>NUMBER</td></tr>
+<tr><td><code>DESTINATION_SUBINVENTORY</code></td><td>Hedef alt depo</td><td>VARCHAR2</td></tr>
+<tr><td><code>NONRECOVERABLE_TAX</code></td><td>İndirilemeyen vergi</td><td>NUMBER</td></tr>
+<tr><td><code>WIP_OPERATION_SEQ_NUM</code></td><td>İş emri operasyon numarası</td><td>NUMBER</td></tr>
+<tr><td><code>ACCRUAL_ACCOUNT_ID</code></td><td>Tahakkuk hesabı</td><td>NUMBER</td></tr>
+<tr><td><code>ENCUMBERED_AMOUNT</code></td><td>Taahhüt tutarı</td><td>NUMBER</td></tr>
+<tr><td><code>TASK_ID</code></td><td>Görev</td><td>NUMBER</td></tr>
+<tr><td><code>WIP_RESOURCE_SEQ_NUM</code></td><td>İş emri kaynak sıra numarası</td><td>NUMBER</td></tr>
+<tr><td><code>DELIVER_TO_LOCATION_ID</code></td><td>Teslim yeri</td><td>NUMBER</td></tr>
+<tr><td><code>DELIVER_TO_PERSON_ID</code></td><td>Teslim alacak kişi</td><td>NUMBER</td></tr>
+<tr><td><code>ACCRUE_ON_RECEIPT_FLAG</code></td><td>Mal kabulde tahakkuk edilsin mi?</td><td>VARCHAR2</td></tr>
+<tr><td><code>BUDGET_ACCOUNT_ID</code></td><td>Bütçe hesabı</td><td>NUMBER</td></tr>
+<tr><td><code>ENCUMBERED_FLAG</code></td><td>Taahhüt edildi mi?</td><td>VARCHAR2</td></tr>
+<tr><td><code>EXPENDITURE_ORGANIZATION_ID</code></td><td>Harcamayı yapan kuruluş</td><td>NUMBER</td></tr>
+<tr><td><code>GL_ENCUMBERED_DATE</code></td><td>Taahhüt muhasebe tarihi</td><td>DATE</td></tr>
+<tr><td><code>PREVENT_ENCUMBRANCE_FLAG</code></td><td>Taahhüt kaydı engellensin mi?</td><td>VARCHAR2</td></tr>
+<tr><td><code>RATE_DATE</code></td><td>Oran tarihi</td><td>DATE</td></tr>
+<tr><td><code>VARIANCE_ACCOUNT_ID</code></td><td>Fark hesabı</td><td>NUMBER</td></tr>
+<tr><td><code>RECOVERABLE_TAX</code></td><td>İndirilebilir vergi *</td><td>NUMBER</td></tr>
+<tr><td><code>CREATION_DATE</code></td><td>Oluşturulma tarihi</td><td>DATE</td></tr>
+<tr><td><code>LAST_UPDATE_DATE</code></td><td>Son değişiklik tarihi</td><td>DATE</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>PO_HEADER_ID</code></td><td><a href="PO_HEADERS_ALL.html"><code>PO_HEADERS_ALL</code></a></td><td>PO_HEADER_ID ile eşleşir</td></tr>
+<tr><td><code>LINE_LOCATION_ID</code></td><td><a href="PO_LINE_LOCATIONS_ALL.html"><code>PO_LINE_LOCATIONS_ALL</code></a></td><td>LINE_LOCATION_ID ile eşleşir</td></tr>
+<tr><td><code>PO_LINE_ID</code></td><td><a href="PO_LINES_ALL.html"><code>PO_LINES_ALL</code></a></td><td>PO_LINE_ID ile eşleşir</td></tr>
+<tr><td><code>PROJECT_ID</code></td><td><a href="PA_PROJECTS_ALL.html"><code>PA_PROJECTS_ALL</code></a></td><td>PROJECT_ID ile eşleşir</td></tr>
+<tr><td><code>CODE_COMBINATION_ID</code></td><td><a href="GL_CODE_COMBINATIONS.html"><code>GL_CODE_COMBINATIONS</code></a></td><td>CODE_COMBINATION_ID ile eşleşir</td></tr>
+<tr><td><code>REQ_DISTRIBUTION_ID</code></td><td><a href="PO_REQ_DISTRIBUTIONS_ALL.html"><code>PO_REQ_DISTRIBUTIONS_ALL</code></a></td><td>DISTRIBUTION_ID ile eşleşir</td></tr>
+<tr><td><code>DESTINATION_ORGANIZATION_ID</code></td><td><a href="MTL_PARAMETERS.html"><code>MTL_PARAMETERS</code></a></td><td>ORGANIZATION_ID ile eşleşir</td></tr>
+<tr><td><code>WIP_ENTITY_ID</code></td><td><a href="WIP_ENTITIES.html"><code>WIP_ENTITIES</code></a></td><td>WIP_ENTITY_ID ile eşleşir</td></tr>
+<tr><td><code>PO_RELEASE_ID</code></td><td><a href="PO_RELEASES_ALL.html"><code>PO_RELEASES_ALL</code></a></td><td>PO_RELEASE_ID ile eşleşir</td></tr>
+<tr><td><code>ORG_ID</code></td><td><a href="HR_OPERATING_UNITS.html"><code>HR_OPERATING_UNITS</code></a></td><td>ORGANIZATION_ID ile eşleşir</td></tr>
+<tr><td><code>ACCRUAL_ACCOUNT_ID</code></td><td><a href="GL_CODE_COMBINATIONS.html"><code>GL_CODE_COMBINATIONS</code></a></td><td>CODE_COMBINATION_ID ile eşleşir</td></tr>
+<tr><td><code>TASK_ID</code></td><td><a href="PA_TASKS.html"><code>PA_TASKS</code></a></td><td>TASK_ID ile eşleşir</td></tr>
+<tr><td><code>DELIVER_TO_LOCATION_ID</code></td><td><a href="HR_LOCATIONS_ALL.html"><code>HR_LOCATIONS_ALL</code></a></td><td>LOCATION_ID ile eşleşir</td></tr>
+<tr><td><code>VARIANCE_ACCOUNT_ID</code></td><td><a href="GL_CODE_COMBINATIONS.html"><code>GL_CODE_COMBINATIONS</code></a></td><td>CODE_COMBINATION_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="AP_INVOICE_LINES_ALL.html"><code>AP_INVOICE_LINES_ALL</code></a>, <a href="AP_INVOICE_DISTRIBUTIONS_ALL.html"><code>AP_INVOICE_DISTRIBUTIONS_ALL</code></a>, <a href="RCV_SHIPMENT_LINES.html"><code>RCV_SHIPMENT_LINES</code></a>, <a href="RCV_TRANSACTIONS.html"><code>RCV_TRANSACTIONS</code></a>, <a href="MTL_SUPPLY.html"><code>MTL_SUPPLY</code></a></p>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/moduller/10-satinalma.md#po_distributions_all">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo ve alan adları herkese açık EBS sorgularından derlendi, açıklamalar bu rehber için yazıldı. Tipler tahminidir, alan listeleri eksiksiz değildir. Oracle'ın resmî dokümanı değildir. Oracle ve E-Business Suite, Oracle'ın markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/PO_DISTRIBUTIONS_ALL.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

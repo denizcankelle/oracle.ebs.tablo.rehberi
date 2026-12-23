@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RA_CUST_TRX_LINE_GL_DIST_ALL tablosu: Fatura satırı muhasebe dağıtımları | Oracle EBS</title>
+<meta name="description" content="Oracle EBS RA_CUST_TRX_LINE_GL_DIST_ALL tablosu: Fatura satırı muhasebe dağıtımları. 16 alanın Türkçe açıklaması ve tipi: CUST_TRX_LINE_GL_DIST_ID, CODE_COMBINATION_ID, CUSTOMER_TRX_ID, CUSTOMER_TRX_LINE_ID, ACCOUNT_CLASS, ACCTD_AMOUNT.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/RA_CUST_TRX_LINE_GL_DIST_ALL.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/RA_CUST_TRX_LINE_GL_DIST_ALL.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/RA_CUST_TRX_LINE_GL_DIST_ALL.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Tablo Rehberi", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "RA_CUST_TRX_LINE_GL_DIST_ALL", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/RA_CUST_TRX_LINE_GL_DIST_ALL.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Tablo Rehberi</a> / <a href="../tablolar.html#m4">Alacaklar (AR)</a></nav>
+<h1><code>RA_CUST_TRX_LINE_GL_DIST_ALL</code> tablosu</h1>
+<p>Fatura satırı muhasebe dağıtımları. Oracle EBS veritabanında, Alacaklar (AR) modülünde yer alır.</p>
+<p class="not">Bütün faaliyet birimlerini birlikte tutar: <code>ORG_ID</code> süzgeci yazın.</p>
+<p>Birincil anahtar: <code>CUST_TRX_LINE_GL_DIST_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>CUST_TRX_LINE_GL_DIST_ID</code></td><td>Fatura dağıtım kimliği</td><td>NUMBER</td></tr>
+<tr><td><code>CODE_COMBINATION_ID</code></td><td>Hesap birleşimi kimliği</td><td>NUMBER</td></tr>
+<tr><td><code>CUSTOMER_TRX_ID</code></td><td>Fatura (işlem) kimliği</td><td>NUMBER</td></tr>
+<tr><td><code>CUSTOMER_TRX_LINE_ID</code></td><td>Fatura satırı kimliği</td><td>NUMBER</td></tr>
+<tr><td><code>ACCOUNT_CLASS</code></td><td>Hesap sınıfı (REC alacak, REV gelir, TAX vergi, FREIGHT navlun, ROUND yuvarlama, UNEARN kazanılmamış gelir)</td><td>VARCHAR2</td></tr>
+<tr><td><code>ACCTD_AMOUNT</code></td><td>Tutar (defter para birimi)</td><td>NUMBER</td></tr>
+<tr><td><code>AMOUNT</code></td><td>Tutar</td><td>NUMBER</td></tr>
+<tr><td><code>LATEST_REC_FLAG</code></td><td>Son kayıt mı?</td><td>VARCHAR2</td></tr>
+<tr><td><code>GL_DATE</code></td><td>Muhasebe (GL) tarihi</td><td>DATE</td></tr>
+<tr><td><code>ACCOUNT_SET_FLAG</code></td><td>Hesap kümesi mi?</td><td>VARCHAR2</td></tr>
+<tr><td><code>EVENT_ID</code></td><td>Olay</td><td>NUMBER</td></tr>
+<tr><td><code>GL_POSTED_DATE</code></td><td>Muhasebeye aktarma tarihi</td><td>DATE</td></tr>
+<tr><td><code>ORG_ID</code></td><td>Faaliyet birimi (org_id)</td><td>NUMBER</td></tr>
+<tr><td><code>PERCENT</code></td><td>Yüzde</td><td>NUMBER</td></tr>
+<tr><td><code>COMMENTS</code></td><td>Açıklamalar *</td><td>VARCHAR2</td></tr>
+<tr><td><code>CREATION_DATE</code></td><td>Oluşturulma tarihi</td><td>DATE</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>CODE_COMBINATION_ID</code></td><td><a href="GL_CODE_COMBINATIONS.html"><code>GL_CODE_COMBINATIONS</code></a></td><td>CODE_COMBINATION_ID ile eşleşir</td></tr>
+<tr><td><code>CUSTOMER_TRX_ID</code></td><td><a href="RA_CUSTOMER_TRX_ALL.html"><code>RA_CUSTOMER_TRX_ALL</code></a></td><td>CUSTOMER_TRX_ID ile eşleşir</td></tr>
+<tr><td><code>CUSTOMER_TRX_LINE_ID</code></td><td><a href="RA_CUSTOMER_TRX_LINES_ALL.html"><code>RA_CUSTOMER_TRX_LINES_ALL</code></a></td><td>CUSTOMER_TRX_LINE_ID ile eşleşir</td></tr>
+<tr><td><code>EVENT_ID</code></td><td><a href="XLA_EVENTS.html"><code>XLA_EVENTS</code></a></td><td>EVENT_ID ile eşleşir</td></tr>
+<tr><td><code>ORG_ID</code></td><td><a href="HR_OPERATING_UNITS.html"><code>HR_OPERATING_UNITS</code></a></td><td>ORGANIZATION_ID ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/moduller/05-alacaklar.md#ra_cust_trx_line_gl_dist_all">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo ve alan adları herkese açık EBS sorgularından derlendi, açıklamalar bu rehber için yazıldı. Tipler tahminidir, alan listeleri eksiksiz değildir. Oracle'ın resmî dokümanı değildir. Oracle ve E-Business Suite, Oracle'ın markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/RA_CUST_TRX_LINE_GL_DIST_ALL.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

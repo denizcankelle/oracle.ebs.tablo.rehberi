@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AP_CHECKS_ALL table: Payments (checks, wires, EFT) | Oracle EBS</title>
+<meta name="description" content="Oracle EBS table AP_CHECKS_ALL: Payments (checks, wires, EFT). Descriptions and types of its 35 fields: CHECK_ID, CHECK_NUMBER, CHECK_DATE, STATUS_LOOKUP_CODE, AMOUNT, DOC_SEQUENCE_VALUE.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/AP_CHECKS_ALL.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/AP_CHECKS_ALL.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/AP_CHECKS_ALL.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Table Guide", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "AP_CHECKS_ALL", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/AP_CHECKS_ALL.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Table Guide</a> / <a href="../tablolar.html#m2">Payables (AP)</a></nav>
+<h1><code>AP_CHECKS_ALL</code> table</h1>
+<p>Payments (checks, wires, EFT). Part of the Payables (AP) module in the Oracle EBS database.</p>
+<p class="not">Holds all operating units together: filter on <code>ORG_ID</code>.</p>
+<p class="not">Fields seen in queries, without a description: <code>CLEARED_BASE_AMOUNT</code>, <code>CLEARED_DATE</code>, <code>MAX_AIPA_INVOICE_ID</code>, <code>REMIT_TO_SUPPLIER_NAME</code>, <code>REMIT_TO_SUPPLIER_SITE</code></p>
+<p>Primary key: <code>CHECK_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>CHECK_ID</code></td><td>Payment (check)</td><td>NUMBER</td></tr>
+<tr><td><code>CHECK_NUMBER</code></td><td>Payment (check) number</td><td>NUMBER</td></tr>
+<tr><td><code>CHECK_DATE</code></td><td>Payment date (check)</td><td>DATE</td></tr>
+<tr><td><code>STATUS_LOOKUP_CODE</code></td><td>Status (payment): NEGOTIABLE, CLEARED, VOIDED</td><td>VARCHAR2</td></tr>
+<tr><td><code>AMOUNT</code></td><td>Amount</td><td>NUMBER</td></tr>
+<tr><td><code>DOC_SEQUENCE_VALUE</code></td><td>Document sequence number</td><td>NUMBER</td></tr>
+<tr><td><code>CE_BANK_ACCT_USE_ID</code></td><td>Bank account use</td><td>NUMBER</td></tr>
+<tr><td><code>VENDOR_ID</code></td><td>Vendor</td><td>NUMBER</td></tr>
+<tr><td><code>VENDOR_NAME</code></td><td>Vendor name</td><td>VARCHAR2</td></tr>
+<tr><td><code>CURRENCY_CODE</code></td><td>Currency</td><td>VARCHAR2</td></tr>
+<tr><td><code>PAYMENT_METHOD_CODE</code></td><td>Payment method</td><td>VARCHAR2</td></tr>
+<tr><td><code>VOID_DATE</code></td><td>Void date</td><td>DATE</td></tr>
+<tr><td><code>ORG_ID</code></td><td>Operating unit (org_id)</td><td>NUMBER</td></tr>
+<tr><td><code>BANK_ACCOUNT_NAME</code></td><td>Bank account name</td><td>VARCHAR2</td></tr>
+<tr><td><code>BASE_AMOUNT</code></td><td>Amount (ledger currency)</td><td>NUMBER</td></tr>
+<tr><td><code>CLEARED_AMOUNT</code></td><td>Amount cleared by the bank</td><td>NUMBER</td></tr>
+<tr><td><code>STOPPED_DATE</code></td><td>Stopped date</td><td>DATE</td></tr>
+<tr><td><code>TREASURY_PAY_DATE</code></td><td>Treasury payment date</td><td>DATE</td></tr>
+<tr><td><code>EXCHANGE_RATE</code></td><td>Exchange rate</td><td>NUMBER</td></tr>
+<tr><td><code>PAYMENT_DOCUMENT_ID</code></td><td>Payment document</td><td>NUMBER</td></tr>
+<tr><td><code>PAYMENT_PROFILE_ID</code></td><td>Payment profile</td><td>NUMBER</td></tr>
+<tr><td><code>CHECKRUN_ID</code></td><td>Payment batch</td><td>NUMBER</td></tr>
+<tr><td><code>FUTURE_PAY_DUE_DATE</code></td><td>Future payment due date</td><td>DATE</td></tr>
+<tr><td><code>PARTY_ID</code></td><td>Party</td><td>NUMBER</td></tr>
+<tr><td><code>VENDOR_SITE_CODE</code></td><td>Vendor site code</td><td>VARCHAR2</td></tr>
+<tr><td><code>BANK_ACCOUNT_NUM</code></td><td>Bank account number</td><td>VARCHAR2</td></tr>
+<tr><td><code>CHECKRUN_NAME</code></td><td>Payment batch name</td><td>VARCHAR2</td></tr>
+<tr><td><code>EXCHANGE_DATE</code></td><td>Exchange date</td><td>DATE</td></tr>
+<tr><td><code>EXCHANGE_RATE_TYPE</code></td><td>Rate type (document)</td><td>VARCHAR2</td></tr>
+<tr><td><code>PARTY_SITE_ID</code></td><td>Party site</td><td>NUMBER</td></tr>
+<tr><td><code>VENDOR_SITE_ID</code></td><td>Vendor site</td><td>NUMBER</td></tr>
+<tr><td><code>CREATED_BY</code></td><td>Created by</td><td>NUMBER</td></tr>
+<tr><td><code>CREATION_DATE</code></td><td>Creation date</td><td>DATE</td></tr>
+<tr><td><code>LAST_UPDATED_BY</code></td><td>Last updated by</td><td>NUMBER</td></tr>
+<tr><td><code>LAST_UPDATE_DATE</code></td><td>Last update date</td><td>DATE</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>CE_BANK_ACCT_USE_ID</code></td><td><a href="CE_BANK_ACCT_USES_ALL.html"><code>CE_BANK_ACCT_USES_ALL</code></a></td><td>matches BANK_ACCT_USE_ID</td></tr>
+<tr><td><code>VENDOR_ID</code></td><td><a href="AP_SUPPLIERS.html"><code>AP_SUPPLIERS</code></a></td><td>matches VENDOR_ID</td></tr>
+<tr><td><code>CURRENCY_CODE</code></td><td><a href="FND_CURRENCIES.html"><code>FND_CURRENCIES</code></a></td><td>matches CURRENCY_CODE</td></tr>
+<tr><td><code>ORG_ID</code></td><td><a href="HR_OPERATING_UNITS.html"><code>HR_OPERATING_UNITS</code></a></td><td>matches ORGANIZATION_ID</td></tr>
+<tr><td><code>CHECKRUN_ID</code></td><td><a href="AP_INV_SELECTION_CRITERIA_ALL.html"><code>AP_INV_SELECTION_CRITERIA_ALL</code></a></td><td>matches CHECKRUN_ID</td></tr>
+<tr><td><code>PARTY_ID</code></td><td><a href="HZ_PARTIES.html"><code>HZ_PARTIES</code></a></td><td>matches PARTY_ID</td></tr>
+<tr><td><code>PARTY_SITE_ID</code></td><td><a href="HZ_PARTY_SITES.html"><code>HZ_PARTY_SITES</code></a></td><td>matches PARTY_SITE_ID</td></tr>
+<tr><td><code>VENDOR_SITE_ID</code></td><td><a href="AP_SUPPLIER_SITES_ALL.html"><code>AP_SUPPLIER_SITES_ALL</code></a></td><td>matches VENDOR_SITE_ID</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="AP_INVOICE_PAYMENTS_ALL.html"><code>AP_INVOICE_PAYMENTS_ALL</code></a>, <a href="AP_PAYMENT_HISTORY_ALL.html"><code>AP_PAYMENT_HISTORY_ALL</code></a></p>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/en/modules/03-borclar.md#ap_checks_all">Open on GitHub</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Table and field names were collected from public EBS queries; the descriptions were written for this guide. Types are estimates and field lists are not complete. Not official Oracle documentation. Oracle and E-Business Suite are trademarks of Oracle.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/AP_CHECKS_ALL.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

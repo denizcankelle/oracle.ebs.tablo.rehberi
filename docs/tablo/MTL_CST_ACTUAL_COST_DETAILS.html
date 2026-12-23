@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MTL_CST_ACTUAL_COST_DETAILS tablosu: Hareketin gerçek maliyet ayrıntısı | Oracle EBS</title>
+<meta name="description" content="Oracle EBS MTL_CST_ACTUAL_COST_DETAILS tablosu: Hareketin gerçek maliyet ayrıntısı. 10 alanın Türkçe açıklaması ve tipi: ACTUAL_COST, COST_ELEMENT_ID, TRANSACTION_ID, ORGANIZATION_ID, LAYER_ID, LEVEL_TYPE.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/MTL_CST_ACTUAL_COST_DETAILS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/MTL_CST_ACTUAL_COST_DETAILS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/MTL_CST_ACTUAL_COST_DETAILS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Tablo Rehberi", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "MTL_CST_ACTUAL_COST_DETAILS", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/MTL_CST_ACTUAL_COST_DETAILS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Tablo Rehberi</a> / <a href="../tablolar.html#m14">Maliyet Yönetimi (CST)</a></nav>
+<h1><code>MTL_CST_ACTUAL_COST_DETAILS</code> tablosu</h1>
+<p>Hareketin gerçek maliyet ayrıntısı. Oracle EBS veritabanında, Maliyet Yönetimi (CST) modülünde yer alır.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>ACTUAL_COST</code></td><td>Gerçek maliyet</td><td>NUMBER</td></tr>
+<tr><td><code>COST_ELEMENT_ID</code></td><td>Maliyet unsuru kimliği</td><td>NUMBER</td></tr>
+<tr><td><code>TRANSACTION_ID</code></td><td>Hareket kimliği</td><td>NUMBER</td></tr>
+<tr><td><code>ORGANIZATION_ID</code></td><td>Organizasyon *</td><td>NUMBER</td></tr>
+<tr><td><code>LAYER_ID</code></td><td>Ortalama maliyet katmanı *</td><td>NUMBER</td></tr>
+<tr><td><code>LEVEL_TYPE</code></td><td>Düzey türü *</td><td>VARCHAR2</td></tr>
+<tr><td><code>TRANSACTION_ACTION_ID</code></td><td>Hareket işlemi türü (1 çıkış, 2 alt depo transferi, 3 organizasyon transferi, 21 yola çıkış, 27 giriş) *</td><td>NUMBER</td></tr>
+<tr><td><code>NEW_COST</code></td><td>Yeni maliyet *</td><td>NUMBER</td></tr>
+<tr><td><code>PRIOR_COST</code></td><td>Önceki maliyet *</td><td>NUMBER</td></tr>
+<tr><td><code>VARIANCE_AMOUNT</code></td><td>Fark tutarı *</td><td>NUMBER</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>COST_ELEMENT_ID</code></td><td><a href="CST_COST_ELEMENTS.html"><code>CST_COST_ELEMENTS</code></a></td><td>COST_ELEMENT_ID ile eşleşir</td></tr>
+<tr><td><code>TRANSACTION_ID</code></td><td><a href="MTL_MATERIAL_TRANSACTIONS.html"><code>MTL_MATERIAL_TRANSACTIONS</code></a></td><td>TRANSACTION_ID ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/moduller/15-maliyet.md#mtl_cst_actual_cost_details">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo ve alan adları herkese açık EBS sorgularından derlendi, açıklamalar bu rehber için yazıldı. Tipler tahminidir, alan listeleri eksiksiz değildir. Oracle'ın resmî dokümanı değildir. Oracle ve E-Business Suite, Oracle'ın markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/MTL_CST_ACTUAL_COST_DETAILS.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

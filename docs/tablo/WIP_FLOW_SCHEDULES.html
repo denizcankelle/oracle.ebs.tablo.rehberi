@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WIP_FLOW_SCHEDULES tablosu: Akış üretim çizelgeleri | Oracle EBS</title>
+<meta name="description" content="Oracle EBS WIP_FLOW_SCHEDULES tablosu: Akış üretim çizelgeleri. 10 alanın Türkçe açıklaması ve tipi: CLASS_CODE, PRIMARY_ITEM_ID, QUANTITY_COMPLETED, STATUS, WIP_ENTITY_ID, ORGANIZATION_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/WIP_FLOW_SCHEDULES.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/WIP_FLOW_SCHEDULES.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/WIP_FLOW_SCHEDULES.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Tablo Rehberi", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "WIP_FLOW_SCHEDULES", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/WIP_FLOW_SCHEDULES.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Tablo Rehberi</a> / <a href="../tablolar.html#m15">Üretim (WIP ve BOM)</a></nav>
+<h1><code>WIP_FLOW_SCHEDULES</code> tablosu</h1>
+<p>Akış üretim çizelgeleri. Oracle EBS veritabanında, Üretim (WIP ve BOM) modülünde yer alır.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>CLASS_CODE</code></td><td>Sınıf kodu</td><td>VARCHAR2</td></tr>
+<tr><td><code>PRIMARY_ITEM_ID</code></td><td>Üretilen stok</td><td>NUMBER</td></tr>
+<tr><td><code>QUANTITY_COMPLETED</code></td><td>Tamamlanan miktar</td><td>NUMBER</td></tr>
+<tr><td><code>STATUS</code></td><td>Durum</td><td>VARCHAR2</td></tr>
+<tr><td><code>WIP_ENTITY_ID</code></td><td>İş emri *</td><td>NUMBER</td></tr>
+<tr><td><code>ORGANIZATION_ID</code></td><td>Organizasyon *</td><td>NUMBER</td></tr>
+<tr><td><code>SCHEDULE_NUMBER</code></td><td>Çizelge numarası *</td><td>VARCHAR2</td></tr>
+<tr><td><code>PLANNED_QUANTITY</code></td><td>Planlanan miktar *</td><td>NUMBER</td></tr>
+<tr><td><code>SCHEDULED_COMPLETION_DATE</code></td><td>Planlanan tamamlanma tarihi *</td><td>DATE</td></tr>
+<tr><td><code>LINE_ID</code></td><td>Üretim hattı *</td><td>NUMBER</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>PRIMARY_ITEM_ID</code></td><td><a href="MTL_SYSTEM_ITEMS_B.html"><code>MTL_SYSTEM_ITEMS_B</code></a></td><td>INVENTORY_ITEM_ID ile eşleşir</td></tr>
+<tr><td><code>WIP_ENTITY_ID</code></td><td><a href="WIP_ENTITIES.html"><code>WIP_ENTITIES</code></a></td><td>WIP_ENTITY_ID ile eşleşir</td></tr>
+<tr><td><code>LINE_ID</code></td><td><a href="WIP_LINES.html"><code>WIP_LINES</code></a></td><td>LINE_ID ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/moduller/16-uretim.md#wip_flow_schedules">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo ve alan adları herkese açık EBS sorgularından derlendi, açıklamalar bu rehber için yazıldı. Tipler tahminidir, alan listeleri eksiksiz değildir. Oracle'ın resmî dokümanı değildir. Oracle ve E-Business Suite, Oracle'ın markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/WIP_FLOW_SCHEDULES.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

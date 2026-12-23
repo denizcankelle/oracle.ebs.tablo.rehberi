@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BOM_OPERATION_RESOURCES tablosu: Rota operasyonunun kaynakları | Oracle EBS</title>
+<meta name="description" content="Oracle EBS BOM_OPERATION_RESOURCES tablosu: Rota operasyonunun kaynakları. 10 alanın Türkçe açıklaması ve tipi: BASIS_TYPE, RESOURCE_ID, RESOURCE_SEQ_NUM, USAGE_RATE_OR_AMOUNT, ACTIVITY_ID, ASSIGNED_UNITS.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/BOM_OPERATION_RESOURCES.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/BOM_OPERATION_RESOURCES.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/BOM_OPERATION_RESOURCES.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Tablo Rehberi", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "BOM_OPERATION_RESOURCES", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/BOM_OPERATION_RESOURCES.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Tablo Rehberi</a> / <a href="../tablolar.html#m15">Üretim (WIP ve BOM)</a></nav>
+<h1><code>BOM_OPERATION_RESOURCES</code> tablosu</h1>
+<p>Rota operasyonunun kaynakları. Oracle EBS veritabanında, Üretim (WIP ve BOM) modülünde yer alır.</p>
+<p class="not">Sorgularda görülen, açıklaması yazılmayan alanlar: <code>PRINCIPLE_FLAG</code>, <code>RESOURCE_OFFSET_PERCENT</code>, <code>SCHEDULE_FLAG</code>, <code>SCHEDULE_SEQ_NUM</code>, <code>SETUP_ID</code>, <code>SUBSTITUTE_GROUP_NUM</code>, <code>USAGE_RATE_OR_AMOUNT_INVERSE</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>BASIS_TYPE</code></td><td>Esas türü (birim, lot)</td><td>VARCHAR2</td></tr>
+<tr><td><code>RESOURCE_ID</code></td><td>Kaynak (kişi, makine veya işçilik)</td><td>NUMBER</td></tr>
+<tr><td><code>RESOURCE_SEQ_NUM</code></td><td>Kaynak sıra numarası</td><td>NUMBER</td></tr>
+<tr><td><code>USAGE_RATE_OR_AMOUNT</code></td><td>Kullanım oranı veya tutarı</td><td>NUMBER</td></tr>
+<tr><td><code>ACTIVITY_ID</code></td><td>Aktivite</td><td>NUMBER</td></tr>
+<tr><td><code>ASSIGNED_UNITS</code></td><td>Atanan birim</td><td>NUMBER</td></tr>
+<tr><td><code>AUTOCHARGE_TYPE</code></td><td>Maliyet yükleme şekli</td><td>VARCHAR2</td></tr>
+<tr><td><code>OPERATION_SEQUENCE_ID</code></td><td>Operasyon kaydı</td><td>NUMBER</td></tr>
+<tr><td><code>ORIGINAL_SYSTEM_REFERENCE</code></td><td>Kaynak sistem kaydı</td><td>VARCHAR2</td></tr>
+<tr><td><code>STANDARD_RATE_FLAG</code></td><td>Standart ücret mi?</td><td>VARCHAR2</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>RESOURCE_ID</code></td><td><a href="BOM_RESOURCES.html"><code>BOM_RESOURCES</code></a></td><td>RESOURCE_ID ile eşleşir</td></tr>
+<tr><td><code>OPERATION_SEQUENCE_ID</code></td><td><a href="BOM_OPERATION_SEQUENCES.html"><code>BOM_OPERATION_SEQUENCES</code></a></td><td>OPERATION_SEQUENCE_ID ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/moduller/16-uretim.md#bom_operation_resources">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo ve alan adları herkese açık EBS sorgularından derlendi, açıklamalar bu rehber için yazıldı. Tipler tahminidir, alan listeleri eksiksiz değildir. Oracle'ın resmî dokümanı değildir. Oracle ve E-Business Suite, Oracle'ın markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/BOM_OPERATION_RESOURCES.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

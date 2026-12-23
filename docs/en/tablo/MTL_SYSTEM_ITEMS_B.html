@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MTL_SYSTEM_ITEMS_B table: Items (by inventory organization) | Oracle EBS</title>
+<meta name="description" content="Oracle EBS table MTL_SYSTEM_ITEMS_B: Items (by inventory organization). Descriptions and types of its 18 fields: INVENTORY_ITEM_ID, ORGANIZATION_ID, DESCRIPTION, ITEM_TYPE, INVENTORY_ITEM_STATUS_CODE, PRIMARY_UNIT_OF_MEASURE.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/MTL_SYSTEM_ITEMS_B.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/MTL_SYSTEM_ITEMS_B.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/MTL_SYSTEM_ITEMS_B.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Table Guide", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "MTL_SYSTEM_ITEMS_B", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/MTL_SYSTEM_ITEMS_B.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Table Guide</a> / <a href="../tablolar.html#m12">Items and Setup (INV)</a></nav>
+<h1><code>MTL_SYSTEM_ITEMS_B</code> table</h1>
+<p>Items (by inventory organization). Part of the Items and Setup (INV) module in the Oracle EBS database.</p>
+<p class="not">The same item has one row in every inventory organization: join on <code>INVENTORY_ITEM_ID</code> and <code>ORGANIZATION_ID</code> together.</p>
+<p class="not">Fields seen in queries, without a description: <code>COST_OF_SALES_ACCOUNT</code>, <code>LOCATION_CONTROL_CODE</code>, <code>PURCHASING_ENABLED_FLAG</code>, <code>SALES_ACCOUNT</code>, <code>UNIT_OF_ISSUE</code></p>
+<p>Primary key: <code>INVENTORY_ITEM_ID, ORGANIZATION_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>INVENTORY_ITEM_ID</code></td><td>Inventory item ID</td><td>NUMBER</td></tr>
+<tr><td><code>ORGANIZATION_ID</code></td><td>Organization</td><td>NUMBER</td></tr>
+<tr><td><code>DESCRIPTION</code></td><td>Description</td><td>VARCHAR2</td></tr>
+<tr><td><code>ITEM_TYPE</code></td><td>Item or workflow type</td><td>VARCHAR2</td></tr>
+<tr><td><code>INVENTORY_ITEM_STATUS_CODE</code></td><td>Inventory item status</td><td>VARCHAR2</td></tr>
+<tr><td><code>PRIMARY_UNIT_OF_MEASURE</code></td><td>Primary unit of measure</td><td>VARCHAR2</td></tr>
+<tr><td><code>PRIMARY_UOM_CODE</code></td><td>Primary unit code</td><td>VARCHAR2</td></tr>
+<tr><td><code>LIST_PRICE_PER_UNIT</code></td><td>List price per unit</td><td>NUMBER</td></tr>
+<tr><td><code>ENABLED_FLAG</code></td><td>Enabled flag</td><td>VARCHAR2</td></tr>
+<tr><td><code>INVENTORY_ASSET_FLAG</code></td><td>Is its value tracked?</td><td>VARCHAR2</td></tr>
+<tr><td><code>PLANNER_CODE</code></td><td>Planner code</td><td>VARCHAR2</td></tr>
+<tr><td><code>SOURCE_ORGANIZATION_ID</code></td><td>Source organization</td><td>NUMBER</td></tr>
+<tr><td><code>EXPENSE_ACCOUNT</code></td><td>Expense account *</td><td>NUMBER</td></tr>
+<tr><td><code>SEGMENT1</code></td><td>Item number (when set up as one segment)</td><td>VARCHAR2</td></tr>
+<tr><td><code>CREATED_BY</code></td><td>Created by</td><td>NUMBER</td></tr>
+<tr><td><code>CREATION_DATE</code></td><td>Creation date</td><td>DATE</td></tr>
+<tr><td><code>LAST_UPDATED_BY</code></td><td>Last updated by</td><td>NUMBER</td></tr>
+<tr><td><code>LAST_UPDATE_DATE</code></td><td>Last update date</td><td>DATE</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>SOURCE_ORGANIZATION_ID</code></td><td><a href="MTL_PARAMETERS.html"><code>MTL_PARAMETERS</code></a></td><td>matches ORGANIZATION_ID</td></tr>
+<tr><td><code>EXPENSE_ACCOUNT</code></td><td><a href="GL_CODE_COMBINATIONS.html"><code>GL_CODE_COMBINATIONS</code></a></td><td>matches CODE_COMBINATION_ID</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="AP_INVOICE_LINES_ALL.html"><code>AP_INVOICE_LINES_ALL</code></a>, <a href="RA_CUSTOMER_TRX_LINES_ALL.html"><code>RA_CUSTOMER_TRX_LINES_ALL</code></a>, <a href="PO_REQUISITION_LINES_ALL.html"><code>PO_REQUISITION_LINES_ALL</code></a>, <a href="PO_LINES_ALL.html"><code>PO_LINES_ALL</code></a>, <a href="PO_APPROVED_SUPPLIER_LIST.html"><code>PO_APPROVED_SUPPLIER_LIST</code></a>, <a href="PO_ASL_ATTRIBUTES.html"><code>PO_ASL_ATTRIBUTES</code></a>, <a href="PO_REQUISITIONS_INTERFACE_ALL.html"><code>PO_REQUISITIONS_INTERFACE_ALL</code></a>, <a href="RCV_SHIPMENT_LINES.html"><code>RCV_SHIPMENT_LINES</code></a>, <a href="MTL_SUPPLY.html"><code>MTL_SUPPLY</code></a>, <a href="OE_ORDER_LINES_ALL.html"><code>OE_ORDER_LINES_ALL</code></a>, <a href="OE_LINES_IFACE_ALL.html"><code>OE_LINES_IFACE_ALL</code></a>, <a href="WSH_DELIVERY_DETAILS.html"><code>WSH_DELIVERY_DETAILS</code></a>, <a href="MTL_SYSTEM_ITEMS_TL.html"><code>MTL_SYSTEM_ITEMS_TL</code></a>, <a href="MTL_ITEM_CATEGORIES.html"><code>MTL_ITEM_CATEGORIES</code></a>, <a href="MTL_ITEM_REVISIONS_B.html"><code>MTL_ITEM_REVISIONS_B</code></a>, <a href="MTL_CROSS_REFERENCES_B.html"><code>MTL_CROSS_REFERENCES_B</code></a>, <a href="MTL_CUSTOMER_ITEM_XREFS.html"><code>MTL_CUSTOMER_ITEM_XREFS</code></a>, <a href="MTL_MFG_PART_NUMBERS.html"><code>MTL_MFG_PART_NUMBERS</code></a>, <a href="MTL_UOM_CONVERSIONS.html"><code>MTL_UOM_CONVERSIONS</code></a>, <a href="MTL_ITEM_SUB_INVENTORIES.html"><code>MTL_ITEM_SUB_INVENTORIES</code></a>, <a href="MTL_SYSTEM_ITEMS_INTERFACE.html"><code>MTL_SYSTEM_ITEMS_INTERFACE</code></a>, <a href="MTL_MATERIAL_TRANSACTIONS.html"><code>MTL_MATERIAL_TRANSACTIONS</code></a>, <a href="MTL_TRANSACTION_ACCOUNTS.html"><code>MTL_TRANSACTION_ACCOUNTS</code></a>, <a href="MTL_TRANSACTION_LOT_NUMBERS.html"><code>MTL_TRANSACTION_LOT_NUMBERS</code></a>, <a href="MTL_UNIT_TRANSACTIONS.html"><code>MTL_UNIT_TRANSACTIONS</code></a>, <a href="MTL_ONHAND_QUANTITIES_DETAIL.html"><code>MTL_ONHAND_QUANTITIES_DETAIL</code></a>, <a href="MTL_ONHAND_QUANTITIES.html"><code>MTL_ONHAND_QUANTITIES</code></a>, <a href="MTL_LOT_NUMBERS.html"><code>MTL_LOT_NUMBERS</code></a>, <a href="MTL_SERIAL_NUMBERS.html"><code>MTL_SERIAL_NUMBERS</code></a>, <a href="MTL_RESERVATIONS.html"><code>MTL_RESERVATIONS</code></a>, <a href="MTL_DEMAND.html"><code>MTL_DEMAND</code></a>, <a href="MTL_TXN_REQUEST_LINES.html"><code>MTL_TXN_REQUEST_LINES</code></a>, <a href="MTL_CYCLE_COUNT_ENTRIES.html"><code>MTL_CYCLE_COUNT_ENTRIES</code></a>, <a href="MTL_PHYSICAL_INVENTORY_TAGS.html"><code>MTL_PHYSICAL_INVENTORY_TAGS</code></a>, <a href="MTL_PHYSICAL_ADJUSTMENTS.html"><code>MTL_PHYSICAL_ADJUSTMENTS</code></a>, <a href="MTL_ABC_ASSIGNMENTS.html"><code>MTL_ABC_ASSIGNMENTS</code></a>, <a href="MTL_SAFETY_STOCKS.html"><code>MTL_SAFETY_STOCKS</code></a>, <a href="WMS_LICENSE_PLATE_NUMBERS.html"><code>WMS_LICENSE_PLATE_NUMBERS</code></a>, <a href="CSI_ITEM_INSTANCES.html"><code>CSI_ITEM_INSTANCES</code></a>, <a href="CST_ITEM_COSTS.html"><code>CST_ITEM_COSTS</code></a>, <a href="CST_ITEM_COST_DETAILS.html"><code>CST_ITEM_COST_DETAILS</code></a>, <a href="CST_ELEMENTAL_COSTS.html"><code>CST_ELEMENTAL_COSTS</code></a>, <a href="CST_QUANTITY_LAYERS.html"><code>CST_QUANTITY_LAYERS</code></a>, <a href="CST_INV_LAYERS.html"><code>CST_INV_LAYERS</code></a>, <a href="CST_PERIOD_CLOSE_SUMMARY.html"><code>CST_PERIOD_CLOSE_SUMMARY</code></a>, <a href="WIP_ENTITIES.html"><code>WIP_ENTITIES</code></a>, <a href="WIP_DISCRETE_JOBS.html"><code>WIP_DISCRETE_JOBS</code></a>, <a href="WIP_REQUIREMENT_OPERATIONS.html"><code>WIP_REQUIREMENT_OPERATIONS</code></a>, <a href="WIP_MOVE_TRANSACTIONS.html"><code>WIP_MOVE_TRANSACTIONS</code></a>, <a href="WIP_FLOW_SCHEDULES.html"><code>WIP_FLOW_SCHEDULES</code></a>, <a href="WIP_JOB_SCHEDULE_INTERFACE.html"><code>WIP_JOB_SCHEDULE_INTERFACE</code></a>, <a href="BOM_STRUCTURES_B.html"><code>BOM_STRUCTURES_B</code></a>, <a href="BOM_COMPONENTS_B.html"><code>BOM_COMPONENTS_B</code></a>, <a href="BOM_BILL_OF_MATERIALS.html"><code>BOM_BILL_OF_MATERIALS</code></a>, <a href="BOM_INVENTORY_COMPONENTS.html"><code>BOM_INVENTORY_COMPONENTS</code></a>, <a href="BOM_SUBSTITUTE_COMPONENTS.html"><code>BOM_SUBSTITUTE_COMPONENTS</code></a>, <a href="BOM_OPERATIONAL_ROUTINGS.html"><code>BOM_OPERATIONAL_ROUTINGS</code></a>, <a href="ENG_REVISED_ITEMS.html"><code>ENG_REVISED_ITEMS</code></a>, <a href="QA_RESULTS.html"><code>QA_RESULTS</code></a>, <a href="QA_SPECS.html"><code>QA_SPECS</code></a>, <a href="GME_MATERIAL_DETAILS.html"><code>GME_MATERIAL_DETAILS</code></a>, <a href="GMD_RECIPE_VALIDITY_RULES.html"><code>GMD_RECIPE_VALIDITY_RULES</code></a>, <a href="FM_MATL_DTL.html"><code>FM_MATL_DTL</code></a>, <a href="MRP_SR_ASSIGNMENTS.html"><code>MRP_SR_ASSIGNMENTS</code></a>, <a href="MRP_FORECAST_DATES.html"><code>MRP_FORECAST_DATES</code></a>, <a href="MRP_SCHEDULE_DATES.html"><code>MRP_SCHEDULE_DATES</code></a>, <a href="PA_EXPENDITURE_ITEMS_ALL.html"><code>PA_EXPENDITURE_ITEMS_ALL</code></a></p>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/en/modules/13-stok-tanim.md#mtl_system_items_b">Open on GitHub</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Table and field names were collected from public EBS queries; the descriptions were written for this guide. Types are estimates and field lists are not complete. Not official Oracle documentation. Oracle and E-Business Suite are trademarks of Oracle.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/MTL_SYSTEM_ITEMS_B.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

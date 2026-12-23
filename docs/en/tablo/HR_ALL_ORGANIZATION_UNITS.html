@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HR_ALL_ORGANIZATION_UNITS table: Organization units (operating unit, inventory org, department) | Oracle EBS</title>
+<meta name="description" content="Oracle EBS table HR_ALL_ORGANIZATION_UNITS: Organization units (operating unit, inventory org, department). Descriptions and types of its 13 fields: ORGANIZATION_ID, NAME, DATE_TO, LOCATION_ID, BUSINESS_GROUP_ID, DATE_FROM.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/HR_ALL_ORGANIZATION_UNITS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/HR_ALL_ORGANIZATION_UNITS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/HR_ALL_ORGANIZATION_UNITS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Table Guide", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "HR_ALL_ORGANIZATION_UNITS", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/HR_ALL_ORGANIZATION_UNITS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Table Guide</a> / <a href="../tablolar.html#m20">Organizations and Company Structure</a></nav>
+<h1><code>HR_ALL_ORGANIZATION_UNITS</code> table</h1>
+<p>Organization units (operating unit, inventory org, department). Part of the Organizations and Company Structure module in the Oracle EBS database.</p>
+<p>Primary key: <code>ORGANIZATION_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>ORGANIZATION_ID</code></td><td>Organization unit ID</td><td>NUMBER</td></tr>
+<tr><td><code>NAME</code></td><td>Name</td><td>VARCHAR2</td></tr>
+<tr><td><code>DATE_TO</code></td><td>Valid to</td><td>DATE</td></tr>
+<tr><td><code>LOCATION_ID</code></td><td>Location</td><td>NUMBER</td></tr>
+<tr><td><code>BUSINESS_GROUP_ID</code></td><td>Business group</td><td>NUMBER</td></tr>
+<tr><td><code>DATE_FROM</code></td><td>Valid from</td><td>DATE</td></tr>
+<tr><td><code>TYPE</code></td><td>Type</td><td>VARCHAR2</td></tr>
+<tr><td><code>ATTRIBUTE_CATEGORY</code></td><td>Attribute category</td><td>VARCHAR2</td></tr>
+<tr><td><code>COST_ALLOCATION_KEYFLEX_ID</code></td><td>Cost allocation key flexfield</td><td>NUMBER</td></tr>
+<tr><td><code>CREATED_BY</code></td><td>Created by</td><td>NUMBER</td></tr>
+<tr><td><code>CREATION_DATE</code></td><td>Creation date</td><td>DATE</td></tr>
+<tr><td><code>LAST_UPDATED_BY</code></td><td>Last updated by</td><td>NUMBER</td></tr>
+<tr><td><code>LAST_UPDATE_DATE</code></td><td>Last update date</td><td>DATE</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>LOCATION_ID</code></td><td><a href="HR_LOCATIONS_ALL.html"><code>HR_LOCATIONS_ALL</code></a></td><td>matches LOCATION_ID</td></tr>
+<tr><td><code>COST_ALLOCATION_KEYFLEX_ID</code></td><td><a href="PAY_COST_ALLOCATION_KEYFLEX.html"><code>PAY_COST_ALLOCATION_KEYFLEX</code></a></td><td>matches COST_ALLOCATION_KEYFLEX_ID</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="MTL_PARAMETERS.html"><code>MTL_PARAMETERS</code></a>, <a href="PER_ALL_ASSIGNMENTS_F.html"><code>PER_ALL_ASSIGNMENTS_F</code></a>, <a href="HR_ALL_ORGANIZATION_UNITS_TL.html"><code>HR_ALL_ORGANIZATION_UNITS_TL</code></a>, <a href="HR_ORGANIZATION_INFORMATION.html"><code>HR_ORGANIZATION_INFORMATION</code></a></p>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/en/modules/21-kurulus.md#hr_all_organization_units">Open on GitHub</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Table and field names were collected from public EBS queries; the descriptions were written for this guide. Types are estimates and field lists are not complete. Not official Oracle documentation. Oracle and E-Business Suite are trademarks of Oracle.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/HR_ALL_ORGANIZATION_UNITS.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

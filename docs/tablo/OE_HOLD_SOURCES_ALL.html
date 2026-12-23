@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OE_HOLD_SOURCES_ALL tablosu: Sipariş engelinin kaynağı | Oracle EBS</title>
+<meta name="description" content="Oracle EBS OE_HOLD_SOURCES_ALL tablosu: Sipariş engelinin kaynağı. 9 alanın Türkçe açıklaması ve tipi: HOLD_SOURCE_ID, HOLD_ID, HOLD_COMMENT, HOLD_ENTITY_CODE, HOLD_UNTIL_DATE, HOLD_ENTITY_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/OE_HOLD_SOURCES_ALL.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/OE_HOLD_SOURCES_ALL.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/OE_HOLD_SOURCES_ALL.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Tablo Rehberi", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "OE_HOLD_SOURCES_ALL", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/OE_HOLD_SOURCES_ALL.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Tablo Rehberi</a> / <a href="../tablolar.html#m10">Sipariş Yönetimi (OM)</a></nav>
+<h1><code>OE_HOLD_SOURCES_ALL</code> tablosu</h1>
+<p>Sipariş engelinin kaynağı. Oracle EBS veritabanında, Sipariş Yönetimi (OM) modülünde yer alır.</p>
+<p class="not">Bütün faaliyet birimlerini birlikte tutar: <code>ORG_ID</code> süzgeci yazın.</p>
+<p>Birincil anahtar: <code>HOLD_SOURCE_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>HOLD_SOURCE_ID</code></td><td>Engel kaynağı</td><td>NUMBER</td></tr>
+<tr><td><code>HOLD_ID</code></td><td>Engel</td><td>NUMBER</td></tr>
+<tr><td><code>HOLD_COMMENT</code></td><td>Engel açıklaması</td><td>VARCHAR2</td></tr>
+<tr><td><code>HOLD_ENTITY_CODE</code></td><td>Engelin türü (C müşteri, O sipariş, I stok)</td><td>VARCHAR2</td></tr>
+<tr><td><code>HOLD_UNTIL_DATE</code></td><td>Engelin süresi</td><td>DATE</td></tr>
+<tr><td><code>HOLD_ENTITY_ID</code></td><td>Engelin uygulandığı kayıt *</td><td>NUMBER</td></tr>
+<tr><td><code>HOLD_RELEASE_ID</code></td><td>Engel kaldırma kaydı *</td><td>NUMBER</td></tr>
+<tr><td><code>RELEASED_FLAG</code></td><td>Serbest bırakıldı mı? *</td><td>VARCHAR2</td></tr>
+<tr><td><code>ORG_ID</code></td><td>Faaliyet birimi (org_id) *</td><td>NUMBER</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>HOLD_ID</code></td><td><a href="OE_HOLD_DEFINITIONS.html"><code>OE_HOLD_DEFINITIONS</code></a></td><td>HOLD_ID ile eşleşir</td></tr>
+<tr><td><code>HOLD_RELEASE_ID</code></td><td><a href="OE_HOLD_RELEASES.html"><code>OE_HOLD_RELEASES</code></a></td><td>HOLD_RELEASE_ID ile eşleşir</td></tr>
+<tr><td><code>ORG_ID</code></td><td><a href="HR_OPERATING_UNITS.html"><code>HR_OPERATING_UNITS</code></a></td><td>ORGANIZATION_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="OE_ORDER_HOLDS_ALL.html"><code>OE_ORDER_HOLDS_ALL</code></a>, <a href="OE_HOLD_RELEASES.html"><code>OE_HOLD_RELEASES</code></a></p>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/moduller/11-siparis.md#oe_hold_sources_all">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo ve alan adları herkese açık EBS sorgularından derlendi, açıklamalar bu rehber için yazıldı. Tipler tahminidir, alan listeleri eksiksiz değildir. Oracle'ın resmî dokümanı değildir. Oracle ve E-Business Suite, Oracle'ın markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/OE_HOLD_SOURCES_ALL.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

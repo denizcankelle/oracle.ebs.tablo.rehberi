@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PO_VENDORS tablosu: 11i tedarikçileri (12&#x27;de görünüm) | Oracle EBS</title>
+<meta name="description" content="Oracle EBS PO_VENDORS tablosu: 11i tedarikçileri (12&#x27;de görünüm). 16 alanın Türkçe açıklaması ve tipi: VENDOR_NAME, VENDOR_ID, VENDOR_TYPE_LOOKUP_CODE, PAY_GROUP_LOOKUP_CODE, CUSTOMER_NUM, EMPLOYEE_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/PO_VENDORS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/PO_VENDORS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/PO_VENDORS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Tablo Rehberi", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PO_VENDORS", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/PO_VENDORS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Tablo Rehberi</a> / <a href="../tablolar.html#m3">Tedarikçi ve Ödeme Bilgileri</a></nav>
+<h1><code>PO_VENDORS</code> tablosu</h1>
+<p>11i tedarikçileri (12&#x27;de görünüm). Oracle EBS veritabanında, Tedarikçi ve Ödeme Bilgileri modülünde yer alır.</p>
+<p class="not">Sürüm 12&#x27;de asıl kayıtlar <code>AP_SUPPLIERS</code> tablosundadır; bu ad geriye dönük uyumluluk için durur.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>VENDOR_NAME</code></td><td>Tedarikçi adı</td><td>VARCHAR2</td></tr>
+<tr><td><code>VENDOR_ID</code></td><td>Tedarikçi</td><td>NUMBER</td></tr>
+<tr><td><code>VENDOR_TYPE_LOOKUP_CODE</code></td><td>Tedarikçi türü</td><td>VARCHAR2</td></tr>
+<tr><td><code>PAY_GROUP_LOOKUP_CODE</code></td><td>Ödeme grubu</td><td>VARCHAR2</td></tr>
+<tr><td><code>CUSTOMER_NUM</code></td><td>Müşteri numarası (ekstre)</td><td>VARCHAR2</td></tr>
+<tr><td><code>EMPLOYEE_ID</code></td><td>Çalışan</td><td>NUMBER</td></tr>
+<tr><td><code>END_DATE_ACTIVE</code></td><td>Etkinliğin bitiş tarihi</td><td>DATE</td></tr>
+<tr><td><code>NUM_1099</code></td><td>Vergi numarası (1099)</td><td>VARCHAR2</td></tr>
+<tr><td><code>PARENT_VENDOR_ID</code></td><td>Ana tedarikçi</td><td>NUMBER</td></tr>
+<tr><td><code>PARTY_ID</code></td><td>Taraf</td><td>NUMBER</td></tr>
+<tr><td><code>TERMS_ID</code></td><td>Ödeme koşulu (borçlar)</td><td>NUMBER</td></tr>
+<tr><td><code>TYPE_1099</code></td><td>Vergi bildirim türü (1099)</td><td>VARCHAR2</td></tr>
+<tr><td><code>VAT_CODE</code></td><td>Vergi kodu (11i)</td><td>VARCHAR2</td></tr>
+<tr><td><code>VAT_REGISTRATION_NUM</code></td><td>Vergi kimlik numarası</td><td>VARCHAR2</td></tr>
+<tr><td><code>SEGMENT1</code></td><td>Tedarikçi numarası</td><td>VARCHAR2</td></tr>
+<tr><td><code>CREATION_DATE</code></td><td>Oluşturulma tarihi</td><td>DATE</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>VENDOR_ID</code></td><td><a href="AP_SUPPLIERS.html"><code>AP_SUPPLIERS</code></a></td><td>VENDOR_ID ile eşleşir</td></tr>
+<tr><td><code>EMPLOYEE_ID</code></td><td><a href="PER_ALL_PEOPLE_F.html"><code>PER_ALL_PEOPLE_F</code></a></td><td>PERSON_ID ile eşleşir</td></tr>
+<tr><td><code>PARTY_ID</code></td><td><a href="HZ_PARTIES.html"><code>HZ_PARTIES</code></a></td><td>PARTY_ID ile eşleşir</td></tr>
+<tr><td><code>TERMS_ID</code></td><td><a href="AP_TERMS_TL.html"><code>AP_TERMS_TL</code></a></td><td>TERM_ID ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/moduller/04-tedarikci.md#po_vendors">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo ve alan adları herkese açık EBS sorgularından derlendi, açıklamalar bu rehber için yazıldı. Tipler tahminidir, alan listeleri eksiksiz değildir. Oracle'ın resmî dokümanı değildir. Oracle ve E-Business Suite, Oracle'ın markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/PO_VENDORS.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

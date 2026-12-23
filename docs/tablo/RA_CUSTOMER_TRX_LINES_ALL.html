@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RA_CUSTOMER_TRX_LINES_ALL tablosu: Müşteri faturası satırları | Oracle EBS</title>
+<meta name="description" content="Oracle EBS RA_CUSTOMER_TRX_LINES_ALL tablosu: Müşteri faturası satırları. 29 alanın Türkçe açıklaması ve tipi: CUSTOMER_TRX_LINE_ID, CUSTOMER_TRX_ID, LINE_TYPE, EXTENDED_AMOUNT, INVENTORY_ITEM_ID, LINE_NUMBER.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/RA_CUSTOMER_TRX_LINES_ALL.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/RA_CUSTOMER_TRX_LINES_ALL.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/RA_CUSTOMER_TRX_LINES_ALL.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Tablo Rehberi", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "RA_CUSTOMER_TRX_LINES_ALL", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/RA_CUSTOMER_TRX_LINES_ALL.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Tablo Rehberi</a> / <a href="../tablolar.html#m4">Alacaklar (AR)</a></nav>
+<h1><code>RA_CUSTOMER_TRX_LINES_ALL</code> tablosu</h1>
+<p>Müşteri faturası satırları. Oracle EBS veritabanında, Alacaklar (AR) modülünde yer alır.</p>
+<p class="not">Bütün faaliyet birimlerini birlikte tutar: <code>ORG_ID</code> süzgeci yazın.</p>
+<p class="not">Sorgularda görülen, açıklaması yazılmayan alanlar: <code>HISTORICAL_FLAG</code>, <code>TAXABLE_AMOUNT</code>, <code>TAX_EXEMPT_NUMBER</code>, <code>TAX_EXEMPT_REASON_CODE</code>, <code>TRANSLATED_DESCRIPTION</code></p>
+<p>Birincil anahtar: <code>CUSTOMER_TRX_LINE_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>CUSTOMER_TRX_LINE_ID</code></td><td>Fatura satırı kimliği</td><td>NUMBER</td></tr>
+<tr><td><code>CUSTOMER_TRX_ID</code></td><td>Fatura (işlem) kimliği</td><td>NUMBER</td></tr>
+<tr><td><code>LINE_TYPE</code></td><td>Satır türü (LINE, TAX, FREIGHT, CB)</td><td>VARCHAR2</td></tr>
+<tr><td><code>EXTENDED_AMOUNT</code></td><td>Satır tutarı</td><td>NUMBER</td></tr>
+<tr><td><code>INVENTORY_ITEM_ID</code></td><td>Stok kimliği</td><td>NUMBER</td></tr>
+<tr><td><code>LINE_NUMBER</code></td><td>Satır no</td><td>NUMBER</td></tr>
+<tr><td><code>QUANTITY_INVOICED</code></td><td>Faturaya yazılan miktar</td><td>NUMBER</td></tr>
+<tr><td><code>DESCRIPTION</code></td><td>Açıklama</td><td>VARCHAR2</td></tr>
+<tr><td><code>WAREHOUSE_ID</code></td><td>Depo (organizasyon)</td><td>NUMBER</td></tr>
+<tr><td><code>INTERFACE_LINE_CONTEXT</code></td><td>Aktarım satırı bağlamı</td><td>VARCHAR2</td></tr>
+<tr><td><code>UNIT_SELLING_PRICE</code></td><td>Birim satış fiyatı</td><td>NUMBER</td></tr>
+<tr><td><code>TAX_RECOVERABLE</code></td><td>İndirilebilir vergi tutarı</td><td>NUMBER</td></tr>
+<tr><td><code>ORG_ID</code></td><td>Faaliyet birimi (org_id)</td><td>NUMBER</td></tr>
+<tr><td><code>LINE_RECOVERABLE</code></td><td>Satırın indirilebilir vergisi</td><td>NUMBER</td></tr>
+<tr><td><code>SALES_ORDER_LINE</code></td><td>Satış siparişi satır no</td><td>VARCHAR2</td></tr>
+<tr><td><code>ACCOUNTING_RULE_ID</code></td><td>Muhasebe kuralı</td><td>NUMBER</td></tr>
+<tr><td><code>SALES_ORDER</code></td><td>Satış siparişi numarası</td><td>VARCHAR2</td></tr>
+<tr><td><code>LINK_TO_CUST_TRX_LINE_ID</code></td><td>Bağlı olduğu fatura satırı</td><td>NUMBER</td></tr>
+<tr><td><code>UOM_CODE</code></td><td>Birim kodu</td><td>VARCHAR2</td></tr>
+<tr><td><code>TAX_CLASSIFICATION_CODE</code></td><td>Vergi sınıfı kodu</td><td>VARCHAR2</td></tr>
+<tr><td><code>TAX_RATE</code></td><td>Vergi oranı</td><td>NUMBER</td></tr>
+<tr><td><code>PREVIOUS_CUSTOMER_TRX_LINE_ID</code></td><td>Dekontun bağlı olduğu fatura satırı</td><td>NUMBER</td></tr>
+<tr><td><code>QUANTITY_CREDITED</code></td><td>Dekontla düşülen miktar</td><td>NUMBER</td></tr>
+<tr><td><code>REVENUE_AMOUNT</code></td><td>Gelir tutarı</td><td>NUMBER</td></tr>
+<tr><td><code>SALES_ORDER_DATE</code></td><td>Satış siparişi tarihi</td><td>DATE</td></tr>
+<tr><td><code>UNIT_STANDARD_PRICE</code></td><td>Standart birim fiyat</td><td>NUMBER</td></tr>
+<tr><td><code>REASON_CODE</code></td><td>Neden kodu</td><td>VARCHAR2</td></tr>
+<tr><td><code>TAX_LINE_ID</code></td><td>Vergi satırı</td><td>NUMBER</td></tr>
+<tr><td><code>CREATION_DATE</code></td><td>Oluşturulma tarihi</td><td>DATE</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>CUSTOMER_TRX_ID</code></td><td><a href="RA_CUSTOMER_TRX_ALL.html"><code>RA_CUSTOMER_TRX_ALL</code></a></td><td>CUSTOMER_TRX_ID ile eşleşir</td></tr>
+<tr><td><code>INVENTORY_ITEM_ID</code></td><td><a href="MTL_SYSTEM_ITEMS_B.html"><code>MTL_SYSTEM_ITEMS_B</code></a></td><td>INVENTORY_ITEM_ID ile eşleşir</td></tr>
+<tr><td><code>WAREHOUSE_ID</code></td><td><a href="MTL_PARAMETERS.html"><code>MTL_PARAMETERS</code></a></td><td>ORGANIZATION_ID ile eşleşir</td></tr>
+<tr><td><code>ORG_ID</code></td><td><a href="HR_OPERATING_UNITS.html"><code>HR_OPERATING_UNITS</code></a></td><td>ORGANIZATION_ID ile eşleşir</td></tr>
+<tr><td><code>TAX_LINE_ID</code></td><td><a href="ZX_LINES.html"><code>ZX_LINES</code></a></td><td>TAX_LINE_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="RA_CUST_TRX_LINE_GL_DIST_ALL.html"><code>RA_CUST_TRX_LINE_GL_DIST_ALL</code></a>, <a href="RA_CUST_TRX_LINE_SALESREPS_ALL.html"><code>RA_CUST_TRX_LINE_SALESREPS_ALL</code></a></p>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/moduller/05-alacaklar.md#ra_customer_trx_lines_all">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo ve alan adları herkese açık EBS sorgularından derlendi, açıklamalar bu rehber için yazıldı. Tipler tahminidir, alan listeleri eksiksiz değildir. Oracle'ın resmî dokümanı değildir. Oracle ve E-Business Suite, Oracle'ın markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/RA_CUSTOMER_TRX_LINES_ALL.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

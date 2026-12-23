@@ -1,0 +1,14 @@
+{
+  "tur": "sap",
+  "program": "Oracle EBS",
+  "ad": "Oracle E-Business Suite Tablo Rehberi",
+  "ad_en": "Oracle E-Business Suite Table Guide",
+  "site": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/",
+  "depo": "https://github.com/denizcankelle/oracle.ebs.tablo.rehberi",
+  "renk": [
+    "#a8371f",
+    "#f0a08c"
+  ],
+  "uyari": "Tablo ve alan adları herkese açık EBS sorgularından derlendi, açıklamalar bu rehber için yazıldı. Tipler tahminidir, alan listeleri eksiksiz değildir. Oracle'ın resmî dokümanı değildir. Oracle ve E-Business Suite, Oracle'ın markalarıdır.",
+  "uyari_en": "Table and field names were collected from public EBS queries; the descriptions were written for this guide. Types are estimates and field lists are not complete. Not official Oracle documentation. Oracle and E-Business Suite are trademarks of Oracle."
+}

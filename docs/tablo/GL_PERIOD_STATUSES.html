@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GL_PERIOD_STATUSES tablosu: Dönemlerin uygulama bazında açık veya kapalı durumu | Oracle EBS</title>
+<meta name="description" content="Oracle EBS GL_PERIOD_STATUSES tablosu: Dönemlerin uygulama bazında açık veya kapalı durumu. 15 alanın Türkçe açıklaması ve tipi: APPLICATION_ID, LEDGER_ID, PERIOD_NAME, END_DATE, CLOSING_STATUS, SET_OF_BOOKS_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/GL_PERIOD_STATUSES.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/GL_PERIOD_STATUSES.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/GL_PERIOD_STATUSES.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Tablo Rehberi", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "GL_PERIOD_STATUSES", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/GL_PERIOD_STATUSES.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Tablo Rehberi</a> / <a href="../tablolar.html#m0">Genel Muhasebe (GL)</a></nav>
+<h1><code>GL_PERIOD_STATUSES</code> tablosu</h1>
+<p>Dönemlerin uygulama bazında açık veya kapalı durumu. Oracle EBS veritabanında, Genel Muhasebe (GL) modülünde yer alır.</p>
+<p class="not">Sorgularda görülen, açıklaması yazılmayan alanlar: <code>START_PERIOD</code></p>
+<p>Birincil anahtar: <code>APPLICATION_ID, LEDGER_ID, PERIOD_NAME</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>APPLICATION_ID</code></td><td>Uygulama kimliği</td><td>NUMBER</td></tr>
+<tr><td><code>LEDGER_ID</code></td><td>Defter</td><td>NUMBER</td></tr>
+<tr><td><code>PERIOD_NAME</code></td><td>Dönem adı</td><td>VARCHAR2</td></tr>
+<tr><td><code>END_DATE</code></td><td>Bitiş tarihi</td><td>DATE</td></tr>
+<tr><td><code>CLOSING_STATUS</code></td><td>Dönem durumu (O açık, C kapalı, F ileri, N hiç açılmadı, P kalıcı kapalı)</td><td>VARCHAR2</td></tr>
+<tr><td><code>SET_OF_BOOKS_ID</code></td><td>Defter kimliği (11i, SOB)</td><td>NUMBER</td></tr>
+<tr><td><code>START_DATE</code></td><td>Başlangıç tarihi</td><td>DATE</td></tr>
+<tr><td><code>PERIOD_YEAR</code></td><td>Dönem yılı</td><td>NUMBER</td></tr>
+<tr><td><code>ADJUSTMENT_PERIOD_FLAG</code></td><td>Düzeltme dönemi mi?</td><td>VARCHAR2</td></tr>
+<tr><td><code>EFFECTIVE_PERIOD_NUM</code></td><td>Geçerli dönem numarası</td><td>NUMBER</td></tr>
+<tr><td><code>PERIOD_NUM</code></td><td>Dönem numarası</td><td>NUMBER</td></tr>
+<tr><td><code>CREATED_BY</code></td><td>Oluşturan kullanıcı</td><td>NUMBER</td></tr>
+<tr><td><code>CREATION_DATE</code></td><td>Oluşturulma tarihi</td><td>DATE</td></tr>
+<tr><td><code>LAST_UPDATED_BY</code></td><td>Son değiştiren kullanıcı</td><td>NUMBER</td></tr>
+<tr><td><code>LAST_UPDATE_DATE</code></td><td>Son değişiklik tarihi</td><td>DATE</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>APPLICATION_ID</code></td><td><a href="FND_APPLICATION.html"><code>FND_APPLICATION</code></a></td><td>APPLICATION_ID ile eşleşir</td></tr>
+<tr><td><code>LEDGER_ID</code></td><td><a href="GL_LEDGERS.html"><code>GL_LEDGERS</code></a></td><td>LEDGER_ID ile eşleşir</td></tr>
+<tr><td><code>SET_OF_BOOKS_ID</code></td><td><a href="GL_LEDGERS.html"><code>GL_LEDGERS</code></a></td><td>LEDGER_ID ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/moduller/01-genel-muhasebe.md#gl_period_statuses">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo ve alan adları herkese açık EBS sorgularından derlendi, açıklamalar bu rehber için yazıldı. Tipler tahminidir, alan listeleri eksiksiz değildir. Oracle'ın resmî dokümanı değildir. Oracle ve E-Business Suite, Oracle'ın markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/GL_PERIOD_STATUSES.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

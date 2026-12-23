@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PA_DRAFT_INVOICES_ALL tablosu: Taslak proje faturaları | Oracle EBS</title>
+<meta name="description" content="Oracle EBS PA_DRAFT_INVOICES_ALL tablosu: Taslak proje faturaları. 20 alanın Türkçe açıklaması ve tipi: DRAFT_INVOICE_NUM, PROJECT_ID, RELEASED_DATE, APPROVED_DATE, GL_DATE, INVOICE_DATE.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/PA_DRAFT_INVOICES_ALL.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/PA_DRAFT_INVOICES_ALL.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/PA_DRAFT_INVOICES_ALL.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Tablo Rehberi", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PA_DRAFT_INVOICES_ALL", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/PA_DRAFT_INVOICES_ALL.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Tablo Rehberi</a> / <a href="../tablolar.html#m18">Projeler (PA)</a></nav>
+<h1><code>PA_DRAFT_INVOICES_ALL</code> tablosu</h1>
+<p>Taslak proje faturaları. Oracle EBS veritabanında, Projeler (PA) modülünde yer alır.</p>
+<p class="not">Bütün faaliyet birimlerini birlikte tutar: <code>ORG_ID</code> süzgeci yazın.</p>
+<p class="not">Sorgularda görülen, açıklaması yazılmayan alanlar: <code>BILL_THROUGH_DATE</code>, <code>CANCELED_FLAG</code>, <code>CONCESSION_FLAG</code>, <code>CREDIT_MEMO_REASON_CODE</code>, <code>DRAFT_INVOICE_NUM_CREDITED</code>, <code>RA_INVOICE_NUMBER</code>, <code>RELEASED_BY_PERSON_ID</code>, <code>WRITE_OFF_FLAG</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>DRAFT_INVOICE_NUM</code></td><td>Taslak fatura numarası</td><td>NUMBER</td></tr>
+<tr><td><code>PROJECT_ID</code></td><td>Proje</td><td>NUMBER</td></tr>
+<tr><td><code>RELEASED_DATE</code></td><td>Serbest bırakıldığı tarih</td><td>DATE</td></tr>
+<tr><td><code>APPROVED_DATE</code></td><td>Onay tarihi</td><td>DATE</td></tr>
+<tr><td><code>GL_DATE</code></td><td>Muhasebe (GL) tarihi</td><td>DATE</td></tr>
+<tr><td><code>INVOICE_DATE</code></td><td>Fatura tarihi</td><td>DATE</td></tr>
+<tr><td><code>UNBILLED_RECEIVABLE_DR</code></td><td>Faturalanmamış alacak</td><td>NUMBER</td></tr>
+<tr><td><code>UNEARNED_REVENUE_CR</code></td><td>Kazanılmamış gelir</td><td>NUMBER</td></tr>
+<tr><td><code>AGREEMENT_ID</code></td><td>Sözleşme kimliği *</td><td>NUMBER</td></tr>
+<tr><td><code>CUSTOMER_ID</code></td><td>Müşteri kimliği *</td><td>NUMBER</td></tr>
+<tr><td><code>ORG_ID</code></td><td>Faaliyet birimi (org_id) *</td><td>NUMBER</td></tr>
+<tr><td><code>PA_DATE</code></td><td>Proje tarihi *</td><td>DATE</td></tr>
+<tr><td><code>PROGRAM_UPDATE_DATE</code></td><td>Programın güncelleme tarihi *</td><td>DATE</td></tr>
+<tr><td><code>REQUEST_ID</code></td><td>Eşzamanlı istek *</td><td>NUMBER</td></tr>
+<tr><td><code>TRANSFER_REJECTION_REASON</code></td><td>Aktarım ret nedeni *</td><td>VARCHAR2</td></tr>
+<tr><td><code>TRANSFER_STATUS_CODE</code></td><td>Aktarma durumu *</td><td>VARCHAR2</td></tr>
+<tr><td><code>CREATED_BY</code></td><td>Oluşturan kullanıcı</td><td>NUMBER</td></tr>
+<tr><td><code>CREATION_DATE</code></td><td>Oluşturulma tarihi</td><td>DATE</td></tr>
+<tr><td><code>LAST_UPDATED_BY</code></td><td>Son değiştiren kullanıcı</td><td>NUMBER</td></tr>
+<tr><td><code>LAST_UPDATE_DATE</code></td><td>Son değişiklik tarihi</td><td>DATE</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>PROJECT_ID</code></td><td><a href="PA_PROJECTS_ALL.html"><code>PA_PROJECTS_ALL</code></a></td><td>PROJECT_ID ile eşleşir</td></tr>
+<tr><td><code>AGREEMENT_ID</code></td><td><a href="PA_AGREEMENTS_ALL.html"><code>PA_AGREEMENTS_ALL</code></a></td><td>AGREEMENT_ID ile eşleşir</td></tr>
+<tr><td><code>CUSTOMER_ID</code></td><td><a href="HZ_CUST_ACCOUNTS.html"><code>HZ_CUST_ACCOUNTS</code></a></td><td>CUST_ACCOUNT_ID ile eşleşir</td></tr>
+<tr><td><code>ORG_ID</code></td><td><a href="HR_OPERATING_UNITS.html"><code>HR_OPERATING_UNITS</code></a></td><td>ORGANIZATION_ID ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/moduller/19-proje.md#pa_draft_invoices_all">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo ve alan adları herkese açık EBS sorgularından derlendi, açıklamalar bu rehber için yazıldı. Tipler tahminidir, alan listeleri eksiksiz değildir. Oracle'ın resmî dokümanı değildir. Oracle ve E-Business Suite, Oracle'ın markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/PA_DRAFT_INVOICES_ALL.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

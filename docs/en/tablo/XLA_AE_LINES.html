@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>XLA_AE_LINES table: Subledger journal entry lines | Oracle EBS</title>
+<meta name="description" content="Oracle EBS table XLA_AE_LINES: Subledger journal entry lines. Descriptions and types of its 27 fields: AE_HEADER_ID, AE_LINE_NUM, CODE_COMBINATION_ID, APPLICATION_ID, ACCOUNTED_DR, ENTERED_CR.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/XLA_AE_LINES.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/XLA_AE_LINES.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/XLA_AE_LINES.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Table Guide", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "XLA_AE_LINES", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/XLA_AE_LINES.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Table Guide</a> / <a href="../tablolar.html#m1">Subledger Accounting (XLA)</a></nav>
+<h1><code>XLA_AE_LINES</code> table</h1>
+<p>Subledger journal entry lines. Part of the Subledger Accounting (XLA) module in the Oracle EBS database.</p>
+<p class="not">Fields seen in queries, without a description: <code>BUSINESS_CLASS_CODE</code></p>
+<p>Primary key: <code>AE_HEADER_ID, AE_LINE_NUM</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>AE_HEADER_ID</code></td><td>Subledger journal entry header</td><td>NUMBER</td></tr>
+<tr><td><code>AE_LINE_NUM</code></td><td>Subledger journal entry line number</td><td>NUMBER</td></tr>
+<tr><td><code>CODE_COMBINATION_ID</code></td><td>Account combination ID</td><td>NUMBER</td></tr>
+<tr><td><code>APPLICATION_ID</code></td><td>Application</td><td>NUMBER</td></tr>
+<tr><td><code>ACCOUNTED_DR</code></td><td>Debit (ledger currency)</td><td>NUMBER</td></tr>
+<tr><td><code>ENTERED_CR</code></td><td>Credit (transaction currency)</td><td>NUMBER</td></tr>
+<tr><td><code>ENTERED_DR</code></td><td>Debit (transaction currency)</td><td>NUMBER</td></tr>
+<tr><td><code>ACCOUNTED_CR</code></td><td>Credit (ledger currency)</td><td>NUMBER</td></tr>
+<tr><td><code>GL_SL_LINK_ID</code></td><td>Subledger link ID</td><td>NUMBER</td></tr>
+<tr><td><code>DESCRIPTION</code></td><td>Description</td><td>VARCHAR2</td></tr>
+<tr><td><code>ACCOUNTING_CLASS_CODE</code></td><td>Accounting class</td><td>VARCHAR2</td></tr>
+<tr><td><code>GL_SL_LINK_TABLE</code></td><td>Subledger link table</td><td>VARCHAR2</td></tr>
+<tr><td><code>CURRENCY_CODE</code></td><td>Currency</td><td>VARCHAR2</td></tr>
+<tr><td><code>CURRENCY_CONVERSION_DATE</code></td><td>Currency conversion date</td><td>DATE</td></tr>
+<tr><td><code>CURRENCY_CONVERSION_RATE</code></td><td>Currency conversion rate</td><td>NUMBER</td></tr>
+<tr><td><code>DISPLAYED_LINE_NUMBER</code></td><td>Displayed line number</td><td>NUMBER</td></tr>
+<tr><td><code>LEDGER_ID</code></td><td>Ledger</td><td>NUMBER</td></tr>
+<tr><td><code>PARTY_ID</code></td><td>Party</td><td>NUMBER</td></tr>
+<tr><td><code>PARTY_TYPE_CODE</code></td><td>Party type code (C customer, S supplier)</td><td>VARCHAR2</td></tr>
+<tr><td><code>PARTY_SITE_ID</code></td><td>Party site</td><td>NUMBER</td></tr>
+<tr><td><code>ACCOUNTING_DATE</code></td><td>Accounting date</td><td>DATE</td></tr>
+<tr><td><code>CURRENCY_CONVERSION_TYPE</code></td><td>Currency conversion type</td><td>VARCHAR2</td></tr>
+<tr><td><code>JGZZ_RECON_REF</code></td><td>Reconciliation reference</td><td>VARCHAR2</td></tr>
+<tr><td><code>SOURCE_ID</code></td><td>Source</td><td>NUMBER</td></tr>
+<tr><td><code>SOURCE_TABLE</code></td><td>Source table</td><td>VARCHAR2</td></tr>
+<tr><td><code>ENCUMBRANCE_TYPE_ID</code></td><td>Encumbrance type *</td><td>NUMBER</td></tr>
+<tr><td><code>CREATION_DATE</code></td><td>Creation date</td><td>DATE</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>AE_HEADER_ID</code></td><td><a href="XLA_AE_HEADERS.html"><code>XLA_AE_HEADERS</code></a></td><td>matches AE_HEADER_ID</td></tr>
+<tr><td><code>CODE_COMBINATION_ID</code></td><td><a href="GL_CODE_COMBINATIONS.html"><code>GL_CODE_COMBINATIONS</code></a></td><td>matches CODE_COMBINATION_ID</td></tr>
+<tr><td><code>APPLICATION_ID</code></td><td><a href="FND_APPLICATION.html"><code>FND_APPLICATION</code></a></td><td>matches APPLICATION_ID</td></tr>
+<tr><td><code>CURRENCY_CODE</code></td><td><a href="FND_CURRENCIES.html"><code>FND_CURRENCIES</code></a></td><td>matches CURRENCY_CODE</td></tr>
+<tr><td><code>LEDGER_ID</code></td><td><a href="GL_LEDGERS.html"><code>GL_LEDGERS</code></a></td><td>matches LEDGER_ID</td></tr>
+<tr><td><code>PARTY_ID</code></td><td><a href="HZ_PARTIES.html"><code>HZ_PARTIES</code></a></td><td>matches PARTY_ID</td></tr>
+<tr><td><code>PARTY_SITE_ID</code></td><td><a href="HZ_PARTY_SITES.html"><code>HZ_PARTY_SITES</code></a></td><td>matches PARTY_SITE_ID</td></tr>
+<tr><td><code>ENCUMBRANCE_TYPE_ID</code></td><td><a href="GL_ENCUMBRANCE_TYPES.html"><code>GL_ENCUMBRANCE_TYPES</code></a></td><td>matches ENCUMBRANCE_TYPE_ID</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/en/modules/02-alt-defter.md#xla_ae_lines">Open on GitHub</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Table and field names were collected from public EBS queries; the descriptions were written for this guide. Types are estimates and field lists are not complete. Not official Oracle documentation. Oracle and E-Business Suite are trademarks of Oracle.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/XLA_AE_LINES.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

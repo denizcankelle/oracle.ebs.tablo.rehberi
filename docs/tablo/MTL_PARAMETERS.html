@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MTL_PARAMETERS tablosu: Depo organizasyonları ve ayarları | Oracle EBS</title>
+<meta name="description" content="Oracle EBS MTL_PARAMETERS tablosu: Depo organizasyonları ve ayarları. 23 alanın Türkçe açıklaması ve tipi: ORGANIZATION_ID, ORGANIZATION_CODE, MASTER_ORGANIZATION_ID, PRIMARY_COST_METHOD, PROCESS_ENABLED_FLAG, COST_ORGANIZATION_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/MTL_PARAMETERS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/MTL_PARAMETERS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/MTL_PARAMETERS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Tablo Rehberi", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "MTL_PARAMETERS", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/MTL_PARAMETERS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Tablo Rehberi</a> / <a href="../tablolar.html#m12">Stok Kartı ve Tanımlar (INV)</a></nav>
+<h1><code>MTL_PARAMETERS</code> tablosu</h1>
+<p>Depo organizasyonları ve ayarları. Oracle EBS veritabanında, Stok Kartı ve Tanımlar (INV) modülünde yer alır.</p>
+<p class="not">Sorgularda görülen, açıklaması yazılmayan alanlar: <code>DEFAULT_MATERIAL_COST_ID</code>, <code>STOCK_LOCATOR_CONTROL_CODE</code></p>
+<p>Birincil anahtar: <code>ORGANIZATION_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>ORGANIZATION_ID</code></td><td>Depo organizasyonu kimliği</td><td>NUMBER</td></tr>
+<tr><td><code>ORGANIZATION_CODE</code></td><td>Organizasyon kodu</td><td>VARCHAR2</td></tr>
+<tr><td><code>MASTER_ORGANIZATION_ID</code></td><td>Ana (master) organizasyon</td><td>NUMBER</td></tr>
+<tr><td><code>PRIMARY_COST_METHOD</code></td><td>Birincil maliyet yöntemi (1 standart, 2 ortalama, 5 FIFO, 6 LIFO)</td><td>NUMBER</td></tr>
+<tr><td><code>PROCESS_ENABLED_FLAG</code></td><td>Proses üretim açık mı?</td><td>VARCHAR2</td></tr>
+<tr><td><code>COST_ORGANIZATION_ID</code></td><td>Maliyet organizasyonu</td><td>NUMBER</td></tr>
+<tr><td><code>DEFAULT_COST_GROUP_ID</code></td><td>Varsayılan maliyet grubu</td><td>NUMBER</td></tr>
+<tr><td><code>COST_GROUP_ACCOUNTING</code></td><td>Maliyet grubu muhasebesi</td><td>NUMBER</td></tr>
+<tr><td><code>MATERIAL_ACCOUNT</code></td><td>Malzeme hesabı</td><td>NUMBER</td></tr>
+<tr><td><code>AVG_RATES_COST_TYPE_ID</code></td><td>Ortalama ücret maliyet türü</td><td>NUMBER</td></tr>
+<tr><td><code>CALENDAR_CODE</code></td><td>Takvim kodu</td><td>VARCHAR2</td></tr>
+<tr><td><code>EAM_ENABLED_FLAG</code></td><td>Bakım modülü (eAM) açık mı?</td><td>VARCHAR2</td></tr>
+<tr><td><code>MAINT_ORGANIZATION_ID</code></td><td>Bakım organizasyonu</td><td>NUMBER</td></tr>
+<tr><td><code>WMS_ENABLED_FLAG</code></td><td>Gelişmiş depo (WMS) açık mı?</td><td>VARCHAR2</td></tr>
+<tr><td><code>LCM_ENABLED_FLAG</code></td><td>Ek alış maliyeti açık mı?</td><td>VARCHAR2</td></tr>
+<tr><td><code>MATERIAL_OVERHEAD_ACCOUNT</code></td><td>Malzeme genel gider hesabı</td><td>NUMBER</td></tr>
+<tr><td><code>OUTSIDE_PROCESSING_ACCOUNT</code></td><td>Fason hesabı</td><td>NUMBER</td></tr>
+<tr><td><code>OVERHEAD_ACCOUNT</code></td><td>Genel gider hesabı</td><td>NUMBER</td></tr>
+<tr><td><code>RESOURCE_ACCOUNT</code></td><td>Kaynak hesabı</td><td>NUMBER</td></tr>
+<tr><td><code>EXPENSE_ACCOUNT</code></td><td>Gider hesabı</td><td>NUMBER</td></tr>
+<tr><td><code>INTRANSIT_INV_ACCOUNT</code></td><td>Yoldaki mal hesabı</td><td>NUMBER</td></tr>
+<tr><td><code>CREATION_DATE</code></td><td>Oluşturulma tarihi</td><td>DATE</td></tr>
+<tr><td><code>LAST_UPDATE_DATE</code></td><td>Son değişiklik tarihi</td><td>DATE</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>ORGANIZATION_ID</code></td><td><a href="HR_ALL_ORGANIZATION_UNITS.html"><code>HR_ALL_ORGANIZATION_UNITS</code></a></td><td>ORGANIZATION_ID ile eşleşir</td></tr>
+<tr><td><code>MATERIAL_ACCOUNT</code></td><td><a href="GL_CODE_COMBINATIONS.html"><code>GL_CODE_COMBINATIONS</code></a></td><td>CODE_COMBINATION_ID ile eşleşir</td></tr>
+<tr><td><code>EXPENSE_ACCOUNT</code></td><td><a href="GL_CODE_COMBINATIONS.html"><code>GL_CODE_COMBINATIONS</code></a></td><td>CODE_COMBINATION_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="FINANCIALS_SYSTEM_PARAMS_ALL.html"><code>FINANCIALS_SYSTEM_PARAMS_ALL</code></a>, <a href="RA_CUSTOMER_TRX_LINES_ALL.html"><code>RA_CUSTOMER_TRX_LINES_ALL</code></a>, <a href="RA_INTERFACE_LINES_ALL.html"><code>RA_INTERFACE_LINES_ALL</code></a>, <a href="HZ_CUST_SITE_USES_ALL.html"><code>HZ_CUST_SITE_USES_ALL</code></a>, <a href="PO_REQUISITION_LINES_ALL.html"><code>PO_REQUISITION_LINES_ALL</code></a>, <a href="PO_LINE_LOCATIONS_ALL.html"><code>PO_LINE_LOCATIONS_ALL</code></a>, <a href="PO_DISTRIBUTIONS_ALL.html"><code>PO_DISTRIBUTIONS_ALL</code></a>, <a href="PO_LINES_INTERFACE.html"><code>PO_LINES_INTERFACE</code></a>, <a href="PO_REQUISITIONS_INTERFACE_ALL.html"><code>PO_REQUISITIONS_INTERFACE_ALL</code></a>, <a href="RCV_SHIPMENT_LINES.html"><code>RCV_SHIPMENT_LINES</code></a>, <a href="RCV_TRANSACTIONS_INTERFACE.html"><code>RCV_TRANSACTIONS_INTERFACE</code></a>, <a href="MTL_SUPPLY.html"><code>MTL_SUPPLY</code></a>, <a href="OE_ORDER_HEADERS_ALL.html"><code>OE_ORDER_HEADERS_ALL</code></a>, <a href="OE_ORDER_LINES_ALL.html"><code>OE_ORDER_LINES_ALL</code></a>, <a href="OE_TRANSACTION_TYPES_ALL.html"><code>OE_TRANSACTION_TYPES_ALL</code></a>, <a href="OE_LINES_IFACE_ALL.html"><code>OE_LINES_IFACE_ALL</code></a>, <a href="OE_SETS.html"><code>OE_SETS</code></a>, <a href="MTL_SYSTEM_ITEMS_B.html"><code>MTL_SYSTEM_ITEMS_B</code></a>, <a href="MTL_ITEM_SUB_INVENTORIES.html"><code>MTL_ITEM_SUB_INVENTORIES</code></a>, <a href="MTL_MATERIAL_TRANSACTIONS.html"><code>MTL_MATERIAL_TRANSACTIONS</code></a>, <a href="MTL_INTERORG_PARAMETERS.html"><code>MTL_INTERORG_PARAMETERS</code></a>, <a href="CST_ITEM_COST_DETAILS.html"><code>CST_ITEM_COST_DETAILS</code></a>, <a href="MRP_SR_RECEIPT_ORG.html"><code>MRP_SR_RECEIPT_ORG</code></a>, <a href="MRP_SR_SOURCE_ORG.html"><code>MRP_SR_SOURCE_ORG</code></a>, <a href="HR_LOCATIONS_ALL.html"><code>HR_LOCATIONS_ALL</code></a></p>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/moduller/13-stok-tanim.md#mtl_parameters">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo ve alan adları herkese açık EBS sorgularından derlendi, açıklamalar bu rehber için yazıldı. Tipler tahminidir, alan listeleri eksiksiz değildir. Oracle'ın resmî dokümanı değildir. Oracle ve E-Business Suite, Oracle'ın markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/MTL_PARAMETERS.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

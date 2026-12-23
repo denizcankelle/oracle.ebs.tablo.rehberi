@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RCV_TRANSACTIONS_INTERFACE tablosu: Mal kabul aktarım satırları | Oracle EBS</title>
+<meta name="description" content="Oracle EBS RCV_TRANSACTIONS_INTERFACE tablosu: Mal kabul aktarım satırları. 9 alanın Türkçe açıklaması ve tipi: TO_ORGANIZATION_ID, DESTINATION_TYPE_CODE, PROCESSING_STATUS_CODE, TRANSACTION_DATE, TRANSACTION_STATUS_CODE, TRANSACTION_TYPE.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/RCV_TRANSACTIONS_INTERFACE.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/RCV_TRANSACTIONS_INTERFACE.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/RCV_TRANSACTIONS_INTERFACE.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Tablo Rehberi", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "RCV_TRANSACTIONS_INTERFACE", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/RCV_TRANSACTIONS_INTERFACE.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Tablo Rehberi</a> / <a href="../tablolar.html#m9">Satınalma (PO)</a></nav>
+<h1><code>RCV_TRANSACTIONS_INTERFACE</code> tablosu</h1>
+<p>Mal kabul aktarım satırları. Oracle EBS veritabanında, Satınalma (PO) modülünde yer alır.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>TO_ORGANIZATION_ID</code></td><td>Alan organizasyon</td><td>NUMBER</td></tr>
+<tr><td><code>DESTINATION_TYPE_CODE</code></td><td>Hedef türü (stok, gider, üretim)</td><td>VARCHAR2</td></tr>
+<tr><td><code>PROCESSING_STATUS_CODE</code></td><td>İşlenme durumu</td><td>VARCHAR2</td></tr>
+<tr><td><code>TRANSACTION_DATE</code></td><td>Hareket tarihi</td><td>DATE</td></tr>
+<tr><td><code>TRANSACTION_STATUS_CODE</code></td><td>Hareket durumu</td><td>VARCHAR2</td></tr>
+<tr><td><code>TRANSACTION_TYPE</code></td><td>Hareket türü</td><td>VARCHAR2</td></tr>
+<tr><td><code>WIP_ENTITY_ID</code></td><td>İş emri</td><td>NUMBER</td></tr>
+<tr><td><code>INTERFACE_TRANSACTION_ID</code></td><td>Aktarım hareketi *</td><td>NUMBER</td></tr>
+<tr><td><code>CREATION_DATE</code></td><td>Oluşturulma tarihi</td><td>DATE</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>TO_ORGANIZATION_ID</code></td><td><a href="MTL_PARAMETERS.html"><code>MTL_PARAMETERS</code></a></td><td>ORGANIZATION_ID ile eşleşir</td></tr>
+<tr><td><code>WIP_ENTITY_ID</code></td><td><a href="WIP_ENTITIES.html"><code>WIP_ENTITIES</code></a></td><td>WIP_ENTITY_ID ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/moduller/10-satinalma.md#rcv_transactions_interface">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo ve alan adları herkese açık EBS sorgularından derlendi, açıklamalar bu rehber için yazıldı. Tipler tahminidir, alan listeleri eksiksiz değildir. Oracle'ın resmî dokümanı değildir. Oracle ve E-Business Suite, Oracle'ın markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/RCV_TRANSACTIONS_INTERFACE.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

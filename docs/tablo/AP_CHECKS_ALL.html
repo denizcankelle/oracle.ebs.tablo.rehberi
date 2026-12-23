@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AP_CHECKS_ALL tablosu: Ödemeler (çek, havale, EFT) | Oracle EBS</title>
+<meta name="description" content="Oracle EBS AP_CHECKS_ALL tablosu: Ödemeler (çek, havale, EFT). 35 alanın Türkçe açıklaması ve tipi: CHECK_ID, CHECK_NUMBER, CHECK_DATE, STATUS_LOOKUP_CODE, AMOUNT, DOC_SEQUENCE_VALUE.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/AP_CHECKS_ALL.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/AP_CHECKS_ALL.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/AP_CHECKS_ALL.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Tablo Rehberi", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "AP_CHECKS_ALL", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/AP_CHECKS_ALL.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Tablo Rehberi</a> / <a href="../tablolar.html#m2">Borçlar (AP)</a></nav>
+<h1><code>AP_CHECKS_ALL</code> tablosu</h1>
+<p>Ödemeler (çek, havale, EFT). Oracle EBS veritabanında, Borçlar (AP) modülünde yer alır.</p>
+<p class="not">Bütün faaliyet birimlerini birlikte tutar: <code>ORG_ID</code> süzgeci yazın.</p>
+<p class="not">Sorgularda görülen, açıklaması yazılmayan alanlar: <code>CLEARED_BASE_AMOUNT</code>, <code>CLEARED_DATE</code>, <code>MAX_AIPA_INVOICE_ID</code>, <code>REMIT_TO_SUPPLIER_NAME</code>, <code>REMIT_TO_SUPPLIER_SITE</code></p>
+<p>Birincil anahtar: <code>CHECK_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>CHECK_ID</code></td><td>Ödeme (çek)</td><td>NUMBER</td></tr>
+<tr><td><code>CHECK_NUMBER</code></td><td>Ödeme (çek) numarası</td><td>NUMBER</td></tr>
+<tr><td><code>CHECK_DATE</code></td><td>Ödeme tarihi</td><td>DATE</td></tr>
+<tr><td><code>STATUS_LOOKUP_CODE</code></td><td>Durum (ödeme): NEGOTIABLE, CLEARED, VOIDED</td><td>VARCHAR2</td></tr>
+<tr><td><code>AMOUNT</code></td><td>Tutar</td><td>NUMBER</td></tr>
+<tr><td><code>DOC_SEQUENCE_VALUE</code></td><td>Belge sıra numarası</td><td>NUMBER</td></tr>
+<tr><td><code>CE_BANK_ACCT_USE_ID</code></td><td>Banka hesabı kullanım kaydı</td><td>NUMBER</td></tr>
+<tr><td><code>VENDOR_ID</code></td><td>Tedarikçi</td><td>NUMBER</td></tr>
+<tr><td><code>VENDOR_NAME</code></td><td>Tedarikçi adı</td><td>VARCHAR2</td></tr>
+<tr><td><code>CURRENCY_CODE</code></td><td>Para birimi</td><td>VARCHAR2</td></tr>
+<tr><td><code>PAYMENT_METHOD_CODE</code></td><td>Ödeme yöntemi</td><td>VARCHAR2</td></tr>
+<tr><td><code>VOID_DATE</code></td><td>Geçersiz kılınma tarihi</td><td>DATE</td></tr>
+<tr><td><code>ORG_ID</code></td><td>Faaliyet birimi (org_id)</td><td>NUMBER</td></tr>
+<tr><td><code>BANK_ACCOUNT_NAME</code></td><td>Banka hesabı adı</td><td>VARCHAR2</td></tr>
+<tr><td><code>BASE_AMOUNT</code></td><td>Tutar (şirket para birimi)</td><td>NUMBER</td></tr>
+<tr><td><code>CLEARED_AMOUNT</code></td><td>Bankada gerçekleşen tutar</td><td>NUMBER</td></tr>
+<tr><td><code>STOPPED_DATE</code></td><td>Durdurulma tarihi</td><td>DATE</td></tr>
+<tr><td><code>TREASURY_PAY_DATE</code></td><td>Hazine ödeme tarihi</td><td>DATE</td></tr>
+<tr><td><code>EXCHANGE_RATE</code></td><td>Kur değeri</td><td>NUMBER</td></tr>
+<tr><td><code>PAYMENT_DOCUMENT_ID</code></td><td>Ödeme belgesi (çek stoku)</td><td>NUMBER</td></tr>
+<tr><td><code>PAYMENT_PROFILE_ID</code></td><td>Ödeme profili</td><td>NUMBER</td></tr>
+<tr><td><code>CHECKRUN_ID</code></td><td>Ödeme toplu işi</td><td>NUMBER</td></tr>
+<tr><td><code>FUTURE_PAY_DUE_DATE</code></td><td>Vadeli ödemenin vadesi</td><td>DATE</td></tr>
+<tr><td><code>PARTY_ID</code></td><td>Taraf</td><td>NUMBER</td></tr>
+<tr><td><code>VENDOR_SITE_CODE</code></td><td>Tedarikçi adres kodu</td><td>VARCHAR2</td></tr>
+<tr><td><code>BANK_ACCOUNT_NUM</code></td><td>Banka hesap numarası</td><td>VARCHAR2</td></tr>
+<tr><td><code>CHECKRUN_NAME</code></td><td>Ödeme toplu işi adı</td><td>VARCHAR2</td></tr>
+<tr><td><code>EXCHANGE_DATE</code></td><td>Kur günü</td><td>DATE</td></tr>
+<tr><td><code>EXCHANGE_RATE_TYPE</code></td><td>Kur türü (belge)</td><td>VARCHAR2</td></tr>
+<tr><td><code>PARTY_SITE_ID</code></td><td>Tarafın adresi</td><td>NUMBER</td></tr>
+<tr><td><code>VENDOR_SITE_ID</code></td><td>Tedarikçi adresi</td><td>NUMBER</td></tr>
+<tr><td><code>CREATED_BY</code></td><td>Oluşturan kullanıcı</td><td>NUMBER</td></tr>
+<tr><td><code>CREATION_DATE</code></td><td>Oluşturulma tarihi</td><td>DATE</td></tr>
+<tr><td><code>LAST_UPDATED_BY</code></td><td>Son değiştiren kullanıcı</td><td>NUMBER</td></tr>
+<tr><td><code>LAST_UPDATE_DATE</code></td><td>Son değişiklik tarihi</td><td>DATE</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>CE_BANK_ACCT_USE_ID</code></td><td><a href="CE_BANK_ACCT_USES_ALL.html"><code>CE_BANK_ACCT_USES_ALL</code></a></td><td>BANK_ACCT_USE_ID ile eşleşir</td></tr>
+<tr><td><code>VENDOR_ID</code></td><td><a href="AP_SUPPLIERS.html"><code>AP_SUPPLIERS</code></a></td><td>VENDOR_ID ile eşleşir</td></tr>
+<tr><td><code>CURRENCY_CODE</code></td><td><a href="FND_CURRENCIES.html"><code>FND_CURRENCIES</code></a></td><td>CURRENCY_CODE ile eşleşir</td></tr>
+<tr><td><code>ORG_ID</code></td><td><a href="HR_OPERATING_UNITS.html"><code>HR_OPERATING_UNITS</code></a></td><td>ORGANIZATION_ID ile eşleşir</td></tr>
+<tr><td><code>CHECKRUN_ID</code></td><td><a href="AP_INV_SELECTION_CRITERIA_ALL.html"><code>AP_INV_SELECTION_CRITERIA_ALL</code></a></td><td>CHECKRUN_ID ile eşleşir</td></tr>
+<tr><td><code>PARTY_ID</code></td><td><a href="HZ_PARTIES.html"><code>HZ_PARTIES</code></a></td><td>PARTY_ID ile eşleşir</td></tr>
+<tr><td><code>PARTY_SITE_ID</code></td><td><a href="HZ_PARTY_SITES.html"><code>HZ_PARTY_SITES</code></a></td><td>PARTY_SITE_ID ile eşleşir</td></tr>
+<tr><td><code>VENDOR_SITE_ID</code></td><td><a href="AP_SUPPLIER_SITES_ALL.html"><code>AP_SUPPLIER_SITES_ALL</code></a></td><td>VENDOR_SITE_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="AP_INVOICE_PAYMENTS_ALL.html"><code>AP_INVOICE_PAYMENTS_ALL</code></a>, <a href="AP_PAYMENT_HISTORY_ALL.html"><code>AP_PAYMENT_HISTORY_ALL</code></a></p>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/moduller/03-borclar.md#ap_checks_all">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo ve alan adları herkese açık EBS sorgularından derlendi, açıklamalar bu rehber için yazıldı. Tipler tahminidir, alan listeleri eksiksiz değildir. Oracle'ın resmî dokümanı değildir. Oracle ve E-Business Suite, Oracle'ın markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/AP_CHECKS_ALL.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

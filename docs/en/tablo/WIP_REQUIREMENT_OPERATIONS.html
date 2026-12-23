@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WIP_REQUIREMENT_OPERATIONS table: Material requirements of a job | Oracle EBS</title>
+<meta name="description" content="Oracle EBS table WIP_REQUIREMENT_OPERATIONS: Material requirements of a job. Descriptions and types of its 17 fields: ORGANIZATION_ID, WIP_ENTITY_ID, INVENTORY_ITEM_ID, WIP_SUPPLY_TYPE, QUANTITY_ISSUED, OPERATION_SEQ_NUM.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/WIP_REQUIREMENT_OPERATIONS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/WIP_REQUIREMENT_OPERATIONS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/WIP_REQUIREMENT_OPERATIONS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Table Guide", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "WIP_REQUIREMENT_OPERATIONS", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/WIP_REQUIREMENT_OPERATIONS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Table Guide</a> / <a href="../tablolar.html#m15">Manufacturing (WIP and BOM)</a></nav>
+<h1><code>WIP_REQUIREMENT_OPERATIONS</code> table</h1>
+<p>Material requirements of a job. Part of the Manufacturing (WIP and BOM) module in the Oracle EBS database.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>ORGANIZATION_ID</code></td><td>Organization</td><td>NUMBER</td></tr>
+<tr><td><code>WIP_ENTITY_ID</code></td><td>Job (work order)</td><td>NUMBER</td></tr>
+<tr><td><code>INVENTORY_ITEM_ID</code></td><td>Inventory item ID</td><td>NUMBER</td></tr>
+<tr><td><code>WIP_SUPPLY_TYPE</code></td><td>WIP supply type</td><td>NUMBER</td></tr>
+<tr><td><code>QUANTITY_ISSUED</code></td><td>Quantity issued</td><td>NUMBER</td></tr>
+<tr><td><code>OPERATION_SEQ_NUM</code></td><td>Operation sequence number</td><td>NUMBER</td></tr>
+<tr><td><code>REQUIRED_QUANTITY</code></td><td>Required quantity</td><td>NUMBER</td></tr>
+<tr><td><code>BASIS_TYPE</code></td><td>Basis type (item, lot)</td><td>VARCHAR2</td></tr>
+<tr><td><code>QUANTITY_PER_ASSEMBLY</code></td><td>Quantity per assembly</td><td>NUMBER</td></tr>
+<tr><td><code>COMPONENT_YIELD_FACTOR</code></td><td>Component yield factor</td><td>NUMBER</td></tr>
+<tr><td><code>DEPARTMENT_ID</code></td><td>Department</td><td>NUMBER</td></tr>
+<tr><td><code>SUPPLY_LOCATOR_ID</code></td><td>Supply locator</td><td>NUMBER</td></tr>
+<tr><td><code>DATE_REQUIRED</code></td><td>Date required</td><td>DATE</td></tr>
+<tr><td><code>SUPPLY_SUBINVENTORY</code></td><td>Supply subinventory</td><td>VARCHAR2</td></tr>
+<tr><td><code>COMPONENT_SEQUENCE_ID</code></td><td>Component sequence</td><td>NUMBER</td></tr>
+<tr><td><code>MRP_NET_FLAG</code></td><td>MRP net flag</td><td>VARCHAR2</td></tr>
+<tr><td><code>REPETITIVE_SCHEDULE_ID</code></td><td>Repetitive schedule</td><td>NUMBER</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>WIP_ENTITY_ID</code></td><td><a href="WIP_ENTITIES.html"><code>WIP_ENTITIES</code></a></td><td>matches WIP_ENTITY_ID</td></tr>
+<tr><td><code>INVENTORY_ITEM_ID</code></td><td><a href="MTL_SYSTEM_ITEMS_B.html"><code>MTL_SYSTEM_ITEMS_B</code></a></td><td>matches INVENTORY_ITEM_ID</td></tr>
+<tr><td><code>DEPARTMENT_ID</code></td><td><a href="BOM_DEPARTMENTS.html"><code>BOM_DEPARTMENTS</code></a></td><td>matches DEPARTMENT_ID</td></tr>
+<tr><td><code>COMPONENT_SEQUENCE_ID</code></td><td><a href="BOM_COMPONENTS_B.html"><code>BOM_COMPONENTS_B</code></a></td><td>matches COMPONENT_SEQUENCE_ID</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/en/modules/16-uretim.md#wip_requirement_operations">Open on GitHub</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Table and field names were collected from public EBS queries; the descriptions were written for this guide. Types are estimates and field lists are not complete. Not official Oracle documentation. Oracle and E-Business Suite are trademarks of Oracle.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/WIP_REQUIREMENT_OPERATIONS.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OE_ORDER_HEADERS_ALL table: Sales order headers | Oracle EBS</title>
+<meta name="description" content="Oracle EBS table OE_ORDER_HEADERS_ALL: Sales order headers. Descriptions and types of its 38 fields: HEADER_ID, ORDER_NUMBER, ORDER_TYPE_ID, SOLD_TO_ORG_ID, CUST_PO_NUMBER, ORG_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/OE_ORDER_HEADERS_ALL.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/OE_ORDER_HEADERS_ALL.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/OE_ORDER_HEADERS_ALL.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Table Guide", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "OE_ORDER_HEADERS_ALL", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/OE_ORDER_HEADERS_ALL.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Table Guide</a> / <a href="../tablolar.html#m10">Order Management (OM)</a></nav>
+<h1><code>OE_ORDER_HEADERS_ALL</code> table</h1>
+<p>Sales order headers. Part of the Order Management (OM) module in the Oracle EBS database.</p>
+<p class="not">Holds all operating units together: filter on <code>ORG_ID</code>.</p>
+<p class="not">Fields seen in queries, without a description: <code>BOOKED_DATE</code>, <code>CUSTOMER_PREFERENCE_SET_CODE</code>, <code>DELIVER_TO_ORG_ID</code>, <code>QUOTE_DATE</code></p>
+<p>Primary key: <code>HEADER_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>HEADER_ID</code></td><td>Order ID</td><td>NUMBER</td></tr>
+<tr><td><code>ORDER_NUMBER</code></td><td>Order number</td><td>NUMBER</td></tr>
+<tr><td><code>ORDER_TYPE_ID</code></td><td>Order type</td><td>NUMBER</td></tr>
+<tr><td><code>SOLD_TO_ORG_ID</code></td><td>Sold-to customer account</td><td>NUMBER</td></tr>
+<tr><td><code>CUST_PO_NUMBER</code></td><td>Customer purchase order number</td><td>VARCHAR2</td></tr>
+<tr><td><code>ORG_ID</code></td><td>Operating unit (org_id)</td><td>NUMBER</td></tr>
+<tr><td><code>ORDERED_DATE</code></td><td>Ordered date</td><td>DATE</td></tr>
+<tr><td><code>TRANSACTIONAL_CURR_CODE</code></td><td>Transactional currency code</td><td>VARCHAR2</td></tr>
+<tr><td><code>FOB_POINT_CODE</code></td><td>FOB point code</td><td>VARCHAR2</td></tr>
+<tr><td><code>FREIGHT_TERMS_CODE</code></td><td>Freight terms code</td><td>VARCHAR2</td></tr>
+<tr><td><code>INVOICE_TO_ORG_ID</code></td><td>Bill-to site (customer)</td><td>NUMBER</td></tr>
+<tr><td><code>SHIP_FROM_ORG_ID</code></td><td>Ship-from organization</td><td>NUMBER</td></tr>
+<tr><td><code>SHIP_TO_ORG_ID</code></td><td>Ship-to site (customer)</td><td>NUMBER</td></tr>
+<tr><td><code>FLOW_STATUS_CODE</code></td><td>Order status (ENTERED, BOOKED, CLOSED, CANCELLED)</td><td>VARCHAR2</td></tr>
+<tr><td><code>SALESREP_ID</code></td><td>Salesrep</td><td>NUMBER</td></tr>
+<tr><td><code>ORIG_SYS_DOCUMENT_REF</code></td><td>Original system document reference</td><td>VARCHAR2</td></tr>
+<tr><td><code>PRICE_LIST_ID</code></td><td>Price list</td><td>NUMBER</td></tr>
+<tr><td><code>SOURCE_DOCUMENT_ID</code></td><td>Source document</td><td>NUMBER</td></tr>
+<tr><td><code>TRANSACTION_PHASE_CODE</code></td><td>Transaction phase code</td><td>VARCHAR2</td></tr>
+<tr><td><code>ORDER_SOURCE_ID</code></td><td>Order source</td><td>NUMBER</td></tr>
+<tr><td><code>QUOTE_NUMBER</code></td><td>Quote number</td><td>NUMBER</td></tr>
+<tr><td><code>SOURCE_DOCUMENT_TYPE_ID</code></td><td>Source document type</td><td>NUMBER</td></tr>
+<tr><td><code>ORDER_CATEGORY_CODE</code></td><td>Order category</td><td>VARCHAR2</td></tr>
+<tr><td><code>PACKING_INSTRUCTIONS</code></td><td>Packing instructions</td><td>VARCHAR2</td></tr>
+<tr><td><code>PAYMENT_TERM_ID</code></td><td>Payment term</td><td>NUMBER</td></tr>
+<tr><td><code>SHIPMENT_PRIORITY_CODE</code></td><td>Shipment priority code</td><td>VARCHAR2</td></tr>
+<tr><td><code>SHIPPING_INSTRUCTIONS</code></td><td>Shipping instructions</td><td>VARCHAR2</td></tr>
+<tr><td><code>SHIPPING_METHOD_CODE</code></td><td>Shipping method</td><td>VARCHAR2</td></tr>
+<tr><td><code>CANCELLED_FLAG</code></td><td>Canceled flag</td><td>VARCHAR2</td></tr>
+<tr><td><code>CONVERSION_RATE</code></td><td>Exchange rate</td><td>NUMBER</td></tr>
+<tr><td><code>DEMAND_CLASS_CODE</code></td><td>Demand class</td><td>VARCHAR2</td></tr>
+<tr><td><code>EXPIRATION_DATE</code></td><td>Expiration date</td><td>DATE</td></tr>
+<tr><td><code>OPEN_FLAG</code></td><td>Open flag</td><td>VARCHAR2</td></tr>
+<tr><td><code>REQUEST_DATE</code></td><td>Request date</td><td>DATE</td></tr>
+<tr><td><code>CREATED_BY</code></td><td>Created by</td><td>NUMBER</td></tr>
+<tr><td><code>CREATION_DATE</code></td><td>Creation date</td><td>DATE</td></tr>
+<tr><td><code>LAST_UPDATED_BY</code></td><td>Last updated by</td><td>NUMBER</td></tr>
+<tr><td><code>LAST_UPDATE_DATE</code></td><td>Last update date</td><td>DATE</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>ORDER_TYPE_ID</code></td><td><a href="OE_TRANSACTION_TYPES_ALL.html"><code>OE_TRANSACTION_TYPES_ALL</code></a></td><td>matches TRANSACTION_TYPE_ID</td></tr>
+<tr><td><code>SOLD_TO_ORG_ID</code></td><td><a href="HZ_CUST_ACCOUNTS.html"><code>HZ_CUST_ACCOUNTS</code></a></td><td>matches CUST_ACCOUNT_ID</td></tr>
+<tr><td><code>ORG_ID</code></td><td><a href="HR_OPERATING_UNITS.html"><code>HR_OPERATING_UNITS</code></a></td><td>matches ORGANIZATION_ID</td></tr>
+<tr><td><code>TRANSACTIONAL_CURR_CODE</code></td><td><a href="FND_CURRENCIES.html"><code>FND_CURRENCIES</code></a></td><td>matches CURRENCY_CODE</td></tr>
+<tr><td><code>INVOICE_TO_ORG_ID</code></td><td><a href="HZ_CUST_SITE_USES_ALL.html"><code>HZ_CUST_SITE_USES_ALL</code></a></td><td>matches SITE_USE_ID</td></tr>
+<tr><td><code>SHIP_FROM_ORG_ID</code></td><td><a href="MTL_PARAMETERS.html"><code>MTL_PARAMETERS</code></a></td><td>matches ORGANIZATION_ID</td></tr>
+<tr><td><code>SHIP_TO_ORG_ID</code></td><td><a href="HZ_CUST_SITE_USES_ALL.html"><code>HZ_CUST_SITE_USES_ALL</code></a></td><td>matches SITE_USE_ID</td></tr>
+<tr><td><code>SALESREP_ID</code></td><td><a href="JTF_RS_SALESREPS.html"><code>JTF_RS_SALESREPS</code></a></td><td>matches SALESREP_ID</td></tr>
+<tr><td><code>PRICE_LIST_ID</code></td><td><a href="QP_LIST_HEADERS_B.html"><code>QP_LIST_HEADERS_B</code></a></td><td>matches LIST_HEADER_ID</td></tr>
+<tr><td><code>ORDER_SOURCE_ID</code></td><td><a href="OE_ORDER_SOURCES.html"><code>OE_ORDER_SOURCES</code></a></td><td>matches ORDER_SOURCE_ID</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="OE_ORDER_LINES_ALL.html"><code>OE_ORDER_LINES_ALL</code></a>, <a href="OE_ORDER_HOLDS_ALL.html"><code>OE_ORDER_HOLDS_ALL</code></a>, <a href="OE_PRICE_ADJUSTMENTS.html"><code>OE_PRICE_ADJUSTMENTS</code></a>, <a href="WSH_DELIVERY_DETAILS.html"><code>WSH_DELIVERY_DETAILS</code></a></p>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/en/modules/11-siparis.md#oe_order_headers_all">Open on GitHub</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Table and field names were collected from public EBS queries; the descriptions were written for this guide. Types are estimates and field lists are not complete. Not official Oracle documentation. Oracle and E-Business Suite are trademarks of Oracle.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/OE_ORDER_HEADERS_ALL.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

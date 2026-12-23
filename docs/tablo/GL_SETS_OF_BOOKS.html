@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GL_SETS_OF_BOOKS tablosu: 11i sürümündeki defter tanımları (12&#x27;de görünüm) | Oracle EBS</title>
+<meta name="description" content="Oracle EBS GL_SETS_OF_BOOKS tablosu: 11i sürümündeki defter tanımları (12&#x27;de görünüm). 7 alanın Türkçe açıklaması ve tipi: SET_OF_BOOKS_ID, NAME, CURRENCY_CODE, CHART_OF_ACCOUNTS_ID, SHORT_NAME, ACCOUNTED_PERIOD_TYPE.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/GL_SETS_OF_BOOKS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/GL_SETS_OF_BOOKS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/GL_SETS_OF_BOOKS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Tablo Rehberi", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "GL_SETS_OF_BOOKS", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/GL_SETS_OF_BOOKS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Tablo Rehberi</a> / <a href="../tablolar.html#m0">Genel Muhasebe (GL)</a></nav>
+<h1><code>GL_SETS_OF_BOOKS</code> tablosu</h1>
+<p>11i sürümündeki defter tanımları (12&#x27;de görünüm). Oracle EBS veritabanında, Genel Muhasebe (GL) modülünde yer alır.</p>
+<p class="not">Sürüm 12&#x27;de asıl kayıtlar <code>GL_LEDGERS</code> tablosundadır; bu ad geriye dönük uyumluluk için durur.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>SET_OF_BOOKS_ID</code></td><td>Defter kimliği (11i, SOB)</td><td>NUMBER</td></tr>
+<tr><td><code>NAME</code></td><td>Ad</td><td>VARCHAR2</td></tr>
+<tr><td><code>CURRENCY_CODE</code></td><td>Para birimi</td><td>VARCHAR2</td></tr>
+<tr><td><code>CHART_OF_ACCOUNTS_ID</code></td><td>Hesap planı</td><td>NUMBER</td></tr>
+<tr><td><code>SHORT_NAME</code></td><td>Kısa ad</td><td>VARCHAR2</td></tr>
+<tr><td><code>ACCOUNTED_PERIOD_TYPE</code></td><td>Defterin dönem türü</td><td>VARCHAR2</td></tr>
+<tr><td><code>PERIOD_SET_NAME</code></td><td>Takvim</td><td>VARCHAR2</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>SET_OF_BOOKS_ID</code></td><td><a href="GL_LEDGERS.html"><code>GL_LEDGERS</code></a></td><td>LEDGER_ID ile eşleşir</td></tr>
+<tr><td><code>CURRENCY_CODE</code></td><td><a href="FND_CURRENCIES.html"><code>FND_CURRENCIES</code></a></td><td>CURRENCY_CODE ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/moduller/01-genel-muhasebe.md#gl_sets_of_books">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo ve alan adları herkese açık EBS sorgularından derlendi, açıklamalar bu rehber için yazıldı. Tipler tahminidir, alan listeleri eksiksiz değildir. Oracle'ın resmî dokümanı değildir. Oracle ve E-Business Suite, Oracle'ın markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/GL_SETS_OF_BOOKS.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

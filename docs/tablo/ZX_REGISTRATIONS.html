@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ZX_REGISTRATIONS tablosu: Vergi kayıtları (vergi numaraları) | Oracle EBS</title>
+<meta name="description" content="Oracle EBS ZX_REGISTRATIONS tablosu: Vergi kayıtları (vergi numaraları). 19 alanın Türkçe açıklaması ve tipi: EFFECTIVE_FROM, EFFECTIVE_TO, REGISTRATION_NUMBER, TAX_REGIME_CODE, TAX, DEFAULT_REGISTRATION_FLAG.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/ZX_REGISTRATIONS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/ZX_REGISTRATIONS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/ZX_REGISTRATIONS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Tablo Rehberi", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "ZX_REGISTRATIONS", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/ZX_REGISTRATIONS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Tablo Rehberi</a> / <a href="../tablolar.html#m7">Vergi (E-Business Tax)</a></nav>
+<h1><code>ZX_REGISTRATIONS</code> tablosu</h1>
+<p>Vergi kayıtları (vergi numaraları). Oracle EBS veritabanında, Vergi (E-Business Tax) modülünde yer alır.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>EFFECTIVE_FROM</code></td><td>Yürürlük başlangıcı</td><td>DATE</td></tr>
+<tr><td><code>EFFECTIVE_TO</code></td><td>Yürürlük bitişi</td><td>DATE</td></tr>
+<tr><td><code>REGISTRATION_NUMBER</code></td><td>Vergi kayıt numarası</td><td>VARCHAR2</td></tr>
+<tr><td><code>TAX_REGIME_CODE</code></td><td>Vergi rejimi</td><td>VARCHAR2</td></tr>
+<tr><td><code>TAX</code></td><td>Vergi</td><td>VARCHAR2</td></tr>
+<tr><td><code>DEFAULT_REGISTRATION_FLAG</code></td><td>Varsayılan vergi kaydı mı?</td><td>VARCHAR2</td></tr>
+<tr><td><code>PARTY_TAX_PROFILE_ID</code></td><td>Vergi profili</td><td>NUMBER</td></tr>
+<tr><td><code>REGISTRATION_STATUS_CODE</code></td><td>Vergi kaydı durumu</td><td>VARCHAR2</td></tr>
+<tr><td><code>TAX_AUTHORITY_ID</code></td><td>Vergi dairesi</td><td>NUMBER</td></tr>
+<tr><td><code>TAX_JURISDICTION_CODE</code></td><td>Vergi yetki alanı</td><td>VARCHAR2</td></tr>
+<tr><td><code>INCLUSIVE_TAX_FLAG</code></td><td>Vergi dahil mi?</td><td>VARCHAR2</td></tr>
+<tr><td><code>LEGAL_LOCATION_ID</code></td><td>Yasal konum</td><td>NUMBER</td></tr>
+<tr><td><code>REGISTRATION_ID</code></td><td>Vergi kaydı</td><td>NUMBER</td></tr>
+<tr><td><code>REGISTRATION_REASON_CODE</code></td><td>Vergi kaydı nedeni</td><td>VARCHAR2</td></tr>
+<tr><td><code>REGISTRATION_SOURCE_CODE</code></td><td>Vergi kaydı kaynağı</td><td>VARCHAR2</td></tr>
+<tr><td><code>REGISTRATION_TYPE_CODE</code></td><td>Vergi kaydı türü</td><td>VARCHAR2</td></tr>
+<tr><td><code>REP_PARTY_TAX_NAME</code></td><td>Bildirilen vergi adı</td><td>VARCHAR2</td></tr>
+<tr><td><code>ROUNDING_RULE_CODE</code></td><td>Yuvarlama kuralı</td><td>VARCHAR2</td></tr>
+<tr><td><code>SELF_ASSESS_FLAG</code></td><td>Kendi hesapladığımız vergi mi?</td><td>VARCHAR2</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>PARTY_TAX_PROFILE_ID</code></td><td><a href="ZX_PARTY_TAX_PROFILE.html"><code>ZX_PARTY_TAX_PROFILE</code></a></td><td>PARTY_TAX_PROFILE_ID ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/moduller/08-vergi.md#zx_registrations">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo ve alan adları herkese açık EBS sorgularından derlendi, açıklamalar bu rehber için yazıldı. Tipler tahminidir, alan listeleri eksiksiz değildir. Oracle'ın resmî dokümanı değildir. Oracle ve E-Business Suite, Oracle'ın markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/ZX_REGISTRATIONS.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

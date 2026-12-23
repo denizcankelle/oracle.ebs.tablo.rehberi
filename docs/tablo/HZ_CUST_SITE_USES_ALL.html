@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HZ_CUST_SITE_USES_ALL tablosu: Müşteri adresinin kullanım amaçları (fatura, teslimat) | Oracle EBS</title>
+<meta name="description" content="Oracle EBS HZ_CUST_SITE_USES_ALL tablosu: Müşteri adresinin kullanım amaçları (fatura, teslimat). 32 alanın Türkçe açıklaması ve tipi: SITE_USE_ID, CUST_ACCT_SITE_ID, LOCATION, SITE_USE_CODE, STATUS, TAX_REFERENCE.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/HZ_CUST_SITE_USES_ALL.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/HZ_CUST_SITE_USES_ALL.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/HZ_CUST_SITE_USES_ALL.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Tablo Rehberi", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "HZ_CUST_SITE_USES_ALL", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/HZ_CUST_SITE_USES_ALL.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Tablo Rehberi</a> / <a href="../tablolar.html#m5">Müşteri ve Taraflar (TCA)</a></nav>
+<h1><code>HZ_CUST_SITE_USES_ALL</code> tablosu</h1>
+<p>Müşteri adresinin kullanım amaçları (fatura, teslimat). Oracle EBS veritabanında, Müşteri ve Taraflar (TCA) modülünde yer alır.</p>
+<p class="not">Bütün faaliyet birimlerini birlikte tutar: <code>ORG_ID</code> süzgeci yazın.</p>
+<p class="not">Sorgularda görülen, açıklaması yazılmayan alanlar: <code>FREIGHT_TERM</code>, <code>SHIP_SETS_INCLUDE_LINES_FLAG</code>, <code>TAX_ROUNDING_RULE</code></p>
+<p>Birincil anahtar: <code>SITE_USE_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>SITE_USE_ID</code></td><td>Adres kullanımı</td><td>NUMBER</td></tr>
+<tr><td><code>CUST_ACCT_SITE_ID</code></td><td>Müşteri adresi</td><td>NUMBER</td></tr>
+<tr><td><code>LOCATION</code></td><td>Yer</td><td>VARCHAR2</td></tr>
+<tr><td><code>SITE_USE_CODE</code></td><td>Adres kullanım amacı (BILL_TO, SHIP_TO)</td><td>VARCHAR2</td></tr>
+<tr><td><code>STATUS</code></td><td>Durum (A etkin, I pasif)</td><td>VARCHAR2</td></tr>
+<tr><td><code>TAX_REFERENCE</code></td><td>Vergi referans numarası</td><td>VARCHAR2</td></tr>
+<tr><td><code>ORG_ID</code></td><td>Faaliyet birimi (org_id)</td><td>NUMBER</td></tr>
+<tr><td><code>PRICE_LIST_ID</code></td><td>Fiyat listesi (sipariş)</td><td>NUMBER</td></tr>
+<tr><td><code>TERRITORY_ID</code></td><td>Satış bölgesi</td><td>NUMBER</td></tr>
+<tr><td><code>PRIMARY_FLAG</code></td><td>Birincil mi?</td><td>VARCHAR2</td></tr>
+<tr><td><code>GL_ID_REC</code></td><td>Alacak hesabı</td><td>NUMBER</td></tr>
+<tr><td><code>PAYMENT_TERM_ID</code></td><td>Ödeme koşulu</td><td>NUMBER</td></tr>
+<tr><td><code>PRIMARY_SALESREP_ID</code></td><td>Birincil satış temsilcisi</td><td>NUMBER</td></tr>
+<tr><td><code>TAX_CODE</code></td><td>Vergi kodu</td><td>VARCHAR2</td></tr>
+<tr><td><code>BILL_TO_SITE_USE_ID</code></td><td>Fatura adresi kullanımı</td><td>NUMBER</td></tr>
+<tr><td><code>GL_ID_REV</code></td><td>Gelir hesabı</td><td>NUMBER</td></tr>
+<tr><td><code>ORDER_TYPE_ID</code></td><td>Sipariş türü kimliği</td><td>NUMBER</td></tr>
+<tr><td><code>TAX_HEADER_LEVEL_FLAG</code></td><td>Vergi başlıkta mı hesaplanır?</td><td>VARCHAR2</td></tr>
+<tr><td><code>WAREHOUSE_ID</code></td><td>Depo (organizasyon)</td><td>NUMBER</td></tr>
+<tr><td><code>DEMAND_CLASS_CODE</code></td><td>Talep sınıfı</td><td>VARCHAR2</td></tr>
+<tr><td><code>FOB_POINT</code></td><td>FOB noktası</td><td>VARCHAR2</td></tr>
+<tr><td><code>GL_ID_CLEARING</code></td><td>Geçici hesap</td><td>NUMBER</td></tr>
+<tr><td><code>GL_ID_FREIGHT</code></td><td>Navlun hesabı</td><td>NUMBER</td></tr>
+<tr><td><code>GL_ID_TAX</code></td><td>Vergi hesabı</td><td>NUMBER</td></tr>
+<tr><td><code>GL_ID_UNBILLED</code></td><td>Faturalanmamış alacak hesabı</td><td>NUMBER</td></tr>
+<tr><td><code>GL_ID_UNEARNED</code></td><td>Kazanılmamış gelir hesabı</td><td>NUMBER</td></tr>
+<tr><td><code>ORIG_SYSTEM_REFERENCE</code></td><td>Kaynak sistem referansı</td><td>VARCHAR2</td></tr>
+<tr><td><code>SHIP_VIA</code></td><td>Sevk eden</td><td>VARCHAR2</td></tr>
+<tr><td><code>REQUEST_ID</code></td><td>Eşzamanlı istek *</td><td>NUMBER</td></tr>
+<tr><td><code>CREATED_BY</code></td><td>Oluşturan kullanıcı</td><td>NUMBER</td></tr>
+<tr><td><code>CREATION_DATE</code></td><td>Oluşturulma tarihi</td><td>DATE</td></tr>
+<tr><td><code>LAST_UPDATE_DATE</code></td><td>Son değişiklik tarihi</td><td>DATE</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>CUST_ACCT_SITE_ID</code></td><td><a href="HZ_CUST_ACCT_SITES_ALL.html"><code>HZ_CUST_ACCT_SITES_ALL</code></a></td><td>CUST_ACCT_SITE_ID ile eşleşir</td></tr>
+<tr><td><code>ORG_ID</code></td><td><a href="HR_OPERATING_UNITS.html"><code>HR_OPERATING_UNITS</code></a></td><td>ORGANIZATION_ID ile eşleşir</td></tr>
+<tr><td><code>PRICE_LIST_ID</code></td><td><a href="QP_LIST_HEADERS_B.html"><code>QP_LIST_HEADERS_B</code></a></td><td>LIST_HEADER_ID ile eşleşir</td></tr>
+<tr><td><code>GL_ID_REC</code></td><td><a href="GL_CODE_COMBINATIONS.html"><code>GL_CODE_COMBINATIONS</code></a></td><td>CODE_COMBINATION_ID ile eşleşir</td></tr>
+<tr><td><code>PRIMARY_SALESREP_ID</code></td><td><a href="JTF_RS_SALESREPS.html"><code>JTF_RS_SALESREPS</code></a></td><td>SALESREP_ID ile eşleşir</td></tr>
+<tr><td><code>BILL_TO_SITE_USE_ID</code></td><td><a href="HZ_CUST_SITE_USES_ALL.html"><code>HZ_CUST_SITE_USES_ALL</code></a></td><td>SITE_USE_ID ile eşleşir (aynı tablo)</td></tr>
+<tr><td><code>GL_ID_REV</code></td><td><a href="GL_CODE_COMBINATIONS.html"><code>GL_CODE_COMBINATIONS</code></a></td><td>CODE_COMBINATION_ID ile eşleşir</td></tr>
+<tr><td><code>ORDER_TYPE_ID</code></td><td><a href="OE_TRANSACTION_TYPES_ALL.html"><code>OE_TRANSACTION_TYPES_ALL</code></a></td><td>TRANSACTION_TYPE_ID ile eşleşir</td></tr>
+<tr><td><code>WAREHOUSE_ID</code></td><td><a href="MTL_PARAMETERS.html"><code>MTL_PARAMETERS</code></a></td><td>ORGANIZATION_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="RA_CUSTOMER_TRX_ALL.html"><code>RA_CUSTOMER_TRX_ALL</code></a>, <a href="AR_PAYMENT_SCHEDULES_ALL.html"><code>AR_PAYMENT_SCHEDULES_ALL</code></a>, <a href="AR_CASH_RECEIPTS_ALL.html"><code>AR_CASH_RECEIPTS_ALL</code></a>, <a href="AR_CONS_INV_ALL.html"><code>AR_CONS_INV_ALL</code></a>, <a href="HZ_CUSTOMER_PROFILES.html"><code>HZ_CUSTOMER_PROFILES</code></a>, <a href="OE_ORDER_HEADERS_ALL.html"><code>OE_ORDER_HEADERS_ALL</code></a>, <a href="OE_ORDER_LINES_ALL.html"><code>OE_ORDER_LINES_ALL</code></a>, <a href="OE_HEADERS_IFACE_ALL.html"><code>OE_HEADERS_IFACE_ALL</code></a>, <a href="WSH_DELIVERY_DETAILS.html"><code>WSH_DELIVERY_DETAILS</code></a></p>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/moduller/06-musteri.md#hz_cust_site_uses_all">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo ve alan adları herkese açık EBS sorgularından derlendi, açıklamalar bu rehber için yazıldı. Tipler tahminidir, alan listeleri eksiksiz değildir. Oracle'ın resmî dokümanı değildir. Oracle ve E-Business Suite, Oracle'ın markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/HZ_CUST_SITE_USES_ALL.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FND_CONCURRENT_REQUESTS table: Concurrent requests (reports) | Oracle EBS</title>
+<meta name="description" content="Oracle EBS table FND_CONCURRENT_REQUESTS: Concurrent requests (reports). Descriptions and types of its 39 fields: REQUEST_ID, PHASE_CODE, CONCURRENT_PROGRAM_ID, REQUESTED_BY, STATUS_CODE, ACTUAL_START_DATE.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/FND_CONCURRENT_REQUESTS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/FND_CONCURRENT_REQUESTS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/FND_CONCURRENT_REQUESTS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Table Guide", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "FND_CONCURRENT_REQUESTS", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/FND_CONCURRENT_REQUESTS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Table Guide</a> / <a href="../tablolar.html#m21">System Administration (FND)</a></nav>
+<h1><code>FND_CONCURRENT_REQUESTS</code> table</h1>
+<p>Concurrent requests (reports). Part of the System Administration (FND) module in the Oracle EBS database.</p>
+<p class="not">Fields seen in queries, without a description: <code>ARGUMENT10</code>, <code>ARGUMENT11</code>, <code>ARGUMENT12</code>, <code>ARGUMENT13</code>, <code>ARGUMENT14</code>, <code>ARGUMENT15</code>, <code>ARGUMENT16</code>, <code>ARGUMENT17</code>, <code>ARGUMENT18</code>, <code>ARGUMENT19</code>, <code>ARGUMENT20</code>, <code>ARGUMENT21</code>, <code>ARGUMENT22</code>, <code>ARGUMENT23</code>, <code>ARGUMENT24</code>, <code>ARGUMENT25</code>, <code>ARGUMENT4</code>, <code>ARGUMENT5</code>, <code>ARGUMENT6</code>, <code>ARGUMENT7</code>, <code>ARGUMENT8</code>, <code>ARGUMENT9</code>, <code>COMPLETION_CODE</code>, <code>LOGFILE_NODE_NAME</code>, <code>NON_CONFLICT_WAIT_SECONDS</code>, <code>NUMBER_OF_ARGUMENTS</code>, <code>NUMBER_OF_COPIES</code>, <code>PRINTER</code>, <code>PRINT_STYLE</code>, <code>RESUBMIT_INTERVAL</code>, <code>RESUBMIT_INTERVAL_TYPE_CODE</code>, <code>RESUBMIT_INTERVAL_UNIT_CODE</code>, <code>RESUB_COUNT</code>, <code>ROOT_REQUEST_ID</code>, <code>WAIT_SECONDS</code></p>
+<p>Primary key: <code>REQUEST_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>REQUEST_ID</code></td><td>Request</td><td>NUMBER</td></tr>
+<tr><td><code>PHASE_CODE</code></td><td>Phase (P pending, R running, C completed, I inactive)</td><td>VARCHAR2</td></tr>
+<tr><td><code>CONCURRENT_PROGRAM_ID</code></td><td>Concurrent program</td><td>NUMBER</td></tr>
+<tr><td><code>REQUESTED_BY</code></td><td>Requested by</td><td>NUMBER</td></tr>
+<tr><td><code>STATUS_CODE</code></td><td>Outcome (C normal, G warning, E error, X terminated, D cancelled, H on hold, W paused)</td><td>VARCHAR2</td></tr>
+<tr><td><code>ACTUAL_START_DATE</code></td><td>Actual start date</td><td>DATE</td></tr>
+<tr><td><code>PROGRAM_APPLICATION_ID</code></td><td>Program application</td><td>NUMBER</td></tr>
+<tr><td><code>ACTUAL_COMPLETION_DATE</code></td><td>Actual completion date</td><td>DATE</td></tr>
+<tr><td><code>DESCRIPTION</code></td><td>Description</td><td>VARCHAR2</td></tr>
+<tr><td><code>REQUEST_DATE</code></td><td>Request date</td><td>DATE</td></tr>
+<tr><td><code>COMPLETION_TEXT</code></td><td>Completion text</td><td>VARCHAR2</td></tr>
+<tr><td><code>ARGUMENT_TEXT</code></td><td>Argument text</td><td>VARCHAR2</td></tr>
+<tr><td><code>HOLD_FLAG</code></td><td>Hold flag</td><td>VARCHAR2</td></tr>
+<tr><td><code>REQUESTED_START_DATE</code></td><td>Requested start date</td><td>DATE</td></tr>
+<tr><td><code>RESPONSIBILITY_ID</code></td><td>Responsibility</td><td>NUMBER</td></tr>
+<tr><td><code>LOGFILE_NAME</code></td><td>Log file name</td><td>VARCHAR2</td></tr>
+<tr><td><code>OUTFILE_NAME</code></td><td>Output file name</td><td>VARCHAR2</td></tr>
+<tr><td><code>CONTROLLING_MANAGER</code></td><td>Controlling manager</td><td>VARCHAR2</td></tr>
+<tr><td><code>RELEASE_CLASS_ID</code></td><td>Release class</td><td>NUMBER</td></tr>
+<tr><td><code>ARGUMENT1</code></td><td>Argument 1</td><td>VARCHAR2</td></tr>
+<tr><td><code>PARENT_REQUEST_ID</code></td><td>Parent request</td><td>NUMBER</td></tr>
+<tr><td><code>RELEASE_CLASS_APP_ID</code></td><td>Release class application</td><td>NUMBER</td></tr>
+<tr><td><code>ARGUMENT2</code></td><td>Argument 2</td><td>VARCHAR2</td></tr>
+<tr><td><code>ARGUMENT3</code></td><td>Argument 3</td><td>VARCHAR2</td></tr>
+<tr><td><code>CONFLICT_WAIT_SECONDS</code></td><td>Conflict wait seconds</td><td>NUMBER</td></tr>
+<tr><td><code>CRM_RELEASE_DATE</code></td><td>CRM release date</td><td>DATE</td></tr>
+<tr><td><code>CRM_TSTMP</code></td><td>CRM timestamp</td><td>DATE</td></tr>
+<tr><td><code>INCREMENT_DATES</code></td><td>Increment dates</td><td>VARCHAR2</td></tr>
+<tr><td><code>LFILE_SIZE</code></td><td>Log file size</td><td>NUMBER</td></tr>
+<tr><td><code>OFILE_SIZE</code></td><td>Output file size</td><td>NUMBER</td></tr>
+<tr><td><code>ORACLE_PROCESS_ID</code></td><td>Operating system process</td><td>NUMBER</td></tr>
+<tr><td><code>ORACLE_SESSION_ID</code></td><td>Database session</td><td>NUMBER</td></tr>
+<tr><td><code>REQUEST_TYPE</code></td><td>Request type</td><td>VARCHAR2</td></tr>
+<tr><td><code>RESPONSIBILITY_APPLICATION_ID</code></td><td>Responsibility application</td><td>NUMBER</td></tr>
+<tr><td><code>OS_PROCESS_ID</code></td><td>Operating system process</td><td>NUMBER</td></tr>
+<tr><td><code>PRIORITY</code></td><td>Priority</td><td>NUMBER</td></tr>
+<tr><td><code>ENABLE_TRACE</code></td><td>Enable trace *</td><td>VARCHAR2</td></tr>
+<tr><td><code>LAST_UPDATED_BY</code></td><td>Last updated by</td><td>NUMBER</td></tr>
+<tr><td><code>LAST_UPDATE_DATE</code></td><td>Last update date</td><td>DATE</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>REQUESTED_BY</code></td><td><a href="FND_USER.html"><code>FND_USER</code></a></td><td>matches USER_ID</td></tr>
+<tr><td><code>PROGRAM_APPLICATION_ID</code></td><td><a href="FND_APPLICATION.html"><code>FND_APPLICATION</code></a></td><td>matches APPLICATION_ID</td></tr>
+<tr><td><code>PARENT_REQUEST_ID</code></td><td><a href="FND_CONCURRENT_REQUESTS.html"><code>FND_CONCURRENT_REQUESTS</code></a></td><td>matches REQUEST_ID (same table)</td></tr>
+<tr><td><code>RESPONSIBILITY_APPLICATION_ID</code></td><td><a href="FND_APPLICATION.html"><code>FND_APPLICATION</code></a></td><td>matches APPLICATION_ID</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/en/modules/22-sistem.md#fnd_concurrent_requests">Open on GitHub</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Table and field names were collected from public EBS queries; the descriptions were written for this guide. Types are estimates and field lists are not complete. Not official Oracle documentation. Oracle and E-Business Suite are trademarks of Oracle.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/FND_CONCURRENT_REQUESTS.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

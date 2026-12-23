@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PER_ALL_PEOPLE_F table: People (date-tracked) | Oracle EBS</title>
+<meta name="description" content="Oracle EBS table PER_ALL_PEOPLE_F: People (date-tracked). Descriptions and types of its 28 fields: PERSON_ID, EFFECTIVE_START_DATE, EFFECTIVE_END_DATE, FULL_NAME, EMPLOYEE_NUMBER, BUSINESS_GROUP_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/PER_ALL_PEOPLE_F.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/PER_ALL_PEOPLE_F.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/PER_ALL_PEOPLE_F.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Table Guide", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PER_ALL_PEOPLE_F", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/PER_ALL_PEOPLE_F.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Table Guide</a> / <a href="../tablolar.html#m19">Human Resources and Payroll (HR)</a></nav>
+<h1><code>PER_ALL_PEOPLE_F</code> table</h1>
+<p>People (date-tracked). Part of the Human Resources and Payroll (HR) module in the Oracle EBS database.</p>
+<p class="not">Date-tracked: for the current row use <code>TRUNC(SYSDATE) BETWEEN EFFECTIVE_START_DATE AND EFFECTIVE_END_DATE</code>.</p>
+<p class="not">Fields seen in queries, without a description: <code>PER_INFORMATION10</code>, <code>PER_INFORMATION11</code>, <code>PER_INFORMATION12</code>, <code>PER_INFORMATION2</code>, <code>PER_INFORMATION3</code>, <code>PER_INFORMATION4</code>, <code>PER_INFORMATION5</code>, <code>PER_INFORMATION6</code>, <code>PER_INFORMATION7</code>, <code>PER_INFORMATION8</code>, <code>PER_INFORMATION9</code></p>
+<p>Primary key: <code>PERSON_ID, EFFECTIVE_START_DATE, EFFECTIVE_END_DATE</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>PERSON_ID</code></td><td>Person</td><td>NUMBER</td></tr>
+<tr><td><code>EFFECTIVE_START_DATE</code></td><td>Effective start date</td><td>DATE</td></tr>
+<tr><td><code>EFFECTIVE_END_DATE</code></td><td>Effective end date</td><td>DATE</td></tr>
+<tr><td><code>FULL_NAME</code></td><td>Full name</td><td>VARCHAR2</td></tr>
+<tr><td><code>EMPLOYEE_NUMBER</code></td><td>Employee number</td><td>VARCHAR2</td></tr>
+<tr><td><code>BUSINESS_GROUP_ID</code></td><td>Business group</td><td>NUMBER</td></tr>
+<tr><td><code>EMAIL_ADDRESS</code></td><td>Email address</td><td>VARCHAR2</td></tr>
+<tr><td><code>LAST_NAME</code></td><td>Last name</td><td>VARCHAR2</td></tr>
+<tr><td><code>FIRST_NAME</code></td><td>First name</td><td>VARCHAR2</td></tr>
+<tr><td><code>NPW_NUMBER</code></td><td>Contingent worker number</td><td>VARCHAR2</td></tr>
+<tr><td><code>PERSON_TYPE_ID</code></td><td>Person type</td><td>NUMBER</td></tr>
+<tr><td><code>SEX</code></td><td>Sex</td><td>VARCHAR2</td></tr>
+<tr><td><code>ORIGINAL_DATE_OF_HIRE</code></td><td>Original date of hire</td><td>DATE</td></tr>
+<tr><td><code>CURRENT_EMPLOYEE_FLAG</code></td><td>Current employee flag</td><td>VARCHAR2</td></tr>
+<tr><td><code>DATE_OF_BIRTH</code></td><td>Date of birth</td><td>DATE</td></tr>
+<tr><td><code>NATIONAL_IDENTIFIER</code></td><td>National identifier</td><td>VARCHAR2</td></tr>
+<tr><td><code>PER_INFORMATION_CATEGORY</code></td><td>Per information category</td><td>VARCHAR2</td></tr>
+<tr><td><code>APPLICANT_NUMBER</code></td><td>Applicant number</td><td>VARCHAR2</td></tr>
+<tr><td><code>MARITAL_STATUS</code></td><td>Marital status</td><td>VARCHAR2</td></tr>
+<tr><td><code>MIDDLE_NAMES</code></td><td>Middle names</td><td>VARCHAR2</td></tr>
+<tr><td><code>NATIONALITY</code></td><td>Nationality</td><td>VARCHAR2</td></tr>
+<tr><td><code>PER_INFORMATION1</code></td><td>Per information 1</td><td>VARCHAR2</td></tr>
+<tr><td><code>TITLE</code></td><td>Title</td><td>VARCHAR2</td></tr>
+<tr><td><code>START_DATE</code></td><td>Start date</td><td>DATE</td></tr>
+<tr><td><code>CREATED_BY</code></td><td>Created by</td><td>NUMBER</td></tr>
+<tr><td><code>CREATION_DATE</code></td><td>Creation date</td><td>DATE</td></tr>
+<tr><td><code>LAST_UPDATED_BY</code></td><td>Last updated by</td><td>NUMBER</td></tr>
+<tr><td><code>LAST_UPDATE_DATE</code></td><td>Last update date</td><td>DATE</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>PERSON_TYPE_ID</code></td><td><a href="PER_PERSON_TYPES.html"><code>PER_PERSON_TYPES</code></a></td><td>matches PERSON_TYPE_ID</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="AP_EXPENSE_REPORT_HEADERS_ALL.html"><code>AP_EXPENSE_REPORT_HEADERS_ALL</code></a>, <a href="AP_SUPPLIERS.html"><code>AP_SUPPLIERS</code></a>, <a href="PO_VENDORS.html"><code>PO_VENDORS</code></a>, <a href="AR_COLLECTORS.html"><code>AR_COLLECTORS</code></a>, <a href="PO_REQUISITION_HEADERS_ALL.html"><code>PO_REQUISITION_HEADERS_ALL</code></a>, <a href="PO_ACTION_HISTORY.html"><code>PO_ACTION_HISTORY</code></a>, <a href="PO_REQUISITIONS_INTERFACE_ALL.html"><code>PO_REQUISITIONS_INTERFACE_ALL</code></a>, <a href="RCV_TRANSACTIONS.html"><code>RCV_TRANSACTIONS</code></a>, <a href="MTL_PLANNERS.html"><code>MTL_PLANNERS</code></a>, <a href="WIP_TRANSACTIONS.html"><code>WIP_TRANSACTIONS</code></a>, <a href="PA_PROJECT_PLAYERS.html"><code>PA_PROJECT_PLAYERS</code></a>, <a href="PER_ALL_ASSIGNMENTS_F.html"><code>PER_ALL_ASSIGNMENTS_F</code></a>, <a href="PER_PERIODS_OF_SERVICE.html"><code>PER_PERIODS_OF_SERVICE</code></a>, <a href="PER_ADDRESSES.html"><code>PER_ADDRESSES</code></a>, <a href="PER_ABSENCE_ATTENDANCES.html"><code>PER_ABSENCE_ATTENDANCES</code></a>, <a href="FND_USER.html"><code>FND_USER</code></a></p>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/en/modules/20-insan-kaynaklari.md#per_all_people_f">Open on GitHub</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Table and field names were collected from public EBS queries; the descriptions were written for this guide. Types are estimates and field lists are not complete. Not official Oracle documentation. Oracle and E-Business Suite are trademarks of Oracle.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/PER_ALL_PEOPLE_F.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

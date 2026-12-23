@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FA_DISTRIBUTION_HISTORY table: Location, employee and expense account history | Oracle EBS</title>
+<meta name="description" content="Oracle EBS table FA_DISTRIBUTION_HISTORY: Location, employee and expense account history. Descriptions and types of its 11 fields: CODE_COMBINATION_ID, ASSET_ID, DATE_INEFFECTIVE, BOOK_TYPE_CODE, DISTRIBUTION_ID, DATE_EFFECTIVE.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/FA_DISTRIBUTION_HISTORY.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/FA_DISTRIBUTION_HISTORY.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/FA_DISTRIBUTION_HISTORY.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Table Guide", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "FA_DISTRIBUTION_HISTORY", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/FA_DISTRIBUTION_HISTORY.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Table Guide</a> / <a href="../tablolar.html#m8">Fixed Assets (FA)</a></nav>
+<h1><code>FA_DISTRIBUTION_HISTORY</code> table</h1>
+<p>Location, employee and expense account history. Part of the Fixed Assets (FA) module in the Oracle EBS database.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>CODE_COMBINATION_ID</code></td><td>Account combination ID</td><td>NUMBER</td></tr>
+<tr><td><code>ASSET_ID</code></td><td>Asset</td><td>NUMBER</td></tr>
+<tr><td><code>DATE_INEFFECTIVE</code></td><td>Effective until (timestamp)</td><td>DATE</td></tr>
+<tr><td><code>BOOK_TYPE_CODE</code></td><td>Book type</td><td>VARCHAR2</td></tr>
+<tr><td><code>DISTRIBUTION_ID</code></td><td>Distribution</td><td>NUMBER</td></tr>
+<tr><td><code>DATE_EFFECTIVE</code></td><td>Effective from (timestamp)</td><td>DATE</td></tr>
+<tr><td><code>LOCATION_ID</code></td><td>Asset location</td><td>NUMBER</td></tr>
+<tr><td><code>UNITS_ASSIGNED</code></td><td>Units assigned</td><td>NUMBER</td></tr>
+<tr><td><code>ASSIGNED_TO</code></td><td>Assigned to</td><td>VARCHAR2</td></tr>
+<tr><td><code>TRANSACTION_HEADER_ID_IN</code></td><td>Asset transaction that opened the record</td><td>NUMBER</td></tr>
+<tr><td><code>TRANSACTION_HEADER_ID_OUT</code></td><td>Asset transaction that closed the record</td><td>NUMBER</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>CODE_COMBINATION_ID</code></td><td><a href="GL_CODE_COMBINATIONS.html"><code>GL_CODE_COMBINATIONS</code></a></td><td>matches CODE_COMBINATION_ID</td></tr>
+<tr><td><code>ASSET_ID</code></td><td><a href="FA_ADDITIONS_B.html"><code>FA_ADDITIONS_B</code></a></td><td>matches ASSET_ID</td></tr>
+<tr><td><code>BOOK_TYPE_CODE</code></td><td><a href="FA_BOOK_CONTROLS.html"><code>FA_BOOK_CONTROLS</code></a></td><td>matches BOOK_TYPE_CODE</td></tr>
+<tr><td><code>LOCATION_ID</code></td><td><a href="FA_LOCATIONS.html"><code>FA_LOCATIONS</code></a></td><td>matches LOCATION_ID</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/en/modules/09-duran-varlik.md#fa_distribution_history">Open on GitHub</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Table and field names were collected from public EBS queries; the descriptions were written for this guide. Types are estimates and field lists are not complete. Not official Oracle documentation. Oracle and E-Business Suite are trademarks of Oracle.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/FA_DISTRIBUTION_HISTORY.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

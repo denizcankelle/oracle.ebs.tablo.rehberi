@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RCV_RECEIVING_SUB_LEDGER tablosu: Mal kabul muhasebe kayıtları | Oracle EBS</title>
+<meta name="description" content="Oracle EBS RCV_RECEIVING_SUB_LEDGER tablosu: Mal kabul muhasebe kayıtları. 10 alanın Türkçe açıklaması ve tipi: RCV_TRANSACTION_ID, REFERENCE3, ACCOUNTING_LINE_TYPE, ACCOUNTED_CR, ACCOUNTED_DR, ACCOUNTING_EVENT_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/RCV_RECEIVING_SUB_LEDGER.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/RCV_RECEIVING_SUB_LEDGER.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/RCV_RECEIVING_SUB_LEDGER.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Tablo Rehberi", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "RCV_RECEIVING_SUB_LEDGER", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/RCV_RECEIVING_SUB_LEDGER.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Tablo Rehberi</a> / <a href="../tablolar.html#m9">Satınalma (PO)</a></nav>
+<h1><code>RCV_RECEIVING_SUB_LEDGER</code> tablosu</h1>
+<p>Mal kabul muhasebe kayıtları. Oracle EBS veritabanında, Satınalma (PO) modülünde yer alır.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>RCV_TRANSACTION_ID</code></td><td>Mal kabul hareketi</td><td>NUMBER</td></tr>
+<tr><td><code>REFERENCE3</code></td><td>Referans 3</td><td>VARCHAR2</td></tr>
+<tr><td><code>ACCOUNTING_LINE_TYPE</code></td><td>Muhasebe satır türü</td><td>VARCHAR2</td></tr>
+<tr><td><code>ACCOUNTED_CR</code></td><td>Alacak (defter para birimi)</td><td>NUMBER</td></tr>
+<tr><td><code>ACCOUNTED_DR</code></td><td>Borç (defter para birimi)</td><td>NUMBER</td></tr>
+<tr><td><code>ACCOUNTING_EVENT_ID</code></td><td>Muhasebe olayı</td><td>NUMBER</td></tr>
+<tr><td><code>CODE_COMBINATION_ID</code></td><td>Hesap birleşimi kimliği</td><td>NUMBER</td></tr>
+<tr><td><code>RCV_SUB_LEDGER_ID</code></td><td>Kabul muhasebe satırı</td><td>NUMBER</td></tr>
+<tr><td><code>PERIOD_NAME</code></td><td>Dönem adı</td><td>VARCHAR2</td></tr>
+<tr><td><code>TRANSACTION_DATE</code></td><td>Hareket tarihi</td><td>DATE</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>RCV_TRANSACTION_ID</code></td><td><a href="RCV_TRANSACTIONS.html"><code>RCV_TRANSACTIONS</code></a></td><td>TRANSACTION_ID ile eşleşir</td></tr>
+<tr><td><code>CODE_COMBINATION_ID</code></td><td><a href="GL_CODE_COMBINATIONS.html"><code>GL_CODE_COMBINATIONS</code></a></td><td>CODE_COMBINATION_ID ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/moduller/10-satinalma.md#rcv_receiving_sub_ledger">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo ve alan adları herkese açık EBS sorgularından derlendi, açıklamalar bu rehber için yazıldı. Tipler tahminidir, alan listeleri eksiksiz değildir. Oracle'ın resmî dokümanı değildir. Oracle ve E-Business Suite, Oracle'ın markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/RCV_RECEIVING_SUB_LEDGER.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

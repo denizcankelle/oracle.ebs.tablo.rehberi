@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OE_SETS table: Ship and arrival sets | Oracle EBS</title>
+<meta name="description" content="Oracle EBS table OE_SETS: Ship and arrival sets. Descriptions and types of its 7 fields: SET_ID, SET_NAME, SET_TYPE, SET_STATUS, HEADER_ID, SCHEDULE_SHIP_DATE.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/OE_SETS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/OE_SETS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/OE_SETS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Table Guide", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "OE_SETS", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/OE_SETS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Table Guide</a> / <a href="../tablolar.html#m10">Order Management (OM)</a></nav>
+<h1><code>OE_SETS</code> table</h1>
+<p>Ship and arrival sets. Part of the Order Management (OM) module in the Oracle EBS database.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>SET_ID</code></td><td>Set</td><td>NUMBER</td></tr>
+<tr><td><code>SET_NAME</code></td><td>Set name</td><td>VARCHAR2</td></tr>
+<tr><td><code>SET_TYPE</code></td><td>Set type *</td><td>VARCHAR2</td></tr>
+<tr><td><code>SET_STATUS</code></td><td>Set status *</td><td>VARCHAR2</td></tr>
+<tr><td><code>HEADER_ID</code></td><td>Header *</td><td>NUMBER</td></tr>
+<tr><td><code>SCHEDULE_SHIP_DATE</code></td><td>Schedule ship date *</td><td>DATE</td></tr>
+<tr><td><code>SHIP_FROM_ORG_ID</code></td><td>Ship-from organization *</td><td>NUMBER</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>SHIP_FROM_ORG_ID</code></td><td><a href="MTL_PARAMETERS.html"><code>MTL_PARAMETERS</code></a></td><td>matches ORGANIZATION_ID</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/en/modules/11-siparis.md#oe_sets">Open on GitHub</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Table and field names were collected from public EBS queries; the descriptions were written for this guide. Types are estimates and field lists are not complete. Not official Oracle documentation. Oracle and E-Business Suite are trademarks of Oracle.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/OE_SETS.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MTL_SUPPLY tablosu: Beklenen girişler (talep, sipariş, yoldaki mal) | Oracle EBS</title>
+<meta name="description" content="Oracle EBS MTL_SUPPLY tablosu: Beklenen girişler (talep, sipariş, yoldaki mal). 16 alanın Türkçe açıklaması ve tipi: SUPPLY_TYPE_CODE, ITEM_ID, TO_ORGANIZATION_ID, TO_ORG_PRIMARY_QUANTITY, DESTINATION_TYPE_CODE, FROM_ORGANIZATION_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/MTL_SUPPLY.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/MTL_SUPPLY.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/MTL_SUPPLY.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Tablo Rehberi", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "MTL_SUPPLY", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/MTL_SUPPLY.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Tablo Rehberi</a> / <a href="../tablolar.html#m9">Satınalma (PO)</a></nav>
+<h1><code>MTL_SUPPLY</code> tablosu</h1>
+<p>Beklenen girişler (talep, sipariş, yoldaki mal). Oracle EBS veritabanında, Satınalma (PO) modülünde yer alır.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>SUPPLY_TYPE_CODE</code></td><td>Karşılama türü</td><td>VARCHAR2</td></tr>
+<tr><td><code>ITEM_ID</code></td><td>Stok (kimlik)</td><td>NUMBER</td></tr>
+<tr><td><code>TO_ORGANIZATION_ID</code></td><td>Alan organizasyon</td><td>NUMBER</td></tr>
+<tr><td><code>TO_ORG_PRIMARY_QUANTITY</code></td><td>Hedef organizasyondaki miktar</td><td>NUMBER</td></tr>
+<tr><td><code>DESTINATION_TYPE_CODE</code></td><td>Hedef türü (stok, gider, üretim)</td><td>VARCHAR2</td></tr>
+<tr><td><code>FROM_ORGANIZATION_ID</code></td><td>Gönderen organizasyon</td><td>NUMBER</td></tr>
+<tr><td><code>PO_DISTRIBUTION_ID</code></td><td>Sipariş dağıtımı</td><td>NUMBER</td></tr>
+<tr><td><code>INTRANSIT_OWNING_ORG_ID</code></td><td>Yoldaki malın sahibi organizasyon</td><td>NUMBER</td></tr>
+<tr><td><code>SHIPMENT_HEADER_ID</code></td><td>Mal kabul başlığı</td><td>NUMBER</td></tr>
+<tr><td><code>EXPECTED_DELIVERY_DATE</code></td><td>Beklenen teslim tarihi</td><td>DATE</td></tr>
+<tr><td><code>PO_HEADER_ID</code></td><td>Satınalma siparişi (kimlik)</td><td>NUMBER</td></tr>
+<tr><td><code>PO_LINE_ID</code></td><td>Sipariş satırı</td><td>NUMBER</td></tr>
+<tr><td><code>PO_LINE_LOCATION_ID</code></td><td>Sipariş teslimat planı</td><td>NUMBER</td></tr>
+<tr><td><code>PO_RELEASE_ID</code></td><td>Çerçeve sipariş çekişi</td><td>NUMBER</td></tr>
+<tr><td><code>RCV_TRANSACTION_ID</code></td><td>Mal kabul hareketi</td><td>NUMBER</td></tr>
+<tr><td><code>SHIPMENT_LINE_ID</code></td><td>Mal kabul satırı</td><td>NUMBER</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>ITEM_ID</code></td><td><a href="MTL_SYSTEM_ITEMS_B.html"><code>MTL_SYSTEM_ITEMS_B</code></a></td><td>INVENTORY_ITEM_ID ile eşleşir</td></tr>
+<tr><td><code>TO_ORGANIZATION_ID</code></td><td><a href="MTL_PARAMETERS.html"><code>MTL_PARAMETERS</code></a></td><td>ORGANIZATION_ID ile eşleşir</td></tr>
+<tr><td><code>FROM_ORGANIZATION_ID</code></td><td><a href="MTL_PARAMETERS.html"><code>MTL_PARAMETERS</code></a></td><td>ORGANIZATION_ID ile eşleşir</td></tr>
+<tr><td><code>PO_DISTRIBUTION_ID</code></td><td><a href="PO_DISTRIBUTIONS_ALL.html"><code>PO_DISTRIBUTIONS_ALL</code></a></td><td>PO_DISTRIBUTION_ID ile eşleşir</td></tr>
+<tr><td><code>SHIPMENT_HEADER_ID</code></td><td><a href="RCV_SHIPMENT_HEADERS.html"><code>RCV_SHIPMENT_HEADERS</code></a></td><td>SHIPMENT_HEADER_ID ile eşleşir</td></tr>
+<tr><td><code>PO_HEADER_ID</code></td><td><a href="PO_HEADERS_ALL.html"><code>PO_HEADERS_ALL</code></a></td><td>PO_HEADER_ID ile eşleşir</td></tr>
+<tr><td><code>PO_LINE_ID</code></td><td><a href="PO_LINES_ALL.html"><code>PO_LINES_ALL</code></a></td><td>PO_LINE_ID ile eşleşir</td></tr>
+<tr><td><code>PO_LINE_LOCATION_ID</code></td><td><a href="PO_LINE_LOCATIONS_ALL.html"><code>PO_LINE_LOCATIONS_ALL</code></a></td><td>LINE_LOCATION_ID ile eşleşir</td></tr>
+<tr><td><code>PO_RELEASE_ID</code></td><td><a href="PO_RELEASES_ALL.html"><code>PO_RELEASES_ALL</code></a></td><td>PO_RELEASE_ID ile eşleşir</td></tr>
+<tr><td><code>SHIPMENT_LINE_ID</code></td><td><a href="RCV_SHIPMENT_LINES.html"><code>RCV_SHIPMENT_LINES</code></a></td><td>SHIPMENT_LINE_ID ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/moduller/10-satinalma.md#mtl_supply">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo ve alan adları herkese açık EBS sorgularından derlendi, açıklamalar bu rehber için yazıldı. Tipler tahminidir, alan listeleri eksiksiz değildir. Oracle'ın resmî dokümanı değildir. Oracle ve E-Business Suite, Oracle'ın markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/MTL_SUPPLY.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

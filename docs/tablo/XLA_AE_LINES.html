@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>XLA_AE_LINES tablosu: Alt defter fişi satırları | Oracle EBS</title>
+<meta name="description" content="Oracle EBS XLA_AE_LINES tablosu: Alt defter fişi satırları. 27 alanın Türkçe açıklaması ve tipi: AE_HEADER_ID, AE_LINE_NUM, CODE_COMBINATION_ID, APPLICATION_ID, ACCOUNTED_DR, ENTERED_CR.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/XLA_AE_LINES.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/XLA_AE_LINES.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/XLA_AE_LINES.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Tablo Rehberi", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "XLA_AE_LINES", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/XLA_AE_LINES.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Tablo Rehberi</a> / <a href="../tablolar.html#m1">Alt Defter Muhasebesi (XLA)</a></nav>
+<h1><code>XLA_AE_LINES</code> tablosu</h1>
+<p>Alt defter fişi satırları. Oracle EBS veritabanında, Alt Defter Muhasebesi (XLA) modülünde yer alır.</p>
+<p class="not">Sorgularda görülen, açıklaması yazılmayan alanlar: <code>BUSINESS_CLASS_CODE</code></p>
+<p>Birincil anahtar: <code>AE_HEADER_ID, AE_LINE_NUM</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>AE_HEADER_ID</code></td><td>Alt defter fişi</td><td>NUMBER</td></tr>
+<tr><td><code>AE_LINE_NUM</code></td><td>Alt defter fişi satır numarası</td><td>NUMBER</td></tr>
+<tr><td><code>CODE_COMBINATION_ID</code></td><td>Hesap birleşimi kimliği</td><td>NUMBER</td></tr>
+<tr><td><code>APPLICATION_ID</code></td><td>Uygulama kimliği</td><td>NUMBER</td></tr>
+<tr><td><code>ACCOUNTED_DR</code></td><td>Borç (defter para birimi)</td><td>NUMBER</td></tr>
+<tr><td><code>ENTERED_CR</code></td><td>Alacak (işlem para birimi)</td><td>NUMBER</td></tr>
+<tr><td><code>ENTERED_DR</code></td><td>Borç (işlem para birimi)</td><td>NUMBER</td></tr>
+<tr><td><code>ACCOUNTED_CR</code></td><td>Alacak (defter para birimi)</td><td>NUMBER</td></tr>
+<tr><td><code>GL_SL_LINK_ID</code></td><td>Alt defter bağlantı numarası</td><td>NUMBER</td></tr>
+<tr><td><code>DESCRIPTION</code></td><td>Açıklama</td><td>VARCHAR2</td></tr>
+<tr><td><code>ACCOUNTING_CLASS_CODE</code></td><td>Muhasebe sınıfı</td><td>VARCHAR2</td></tr>
+<tr><td><code>GL_SL_LINK_TABLE</code></td><td>Alt defter bağlantı tablosu</td><td>VARCHAR2</td></tr>
+<tr><td><code>CURRENCY_CODE</code></td><td>Para birimi</td><td>VARCHAR2</td></tr>
+<tr><td><code>CURRENCY_CONVERSION_DATE</code></td><td>Döviz kuru tarihi</td><td>DATE</td></tr>
+<tr><td><code>CURRENCY_CONVERSION_RATE</code></td><td>Döviz kuru değeri</td><td>NUMBER</td></tr>
+<tr><td><code>DISPLAYED_LINE_NUMBER</code></td><td>Görünen satır numarası</td><td>NUMBER</td></tr>
+<tr><td><code>LEDGER_ID</code></td><td>Defter</td><td>NUMBER</td></tr>
+<tr><td><code>PARTY_ID</code></td><td>Taraf</td><td>NUMBER</td></tr>
+<tr><td><code>PARTY_TYPE_CODE</code></td><td>Taraf türü kodu (C müşteri, S tedarikçi)</td><td>VARCHAR2</td></tr>
+<tr><td><code>PARTY_SITE_ID</code></td><td>Tarafın adresi</td><td>NUMBER</td></tr>
+<tr><td><code>ACCOUNTING_DATE</code></td><td>Muhasebe tarihi</td><td>DATE</td></tr>
+<tr><td><code>CURRENCY_CONVERSION_TYPE</code></td><td>Döviz kuru türü</td><td>VARCHAR2</td></tr>
+<tr><td><code>JGZZ_RECON_REF</code></td><td>Mutabakat referansı</td><td>VARCHAR2</td></tr>
+<tr><td><code>SOURCE_ID</code></td><td>Kaynak kayıt</td><td>NUMBER</td></tr>
+<tr><td><code>SOURCE_TABLE</code></td><td>Kaynak tablo</td><td>VARCHAR2</td></tr>
+<tr><td><code>ENCUMBRANCE_TYPE_ID</code></td><td>Taahhüt türü kimliği *</td><td>NUMBER</td></tr>
+<tr><td><code>CREATION_DATE</code></td><td>Oluşturulma tarihi</td><td>DATE</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>AE_HEADER_ID</code></td><td><a href="XLA_AE_HEADERS.html"><code>XLA_AE_HEADERS</code></a></td><td>AE_HEADER_ID ile eşleşir</td></tr>
+<tr><td><code>CODE_COMBINATION_ID</code></td><td><a href="GL_CODE_COMBINATIONS.html"><code>GL_CODE_COMBINATIONS</code></a></td><td>CODE_COMBINATION_ID ile eşleşir</td></tr>
+<tr><td><code>APPLICATION_ID</code></td><td><a href="FND_APPLICATION.html"><code>FND_APPLICATION</code></a></td><td>APPLICATION_ID ile eşleşir</td></tr>
+<tr><td><code>CURRENCY_CODE</code></td><td><a href="FND_CURRENCIES.html"><code>FND_CURRENCIES</code></a></td><td>CURRENCY_CODE ile eşleşir</td></tr>
+<tr><td><code>LEDGER_ID</code></td><td><a href="GL_LEDGERS.html"><code>GL_LEDGERS</code></a></td><td>LEDGER_ID ile eşleşir</td></tr>
+<tr><td><code>PARTY_ID</code></td><td><a href="HZ_PARTIES.html"><code>HZ_PARTIES</code></a></td><td>PARTY_ID ile eşleşir</td></tr>
+<tr><td><code>PARTY_SITE_ID</code></td><td><a href="HZ_PARTY_SITES.html"><code>HZ_PARTY_SITES</code></a></td><td>PARTY_SITE_ID ile eşleşir</td></tr>
+<tr><td><code>ENCUMBRANCE_TYPE_ID</code></td><td><a href="GL_ENCUMBRANCE_TYPES.html"><code>GL_ENCUMBRANCE_TYPES</code></a></td><td>ENCUMBRANCE_TYPE_ID ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/moduller/02-alt-defter.md#xla_ae_lines">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo ve alan adları herkese açık EBS sorgularından derlendi, açıklamalar bu rehber için yazıldı. Tipler tahminidir, alan listeleri eksiksiz değildir. Oracle'ın resmî dokümanı değildir. Oracle ve E-Business Suite, Oracle'ın markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/XLA_AE_LINES.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

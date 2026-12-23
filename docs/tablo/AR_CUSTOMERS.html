@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AR_CUSTOMERS tablosu: Müşteri özet görünümü | Oracle EBS</title>
+<meta name="description" content="Oracle EBS AR_CUSTOMERS tablosu: Müşteri özet görünümü. 7 alanın Türkçe açıklaması ve tipi: CUSTOMER_ID, CUSTOMER_NAME, CUSTOMER_NUMBER, CUSTOMER_TYPE, ORIG_SYSTEM_REFERENCE, TAX_REFERENCE.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/AR_CUSTOMERS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/AR_CUSTOMERS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/AR_CUSTOMERS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Tablo Rehberi", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "AR_CUSTOMERS", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/AR_CUSTOMERS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Tablo Rehberi</a> / <a href="../tablolar.html#m5">Müşteri ve Taraflar (TCA)</a></nav>
+<h1><code>AR_CUSTOMERS</code> tablosu</h1>
+<p>Müşteri özet görünümü. Oracle EBS veritabanında, Müşteri ve Taraflar (TCA) modülünde yer alır.</p>
+<p class="not">Sürüm 12&#x27;de asıl kayıtlar <code>HZ_CUST_ACCOUNTS</code> tablosundadır; bu ad geriye dönük uyumluluk için durur.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>CUSTOMER_ID</code></td><td>Müşteri kimliği</td><td>NUMBER</td></tr>
+<tr><td><code>CUSTOMER_NAME</code></td><td>Müşteri adı</td><td>VARCHAR2</td></tr>
+<tr><td><code>CUSTOMER_NUMBER</code></td><td>Müşteri numarası</td><td>VARCHAR2</td></tr>
+<tr><td><code>CUSTOMER_TYPE</code></td><td>Müşteri türü (R dış, I iç) *</td><td>VARCHAR2</td></tr>
+<tr><td><code>ORIG_SYSTEM_REFERENCE</code></td><td>Kaynak sistem referansı *</td><td>VARCHAR2</td></tr>
+<tr><td><code>TAX_REFERENCE</code></td><td>Vergi referans numarası *</td><td>VARCHAR2</td></tr>
+<tr><td><code>CREATION_DATE</code></td><td>Oluşturulma tarihi</td><td>DATE</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>CUSTOMER_ID</code></td><td><a href="HZ_CUST_ACCOUNTS.html"><code>HZ_CUST_ACCOUNTS</code></a></td><td>CUST_ACCOUNT_ID ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/moduller/06-musteri.md#ar_customers">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo ve alan adları herkese açık EBS sorgularından derlendi, açıklamalar bu rehber için yazıldı. Tipler tahminidir, alan listeleri eksiksiz değildir. Oracle'ın resmî dokümanı değildir. Oracle ve E-Business Suite, Oracle'ın markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/AR_CUSTOMERS.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

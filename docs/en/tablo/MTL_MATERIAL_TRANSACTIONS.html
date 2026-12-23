@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MTL_MATERIAL_TRANSACTIONS table: Material transactions | Oracle EBS</title>
+<meta name="description" content="Oracle EBS table MTL_MATERIAL_TRANSACTIONS: Material transactions. Descriptions and types of its 60 fields: TRANSACTION_ID, ORGANIZATION_ID, TRANSACTION_DATE, INVENTORY_ITEM_ID, TRANSACTION_TYPE_ID, PRIMARY_QUANTITY.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/MTL_MATERIAL_TRANSACTIONS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/MTL_MATERIAL_TRANSACTIONS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/MTL_MATERIAL_TRANSACTIONS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Table Guide", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "MTL_MATERIAL_TRANSACTIONS", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/MTL_MATERIAL_TRANSACTIONS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Table Guide</a> / <a href="../tablolar.html#m13">Inventory Transactions (INV)</a></nav>
+<h1><code>MTL_MATERIAL_TRANSACTIONS</code> table</h1>
+<p>Material transactions. Part of the Inventory Transactions (INV) module in the Oracle EBS database.</p>
+<p class="not">Fields seen in queries, without a description: <code>OWNING_TP_TYPE</code>, <code>PLANNING_ORGANIZATION_ID</code>, <code>SECONDARY_UOM_CODE</code>, <code>STOCK_IN_12M</code>, <code>STOCK_IN_24M</code>, <code>STOCK_IN_36M</code>, <code>STOCK_IN_3M</code>, <code>STOCK_IN_6M</code>, <code>STOCK_MVMT_12M</code>, <code>STOCK_MVMT_24M</code>, <code>STOCK_MVMT_36M</code>, <code>STOCK_MVMT_3M</code>, <code>STOCK_MVMT_6M</code>, <code>STOCK_OUT_12M</code>, <code>STOCK_OUT_24M</code>, <code>STOCK_OUT_36M</code>, <code>STOCK_OUT_3M</code>, <code>STOCK_OUT_6M</code>, <code>TO_PROJECT_ID</code>, <code>TO_TASK_ID</code></p>
+<p>Primary key: <code>TRANSACTION_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>TRANSACTION_ID</code></td><td>Transaction</td><td>NUMBER</td></tr>
+<tr><td><code>ORGANIZATION_ID</code></td><td>Organization</td><td>NUMBER</td></tr>
+<tr><td><code>TRANSACTION_DATE</code></td><td>Transaction date</td><td>DATE</td></tr>
+<tr><td><code>INVENTORY_ITEM_ID</code></td><td>Inventory item ID</td><td>NUMBER</td></tr>
+<tr><td><code>TRANSACTION_TYPE_ID</code></td><td>Transaction type</td><td>NUMBER</td></tr>
+<tr><td><code>PRIMARY_QUANTITY</code></td><td>Quantity (primary unit)</td><td>NUMBER</td></tr>
+<tr><td><code>TRANSACTION_SOURCE_ID</code></td><td>Transaction source</td><td>NUMBER</td></tr>
+<tr><td><code>TRANSACTION_QUANTITY</code></td><td>Transaction quantity</td><td>NUMBER</td></tr>
+<tr><td><code>TRANSACTION_SOURCE_TYPE_ID</code></td><td>Transaction source type (1 purchase order, 2 sales order, 5 job, 6 account alias, 8 internal order, 13 inventory)</td><td>NUMBER</td></tr>
+<tr><td><code>SUBINVENTORY_CODE</code></td><td>Subinventory code</td><td>VARCHAR2</td></tr>
+<tr><td><code>TRANSACTION_ACTION_ID</code></td><td>Transaction action (1 issue, 2 subinventory transfer, 3 direct organization transfer, 21 intransit shipment, 27 receipt)</td><td>NUMBER</td></tr>
+<tr><td><code>RCV_TRANSACTION_ID</code></td><td>Receiving transaction</td><td>NUMBER</td></tr>
+<tr><td><code>TRANSACTION_UOM</code></td><td>Transaction unit</td><td>VARCHAR2</td></tr>
+<tr><td><code>ACTUAL_COST</code></td><td>Actual cost</td><td>NUMBER</td></tr>
+<tr><td><code>TRANSACTION_SOURCE_NAME</code></td><td>Transaction source name</td><td>VARCHAR2</td></tr>
+<tr><td><code>TRX_SOURCE_LINE_ID</code></td><td>Transaction source line</td><td>NUMBER</td></tr>
+<tr><td><code>TRANSFER_ORGANIZATION_ID</code></td><td>Transfer organization</td><td>NUMBER</td></tr>
+<tr><td><code>TRANSACTION_REFERENCE</code></td><td>Transaction reference</td><td>VARCHAR2</td></tr>
+<tr><td><code>TRANSFER_SUBINVENTORY</code></td><td>Transfer subinventory</td><td>VARCHAR2</td></tr>
+<tr><td><code>TRANSFER_TRANSACTION_ID</code></td><td>Transfer transaction</td><td>NUMBER</td></tr>
+<tr><td><code>ACCT_PERIOD_ID</code></td><td>Account period</td><td>NUMBER</td></tr>
+<tr><td><code>COSTED_FLAG</code></td><td>Is it costed? (N no, E error, null yes)</td><td>VARCHAR2</td></tr>
+<tr><td><code>TRANSACTION_COST</code></td><td>Transaction cost</td><td>NUMBER</td></tr>
+<tr><td><code>REASON_ID</code></td><td>Reason</td><td>NUMBER</td></tr>
+<tr><td><code>FOB_POINT</code></td><td>FOB point</td><td>VARCHAR2</td></tr>
+<tr><td><code>OPERATION_SEQ_NUM</code></td><td>Operation sequence number</td><td>NUMBER</td></tr>
+<tr><td><code>QUANTITY_ADJUSTED</code></td><td>Quantity adjusted</td><td>NUMBER</td></tr>
+<tr><td><code>SHIPMENT_NUMBER</code></td><td>Shipment number</td><td>NUMBER</td></tr>
+<tr><td><code>SOURCE_CODE</code></td><td>Source code</td><td>VARCHAR2</td></tr>
+<tr><td><code>PARENT_TRANSACTION_ID</code></td><td>Parent transaction</td><td>NUMBER</td></tr>
+<tr><td><code>PROJECT_ID</code></td><td>Project</td><td>NUMBER</td></tr>
+<tr><td><code>TASK_ID</code></td><td>Task</td><td>NUMBER</td></tr>
+<tr><td><code>COST_GROUP_ID</code></td><td>Cost group</td><td>NUMBER</td></tr>
+<tr><td><code>LOCATOR_ID</code></td><td>Locator</td><td>NUMBER</td></tr>
+<tr><td><code>COST_UPDATE_ID</code></td><td>Cost update</td><td>NUMBER</td></tr>
+<tr><td><code>DISTRIBUTION_ACCOUNT_ID</code></td><td>Distribution account</td><td>NUMBER</td></tr>
+<tr><td><code>NEW_COST</code></td><td>New cost</td><td>NUMBER</td></tr>
+<tr><td><code>SOURCE_LINE_ID</code></td><td>Source line</td><td>NUMBER</td></tr>
+<tr><td><code>SOURCE_PROJECT_ID</code></td><td>Source project</td><td>NUMBER</td></tr>
+<tr><td><code>CURRENCY_CONVERSION_RATE</code></td><td>Currency conversion rate</td><td>NUMBER</td></tr>
+<tr><td><code>ERROR_CODE</code></td><td>Error code</td><td>VARCHAR2</td></tr>
+<tr><td><code>PM_COST_COLLECTED</code></td><td>Source product cost collected</td><td>VARCHAR2</td></tr>
+<tr><td><code>REVISION</code></td><td>Revision</td><td>VARCHAR2</td></tr>
+<tr><td><code>SOURCE_TASK_ID</code></td><td>Source task</td><td>NUMBER</td></tr>
+<tr><td><code>TRANSFER_COST_GROUP_ID</code></td><td>Transfer cost group</td><td>NUMBER</td></tr>
+<tr><td><code>CURRENCY_CODE</code></td><td>Currency</td><td>VARCHAR2</td></tr>
+<tr><td><code>ERROR_EXPLANATION</code></td><td>Error explanation</td><td>VARCHAR2</td></tr>
+<tr><td><code>LOGICAL_TRANSACTION</code></td><td>Logical transaction</td><td>NUMBER</td></tr>
+<tr><td><code>OWNING_ORGANIZATION_ID</code></td><td>Owning organization</td><td>NUMBER</td></tr>
+<tr><td><code>PICKING_LINE_ID</code></td><td>Picking line</td><td>NUMBER</td></tr>
+<tr><td><code>PRIOR_COST</code></td><td>Prior cost</td><td>NUMBER</td></tr>
+<tr><td><code>TRANSACTION_SET_ID</code></td><td>Transaction set</td><td>NUMBER</td></tr>
+<tr><td><code>LPN_ID</code></td><td>LPN</td><td>NUMBER</td></tr>
+<tr><td><code>MOVE_ORDER_LINE_ID</code></td><td>Move order line</td><td>NUMBER</td></tr>
+<tr><td><code>MOVE_TRANSACTION_ID</code></td><td>Move transaction</td><td>NUMBER</td></tr>
+<tr><td><code>REQUEST_ID</code></td><td>Request</td><td>NUMBER</td></tr>
+<tr><td><code>SECONDARY_TRANSACTION_QUANTITY</code></td><td>Secondary transaction quantity</td><td>NUMBER</td></tr>
+<tr><td><code>CREATED_BY</code></td><td>Created by</td><td>NUMBER</td></tr>
+<tr><td><code>CREATION_DATE</code></td><td>Creation date</td><td>DATE</td></tr>
+<tr><td><code>LAST_UPDATE_DATE</code></td><td>Last update date</td><td>DATE</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>INVENTORY_ITEM_ID</code></td><td><a href="MTL_SYSTEM_ITEMS_B.html"><code>MTL_SYSTEM_ITEMS_B</code></a></td><td>matches INVENTORY_ITEM_ID</td></tr>
+<tr><td><code>TRANSACTION_TYPE_ID</code></td><td><a href="MTL_TRANSACTION_TYPES.html"><code>MTL_TRANSACTION_TYPES</code></a></td><td>matches TRANSACTION_TYPE_ID</td></tr>
+<tr><td><code>TRANSACTION_SOURCE_TYPE_ID</code></td><td><a href="MTL_TXN_SOURCE_TYPES.html"><code>MTL_TXN_SOURCE_TYPES</code></a></td><td>matches TRANSACTION_SOURCE_TYPE_ID</td></tr>
+<tr><td><code>RCV_TRANSACTION_ID</code></td><td><a href="RCV_TRANSACTIONS.html"><code>RCV_TRANSACTIONS</code></a></td><td>matches TRANSACTION_ID</td></tr>
+<tr><td><code>TRX_SOURCE_LINE_ID</code></td><td><a href="OE_ORDER_LINES_ALL.html"><code>OE_ORDER_LINES_ALL</code></a></td><td>matches LINE_ID</td></tr>
+<tr><td><code>TRANSFER_ORGANIZATION_ID</code></td><td><a href="MTL_PARAMETERS.html"><code>MTL_PARAMETERS</code></a></td><td>matches ORGANIZATION_ID</td></tr>
+<tr><td><code>REASON_ID</code></td><td><a href="MTL_TRANSACTION_REASONS.html"><code>MTL_TRANSACTION_REASONS</code></a></td><td>matches REASON_ID</td></tr>
+<tr><td><code>PROJECT_ID</code></td><td><a href="PA_PROJECTS_ALL.html"><code>PA_PROJECTS_ALL</code></a></td><td>matches PROJECT_ID</td></tr>
+<tr><td><code>TASK_ID</code></td><td><a href="PA_TASKS.html"><code>PA_TASKS</code></a></td><td>matches TASK_ID</td></tr>
+<tr><td><code>COST_GROUP_ID</code></td><td><a href="CST_COST_GROUPS.html"><code>CST_COST_GROUPS</code></a></td><td>matches COST_GROUP_ID</td></tr>
+<tr><td><code>LOCATOR_ID</code></td><td><a href="MTL_ITEM_LOCATIONS.html"><code>MTL_ITEM_LOCATIONS</code></a></td><td>matches INVENTORY_LOCATION_ID</td></tr>
+<tr><td><code>COST_UPDATE_ID</code></td><td><a href="CST_COST_UPDATES.html"><code>CST_COST_UPDATES</code></a></td><td>matches COST_UPDATE_ID</td></tr>
+<tr><td><code>DISTRIBUTION_ACCOUNT_ID</code></td><td><a href="GL_CODE_COMBINATIONS.html"><code>GL_CODE_COMBINATIONS</code></a></td><td>matches CODE_COMBINATION_ID</td></tr>
+<tr><td><code>CURRENCY_CODE</code></td><td><a href="FND_CURRENCIES.html"><code>FND_CURRENCIES</code></a></td><td>matches CURRENCY_CODE</td></tr>
+<tr><td><code>LPN_ID</code></td><td><a href="WMS_LICENSE_PLATE_NUMBERS.html"><code>WMS_LICENSE_PLATE_NUMBERS</code></a></td><td>matches LPN_ID</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="MTL_TRANSACTION_ACCOUNTS.html"><code>MTL_TRANSACTION_ACCOUNTS</code></a>, <a href="MTL_TRANSACTION_LOT_NUMBERS.html"><code>MTL_TRANSACTION_LOT_NUMBERS</code></a>, <a href="MTL_UNIT_TRANSACTIONS.html"><code>MTL_UNIT_TRANSACTIONS</code></a>, <a href="MTL_CST_ACTUAL_COST_DETAILS.html"><code>MTL_CST_ACTUAL_COST_DETAILS</code></a></p>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/en/modules/14-stok-hareket.md#mtl_material_transactions">Open on GitHub</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Table and field names were collected from public EBS queries; the descriptions were written for this guide. Types are estimates and field lists are not complete. Not official Oracle documentation. Oracle and E-Business Suite are trademarks of Oracle.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/MTL_MATERIAL_TRANSACTIONS.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

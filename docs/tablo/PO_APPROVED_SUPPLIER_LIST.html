@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PO_APPROVED_SUPPLIER_LIST tablosu: Onaylı tedarikçi listesi | Oracle EBS</title>
+<meta name="description" content="Oracle EBS PO_APPROVED_SUPPLIER_LIST tablosu: Onaylı tedarikçi listesi. 12 alanın Türkçe açıklaması ve tipi: ASL_ID, VENDOR_ID, ASL_STATUS_ID, VENDOR_SITE_ID, DISABLE_FLAG, ITEM_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/PO_APPROVED_SUPPLIER_LIST.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/PO_APPROVED_SUPPLIER_LIST.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/PO_APPROVED_SUPPLIER_LIST.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Tablo Rehberi", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PO_APPROVED_SUPPLIER_LIST", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/PO_APPROVED_SUPPLIER_LIST.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Tablo Rehberi</a> / <a href="../tablolar.html#m9">Satınalma (PO)</a></nav>
+<h1><code>PO_APPROVED_SUPPLIER_LIST</code> tablosu</h1>
+<p>Onaylı tedarikçi listesi. Oracle EBS veritabanında, Satınalma (PO) modülünde yer alır.</p>
+<p class="not">Sorgularda görülen, açıklaması yazılmayan alanlar: <code>MANUFACTURER_ASL_ID</code>, <code>PRIMARY_VENDOR_ITEM</code>, <code>REVIEW_BY_DATE</code>, <code>VENDOR_BUSINESS_TYPE</code></p>
+<p>Birincil anahtar: <code>ASL_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>ASL_ID</code></td><td>Onaylı tedarikçi kaydı</td><td>NUMBER</td></tr>
+<tr><td><code>VENDOR_ID</code></td><td>Tedarikçi</td><td>NUMBER</td></tr>
+<tr><td><code>ASL_STATUS_ID</code></td><td>Onaylı tedarikçi durumu</td><td>NUMBER</td></tr>
+<tr><td><code>VENDOR_SITE_ID</code></td><td>Tedarikçi adresi</td><td>NUMBER</td></tr>
+<tr><td><code>DISABLE_FLAG</code></td><td>Kapalı işareti</td><td>VARCHAR2</td></tr>
+<tr><td><code>ITEM_ID</code></td><td>Stok (kimlik)</td><td>NUMBER</td></tr>
+<tr><td><code>OWNING_ORGANIZATION_ID</code></td><td>Sahip organizasyon</td><td>NUMBER</td></tr>
+<tr><td><code>USING_ORGANIZATION_ID</code></td><td>Kullanan organizasyon</td><td>NUMBER</td></tr>
+<tr><td><code>CATEGORY_ID</code></td><td>Kategori</td><td>NUMBER</td></tr>
+<tr><td><code>COMMENTS</code></td><td>Açıklamalar</td><td>VARCHAR2</td></tr>
+<tr><td><code>MANUFACTURER_ID</code></td><td>Üretici</td><td>NUMBER</td></tr>
+<tr><td><code>CREATION_DATE</code></td><td>Oluşturulma tarihi</td><td>DATE</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>VENDOR_ID</code></td><td><a href="AP_SUPPLIERS.html"><code>AP_SUPPLIERS</code></a></td><td>VENDOR_ID ile eşleşir</td></tr>
+<tr><td><code>VENDOR_SITE_ID</code></td><td><a href="AP_SUPPLIER_SITES_ALL.html"><code>AP_SUPPLIER_SITES_ALL</code></a></td><td>VENDOR_SITE_ID ile eşleşir</td></tr>
+<tr><td><code>ITEM_ID</code></td><td><a href="MTL_SYSTEM_ITEMS_B.html"><code>MTL_SYSTEM_ITEMS_B</code></a></td><td>INVENTORY_ITEM_ID ile eşleşir</td></tr>
+<tr><td><code>MANUFACTURER_ID</code></td><td><a href="MTL_MANUFACTURERS.html"><code>MTL_MANUFACTURERS</code></a></td><td>MANUFACTURER_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="PO_ASL_ATTRIBUTES.html"><code>PO_ASL_ATTRIBUTES</code></a></p>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/moduller/10-satinalma.md#po_approved_supplier_list">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo ve alan adları herkese açık EBS sorgularından derlendi, açıklamalar bu rehber için yazıldı. Tipler tahminidir, alan listeleri eksiksiz değildir. Oracle'ın resmî dokümanı değildir. Oracle ve E-Business Suite, Oracle'ın markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/PO_APPROVED_SUPPLIER_LIST.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

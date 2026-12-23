@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GME_BATCH_HEADER table: Process batches | Oracle EBS</title>
+<meta name="description" content="Oracle EBS table GME_BATCH_HEADER: Process batches. Descriptions and types of its 10 fields: BATCH_ID, BATCH_NO, ACTUAL_CMPLT_DATE, ORGANIZATION_ID, BATCH_STATUS, ACTUAL_START_DATE.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/GME_BATCH_HEADER.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/GME_BATCH_HEADER.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/GME_BATCH_HEADER.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Table Guide", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "GME_BATCH_HEADER", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/GME_BATCH_HEADER.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Table Guide</a> / <a href="../tablolar.html#m16">Process Manufacturing (OPM)</a></nav>
+<h1><code>GME_BATCH_HEADER</code> table</h1>
+<p>Process batches. Part of the Process Manufacturing (OPM) module in the Oracle EBS database.</p>
+<p class="not">Fields seen in queries, without a description: <code>BATCH_CLOSE_DATE</code></p>
+<p>Primary key: <code>BATCH_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>BATCH_ID</code></td><td>Process batch</td><td>NUMBER</td></tr>
+<tr><td><code>BATCH_NO</code></td><td>Batch no</td><td>VARCHAR2</td></tr>
+<tr><td><code>ACTUAL_CMPLT_DATE</code></td><td>Actual completion</td><td>DATE</td></tr>
+<tr><td><code>ORGANIZATION_ID</code></td><td>Organization</td><td>NUMBER</td></tr>
+<tr><td><code>BATCH_STATUS</code></td><td>Batch status (-1 cancelled, 1 pending, 2 in process, 3 completed, 4 closed)</td><td>NUMBER</td></tr>
+<tr><td><code>ACTUAL_START_DATE</code></td><td>Actual start date</td><td>DATE</td></tr>
+<tr><td><code>FORMULA_ID</code></td><td>Formula</td><td>NUMBER</td></tr>
+<tr><td><code>PLAN_START_DATE</code></td><td>Plan start date</td><td>DATE</td></tr>
+<tr><td><code>RECIPE_VALIDITY_RULE_ID</code></td><td>Recipe validity rule</td><td>NUMBER</td></tr>
+<tr><td><code>PLAN_CMPLT_DATE</code></td><td>Planned completion date</td><td>DATE</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>FORMULA_ID</code></td><td><a href="FM_FORM_MST_B.html"><code>FM_FORM_MST_B</code></a></td><td>matches FORMULA_ID</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="GME_MATERIAL_DETAILS.html"><code>GME_MATERIAL_DETAILS</code></a>, <a href="GME_BATCH_STEPS.html"><code>GME_BATCH_STEPS</code></a></p>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/en/modules/17-proses-uretim.md#gme_batch_header">Open on GitHub</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Table and field names were collected from public EBS queries; the descriptions were written for this guide. Types are estimates and field lists are not complete. Not official Oracle documentation. Oracle and E-Business Suite are trademarks of Oracle.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/GME_BATCH_HEADER.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

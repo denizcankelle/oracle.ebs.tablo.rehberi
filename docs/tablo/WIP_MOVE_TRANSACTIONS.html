@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WIP_MOVE_TRANSACTIONS tablosu: Operasyonlar arası ilerletme hareketleri | Oracle EBS</title>
+<meta name="description" content="Oracle EBS WIP_MOVE_TRANSACTIONS tablosu: Operasyonlar arası ilerletme hareketleri. 16 alanın Türkçe açıklaması ve tipi: TRANSACTION_ID, FM_OPERATION_SEQ_NUM, TO_OPERATION_SEQ_NUM, WIP_ENTITY_ID, LINE_ID, ORGANIZATION_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/WIP_MOVE_TRANSACTIONS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/WIP_MOVE_TRANSACTIONS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/WIP_MOVE_TRANSACTIONS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Tablo Rehberi", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "WIP_MOVE_TRANSACTIONS", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/WIP_MOVE_TRANSACTIONS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Tablo Rehberi</a> / <a href="../tablolar.html#m15">Üretim (WIP ve BOM)</a></nav>
+<h1><code>WIP_MOVE_TRANSACTIONS</code> tablosu</h1>
+<p>Operasyonlar arası ilerletme hareketleri. Oracle EBS veritabanında, Üretim (WIP ve BOM) modülünde yer alır.</p>
+<p class="not">Sorgularda görülen, açıklaması yazılmayan alanlar: <code>FM_DEPARTMENT_ID</code>, <code>FM_INTRAOPERATION_STEP_TYPE</code>, <code>FM_OPERATION_CODE</code>, <code>OVERCOMPLETION_PRIMARY_QTY</code>, <code>OVERCOMPLETION_TRANSACTION_ID</code>, <code>OVERCOMPLETION_TRANSACTION_QTY</code>, <code>PRIMARY_UOM</code>, <code>SCRAP_ACCOUNT_ID</code>, <code>TO_DEPARTMENT_ID</code>, <code>TO_INTRAOPERATION_STEP_TYPE</code>, <code>TO_OPERATION_CODE</code></p>
+<p>Birincil anahtar: <code>TRANSACTION_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>TRANSACTION_ID</code></td><td>Hareket kimliği</td><td>NUMBER</td></tr>
+<tr><td><code>FM_OPERATION_SEQ_NUM</code></td><td>Çıkış operasyonu</td><td>NUMBER</td></tr>
+<tr><td><code>TO_OPERATION_SEQ_NUM</code></td><td>Giriş operasyonu</td><td>NUMBER</td></tr>
+<tr><td><code>WIP_ENTITY_ID</code></td><td>İş emri</td><td>NUMBER</td></tr>
+<tr><td><code>LINE_ID</code></td><td>Üretim hattı</td><td>NUMBER</td></tr>
+<tr><td><code>ORGANIZATION_ID</code></td><td>Organizasyon</td><td>NUMBER</td></tr>
+<tr><td><code>PRIMARY_ITEM_ID</code></td><td>Üretilen stok</td><td>NUMBER</td></tr>
+<tr><td><code>PRIMARY_QUANTITY</code></td><td>Miktar (ana birim)</td><td>NUMBER</td></tr>
+<tr><td><code>REASON_ID</code></td><td>Neden</td><td>NUMBER</td></tr>
+<tr><td><code>REFERENCE</code></td><td>Referans</td><td>VARCHAR2</td></tr>
+<tr><td><code>SOURCE_CODE</code></td><td>Kaynak kodu</td><td>VARCHAR2</td></tr>
+<tr><td><code>TRANSACTION_DATE</code></td><td>Hareket tarihi</td><td>DATE</td></tr>
+<tr><td><code>TRANSACTION_QUANTITY</code></td><td>Hareket miktarı</td><td>NUMBER</td></tr>
+<tr><td><code>TRANSACTION_UOM</code></td><td>Hareket birimi</td><td>VARCHAR2</td></tr>
+<tr><td><code>CREATED_BY</code></td><td>Oluşturan kullanıcı</td><td>NUMBER</td></tr>
+<tr><td><code>CREATION_DATE</code></td><td>Oluşturulma tarihi</td><td>DATE</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>WIP_ENTITY_ID</code></td><td><a href="WIP_ENTITIES.html"><code>WIP_ENTITIES</code></a></td><td>WIP_ENTITY_ID ile eşleşir</td></tr>
+<tr><td><code>PRIMARY_ITEM_ID</code></td><td><a href="MTL_SYSTEM_ITEMS_B.html"><code>MTL_SYSTEM_ITEMS_B</code></a></td><td>INVENTORY_ITEM_ID ile eşleşir</td></tr>
+<tr><td><code>REASON_ID</code></td><td><a href="MTL_TRANSACTION_REASONS.html"><code>MTL_TRANSACTION_REASONS</code></a></td><td>REASON_ID ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/moduller/16-uretim.md#wip_move_transactions">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo ve alan adları herkese açık EBS sorgularından derlendi, açıklamalar bu rehber için yazıldı. Tipler tahminidir, alan listeleri eksiksiz değildir. Oracle'ın resmî dokümanı değildir. Oracle ve E-Business Suite, Oracle'ın markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/WIP_MOVE_TRANSACTIONS.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

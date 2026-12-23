@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BOM_COMPONENTS_B tablosu: Ürün ağacı bileşenleri (12) | Oracle EBS</title>
+<meta name="description" content="Oracle EBS BOM_COMPONENTS_B tablosu: Ürün ağacı bileşenleri (12). 15 alanın Türkçe açıklaması ve tipi: COMPONENT_SEQUENCE_ID, ITEM_NUM, BILL_SEQUENCE_ID, COMPONENT_ITEM_ID, DISABLE_DATE, EFFECTIVITY_DATE.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/BOM_COMPONENTS_B.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/BOM_COMPONENTS_B.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/BOM_COMPONENTS_B.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Tablo Rehberi", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "BOM_COMPONENTS_B", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/BOM_COMPONENTS_B.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Tablo Rehberi</a> / <a href="../tablolar.html#m15">Üretim (WIP ve BOM)</a></nav>
+<h1><code>BOM_COMPONENTS_B</code> tablosu</h1>
+<p>Ürün ağacı bileşenleri (12). Oracle EBS veritabanında, Üretim (WIP ve BOM) modülünde yer alır.</p>
+<p>Birincil anahtar: <code>COMPONENT_SEQUENCE_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>COMPONENT_SEQUENCE_ID</code></td><td>Bileşen satırı</td><td>NUMBER</td></tr>
+<tr><td><code>ITEM_NUM</code></td><td>Satır (kalem) numarası</td><td>NUMBER</td></tr>
+<tr><td><code>BILL_SEQUENCE_ID</code></td><td>Ürün ağacı</td><td>NUMBER</td></tr>
+<tr><td><code>COMPONENT_ITEM_ID</code></td><td>Bileşen stok</td><td>NUMBER</td></tr>
+<tr><td><code>DISABLE_DATE</code></td><td>Devre dışı kalma tarihi</td><td>DATE</td></tr>
+<tr><td><code>EFFECTIVITY_DATE</code></td><td>Geçerliliğin başladığı tarih</td><td>DATE</td></tr>
+<tr><td><code>INCLUDE_IN_COST_ROLLUP</code></td><td>Maliyet hesabına katılsın mı?</td><td>NUMBER</td></tr>
+<tr><td><code>WIP_SUPPLY_TYPE</code></td><td>Malzeme sağlama türü</td><td>NUMBER</td></tr>
+<tr><td><code>COMPONENT_QUANTITY</code></td><td>Bileşen miktarı</td><td>NUMBER</td></tr>
+<tr><td><code>COMPONENT_YIELD_FACTOR</code></td><td>Bileşen verim katsayısı</td><td>NUMBER</td></tr>
+<tr><td><code>OPERATION_SEQ_NUM</code></td><td>Operasyon sıra numarası</td><td>NUMBER</td></tr>
+<tr><td><code>PLANNING_FACTOR</code></td><td>Planlama yüzdesi</td><td>NUMBER</td></tr>
+<tr><td><code>SUPPLY_SUBINVENTORY</code></td><td>Tedarik alt deposu</td><td>VARCHAR2</td></tr>
+<tr><td><code>BASIS_TYPE</code></td><td>Esas türü (birim, lot)</td><td>VARCHAR2</td></tr>
+<tr><td><code>SUPPLY_LOCATOR_ID</code></td><td>Tedarik konumu</td><td>NUMBER</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>BILL_SEQUENCE_ID</code></td><td><a href="BOM_STRUCTURES_B.html"><code>BOM_STRUCTURES_B</code></a></td><td>BILL_SEQUENCE_ID ile eşleşir</td></tr>
+<tr><td><code>COMPONENT_ITEM_ID</code></td><td><a href="MTL_SYSTEM_ITEMS_B.html"><code>MTL_SYSTEM_ITEMS_B</code></a></td><td>INVENTORY_ITEM_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="WIP_REQUIREMENT_OPERATIONS.html"><code>WIP_REQUIREMENT_OPERATIONS</code></a>, <a href="BOM_INVENTORY_COMPONENTS.html"><code>BOM_INVENTORY_COMPONENTS</code></a>, <a href="BOM_SUBSTITUTE_COMPONENTS.html"><code>BOM_SUBSTITUTE_COMPONENTS</code></a></p>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/moduller/16-uretim.md#bom_components_b">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo ve alan adları herkese açık EBS sorgularından derlendi, açıklamalar bu rehber için yazıldı. Tipler tahminidir, alan listeleri eksiksiz değildir. Oracle'ın resmî dokümanı değildir. Oracle ve E-Business Suite, Oracle'ın markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/BOM_COMPONENTS_B.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

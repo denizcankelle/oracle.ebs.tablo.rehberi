@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HR_LOCATIONS_ALL table: Work locations and addresses | Oracle EBS</title>
+<meta name="description" content="Oracle EBS table HR_LOCATIONS_ALL: Work locations and addresses. Descriptions and types of its 17 fields: LOCATION_ID, LOCATION_CODE, COUNTRY, ADDRESS_LINE_2, ADDRESS_LINE_3, DESCRIPTION.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/HR_LOCATIONS_ALL.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/HR_LOCATIONS_ALL.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/HR_LOCATIONS_ALL.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Table Guide", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "HR_LOCATIONS_ALL", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/HR_LOCATIONS_ALL.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Table Guide</a> / <a href="../tablolar.html#m20">Organizations and Company Structure</a></nav>
+<h1><code>HR_LOCATIONS_ALL</code> table</h1>
+<p>Work locations and addresses. Part of the Organizations and Company Structure module in the Oracle EBS database.</p>
+<p class="not">Fields seen in queries, without a description: <code>BILL_TO_SITE_FLAG</code>, <code>IN_ORGANIZATION_FLAG</code>, <code>OFFICE_SITE_FLAG</code>, <code>RECEIVING_SITE_FLAG</code>, <code>REGION_3</code>, <code>SHIP_TO_SITE_FLAG</code></p>
+<p>Primary key: <code>LOCATION_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOCATION_ID</code></td><td>Location</td><td>NUMBER</td></tr>
+<tr><td><code>LOCATION_CODE</code></td><td>Location code</td><td>VARCHAR2</td></tr>
+<tr><td><code>COUNTRY</code></td><td>Country</td><td>VARCHAR2</td></tr>
+<tr><td><code>ADDRESS_LINE_2</code></td><td>Address, second line</td><td>VARCHAR2</td></tr>
+<tr><td><code>ADDRESS_LINE_3</code></td><td>Address, third line</td><td>VARCHAR2</td></tr>
+<tr><td><code>DESCRIPTION</code></td><td>Description</td><td>VARCHAR2</td></tr>
+<tr><td><code>POSTAL_CODE</code></td><td>Postal code</td><td>VARCHAR2</td></tr>
+<tr><td><code>TOWN_OR_CITY</code></td><td>Town or city</td><td>VARCHAR2</td></tr>
+<tr><td><code>REGION_2</code></td><td>Region 2</td><td>VARCHAR2</td></tr>
+<tr><td><code>INACTIVE_DATE</code></td><td>Inactive date</td><td>DATE</td></tr>
+<tr><td><code>INVENTORY_ORGANIZATION_ID</code></td><td>Inventory organization</td><td>NUMBER</td></tr>
+<tr><td><code>BUSINESS_GROUP_ID</code></td><td>Business group</td><td>NUMBER</td></tr>
+<tr><td><code>SHIP_TO_LOCATION_ID</code></td><td>Ship to location</td><td>NUMBER</td></tr>
+<tr><td><code>CREATED_BY</code></td><td>Created by</td><td>NUMBER</td></tr>
+<tr><td><code>CREATION_DATE</code></td><td>Creation date</td><td>DATE</td></tr>
+<tr><td><code>LAST_UPDATED_BY</code></td><td>Last updated by</td><td>NUMBER</td></tr>
+<tr><td><code>LAST_UPDATE_DATE</code></td><td>Last update date</td><td>DATE</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>INVENTORY_ORGANIZATION_ID</code></td><td><a href="MTL_PARAMETERS.html"><code>MTL_PARAMETERS</code></a></td><td>matches ORGANIZATION_ID</td></tr>
+<tr><td><code>SHIP_TO_LOCATION_ID</code></td><td><a href="HR_LOCATIONS_ALL.html"><code>HR_LOCATIONS_ALL</code></a></td><td>matches LOCATION_ID (same table)</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="AP_INVOICE_LINES_ALL.html"><code>AP_INVOICE_LINES_ALL</code></a>, <a href="AP_SUPPLIER_SITES_ALL.html"><code>AP_SUPPLIER_SITES_ALL</code></a>, <a href="PO_REQUISITION_LINES_ALL.html"><code>PO_REQUISITION_LINES_ALL</code></a>, <a href="PO_HEADERS_ALL.html"><code>PO_HEADERS_ALL</code></a>, <a href="PO_LINE_LOCATIONS_ALL.html"><code>PO_LINE_LOCATIONS_ALL</code></a>, <a href="PO_DISTRIBUTIONS_ALL.html"><code>PO_DISTRIBUTIONS_ALL</code></a>, <a href="PO_HEADERS_INTERFACE.html"><code>PO_HEADERS_INTERFACE</code></a>, <a href="PO_LINES_INTERFACE.html"><code>PO_LINES_INTERFACE</code></a>, <a href="PO_REQUISITIONS_INTERFACE_ALL.html"><code>PO_REQUISITIONS_INTERFACE_ALL</code></a>, <a href="WSH_DELIVERY_DETAILS.html"><code>WSH_DELIVERY_DETAILS</code></a>, <a href="PER_ALL_ASSIGNMENTS_F.html"><code>PER_ALL_ASSIGNMENTS_F</code></a>, <a href="HR_ALL_ORGANIZATION_UNITS.html"><code>HR_ALL_ORGANIZATION_UNITS</code></a></p>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/en/modules/21-kurulus.md#hr_locations_all">Open on GitHub</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Table and field names were collected from public EBS queries; the descriptions were written for this guide. Types are estimates and field lists are not complete. Not official Oracle documentation. Oracle and E-Business Suite are trademarks of Oracle.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/HR_LOCATIONS_ALL.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

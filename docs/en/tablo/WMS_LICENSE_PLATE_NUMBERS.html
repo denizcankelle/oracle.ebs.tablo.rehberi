@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WMS_LICENSE_PLATE_NUMBERS table: License plate numbers (LPN) | Oracle EBS</title>
+<meta name="description" content="Oracle EBS table WMS_LICENSE_PLATE_NUMBERS: License plate numbers (LPN). Descriptions and types of its 8 fields: LPN_ID, LICENSE_PLATE_NUMBER, PARENT_LPN_ID, ORGANIZATION_ID, SUBINVENTORY_CODE, LOCATOR_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/WMS_LICENSE_PLATE_NUMBERS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/WMS_LICENSE_PLATE_NUMBERS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/WMS_LICENSE_PLATE_NUMBERS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Table Guide", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "WMS_LICENSE_PLATE_NUMBERS", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/WMS_LICENSE_PLATE_NUMBERS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Table Guide</a> / <a href="../tablolar.html#m13">Inventory Transactions (INV)</a></nav>
+<h1><code>WMS_LICENSE_PLATE_NUMBERS</code> table</h1>
+<p>License plate numbers (LPN). Part of the Inventory Transactions (INV) module in the Oracle EBS database.</p>
+<p>Primary key: <code>LPN_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LPN_ID</code></td><td>LPN</td><td>NUMBER</td></tr>
+<tr><td><code>LICENSE_PLATE_NUMBER</code></td><td>License plate number</td><td>VARCHAR2</td></tr>
+<tr><td><code>PARENT_LPN_ID</code></td><td>Parent LPN *</td><td>NUMBER</td></tr>
+<tr><td><code>ORGANIZATION_ID</code></td><td>Organization *</td><td>NUMBER</td></tr>
+<tr><td><code>SUBINVENTORY_CODE</code></td><td>Subinventory code *</td><td>VARCHAR2</td></tr>
+<tr><td><code>LOCATOR_ID</code></td><td>Locator *</td><td>NUMBER</td></tr>
+<tr><td><code>LPN_CONTEXT</code></td><td>State of the license plate *</td><td>NUMBER</td></tr>
+<tr><td><code>INVENTORY_ITEM_ID</code></td><td>Inventory item ID *</td><td>NUMBER</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>PARENT_LPN_ID</code></td><td><a href="WMS_LICENSE_PLATE_NUMBERS.html"><code>WMS_LICENSE_PLATE_NUMBERS</code></a></td><td>matches LPN_ID (same table)</td></tr>
+<tr><td><code>LOCATOR_ID</code></td><td><a href="MTL_ITEM_LOCATIONS.html"><code>MTL_ITEM_LOCATIONS</code></a></td><td>matches INVENTORY_LOCATION_ID</td></tr>
+<tr><td><code>INVENTORY_ITEM_ID</code></td><td><a href="MTL_SYSTEM_ITEMS_B.html"><code>MTL_SYSTEM_ITEMS_B</code></a></td><td>matches INVENTORY_ITEM_ID</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="MTL_MATERIAL_TRANSACTIONS.html"><code>MTL_MATERIAL_TRANSACTIONS</code></a>, <a href="MTL_ONHAND_QUANTITIES_DETAIL.html"><code>MTL_ONHAND_QUANTITIES_DETAIL</code></a>, <a href="MTL_CYCLE_COUNT_ENTRIES.html"><code>MTL_CYCLE_COUNT_ENTRIES</code></a>, <a href="MTL_PHYSICAL_INVENTORY_TAGS.html"><code>MTL_PHYSICAL_INVENTORY_TAGS</code></a></p>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/en/modules/14-stok-hareket.md#wms_license_plate_numbers">Open on GitHub</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Table and field names were collected from public EBS queries; the descriptions were written for this guide. Types are estimates and field lists are not complete. Not official Oracle documentation. Oracle and E-Business Suite are trademarks of Oracle.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/WMS_LICENSE_PLATE_NUMBERS.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

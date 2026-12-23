@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AR_ADJUSTMENTS_ALL table: Receivable adjustments | Oracle EBS</title>
+<meta name="description" content="Oracle EBS table AR_ADJUSTMENTS_ALL: Receivable adjustments. Descriptions and types of its 12 fields: ADJUSTMENT_ID, CUSTOMER_TRX_ID, ORG_ID, DOC_SEQUENCE_VALUE, AMOUNT, APPLY_DATE.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/AR_ADJUSTMENTS_ALL.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/AR_ADJUSTMENTS_ALL.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/AR_ADJUSTMENTS_ALL.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Table Guide", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "AR_ADJUSTMENTS_ALL", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/AR_ADJUSTMENTS_ALL.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Table Guide</a> / <a href="../tablolar.html#m4">Receivables (AR)</a></nav>
+<h1><code>AR_ADJUSTMENTS_ALL</code> table</h1>
+<p>Receivable adjustments. Part of the Receivables (AR) module in the Oracle EBS database.</p>
+<p class="not">Holds all operating units together: filter on <code>ORG_ID</code>.</p>
+<p class="not">Fields seen in queries, without a description: <code>ADJUSTMENT_NUMBER</code></p>
+<p>Primary key: <code>ADJUSTMENT_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>ADJUSTMENT_ID</code></td><td>Adjustment</td><td>NUMBER</td></tr>
+<tr><td><code>CUSTOMER_TRX_ID</code></td><td>Invoice (transaction) ID</td><td>NUMBER</td></tr>
+<tr><td><code>ORG_ID</code></td><td>Operating unit (org_id)</td><td>NUMBER</td></tr>
+<tr><td><code>DOC_SEQUENCE_VALUE</code></td><td>Document sequence number</td><td>NUMBER</td></tr>
+<tr><td><code>AMOUNT</code></td><td>Amount</td><td>NUMBER</td></tr>
+<tr><td><code>APPLY_DATE</code></td><td>Apply date</td><td>DATE</td></tr>
+<tr><td><code>GL_DATE</code></td><td>Accounting (GL) date</td><td>DATE</td></tr>
+<tr><td><code>PAYMENT_SCHEDULE_ID</code></td><td>Instalment record</td><td>NUMBER</td></tr>
+<tr><td><code>STATUS</code></td><td>Status</td><td>VARCHAR2</td></tr>
+<tr><td><code>TYPE</code></td><td>Type</td><td>VARCHAR2</td></tr>
+<tr><td><code>CREATED_BY</code></td><td>Created by</td><td>NUMBER</td></tr>
+<tr><td><code>CREATION_DATE</code></td><td>Creation date</td><td>DATE</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>CUSTOMER_TRX_ID</code></td><td><a href="RA_CUSTOMER_TRX_ALL.html"><code>RA_CUSTOMER_TRX_ALL</code></a></td><td>matches CUSTOMER_TRX_ID</td></tr>
+<tr><td><code>ORG_ID</code></td><td><a href="HR_OPERATING_UNITS.html"><code>HR_OPERATING_UNITS</code></a></td><td>matches ORGANIZATION_ID</td></tr>
+<tr><td><code>PAYMENT_SCHEDULE_ID</code></td><td><a href="AR_PAYMENT_SCHEDULES_ALL.html"><code>AR_PAYMENT_SCHEDULES_ALL</code></a></td><td>matches PAYMENT_SCHEDULE_ID</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/en/modules/05-alacaklar.md#ar_adjustments_all">Open on GitHub</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Table and field names were collected from public EBS queries; the descriptions were written for this guide. Types are estimates and field lists are not complete. Not official Oracle documentation. Oracle and E-Business Suite are trademarks of Oracle.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/AR_ADJUSTMENTS_ALL.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

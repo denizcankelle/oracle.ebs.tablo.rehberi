@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MTL_TRANSACTION_ACCOUNTS tablosu: Stok hareketlerinin muhasebe kayıtları | Oracle EBS</title>
+<meta name="description" content="Oracle EBS MTL_TRANSACTION_ACCOUNTS tablosu: Stok hareketlerinin muhasebe kayıtları. 17 alanın Türkçe açıklaması ve tipi: TRANSACTION_ID, INV_SUB_LEDGER_ID, ACCOUNTING_LINE_TYPE, REFERENCE_ACCOUNT, BASE_TRANSACTION_VALUE, ORGANIZATION_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/MTL_TRANSACTION_ACCOUNTS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/MTL_TRANSACTION_ACCOUNTS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/MTL_TRANSACTION_ACCOUNTS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Tablo Rehberi", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "MTL_TRANSACTION_ACCOUNTS", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/MTL_TRANSACTION_ACCOUNTS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Tablo Rehberi</a> / <a href="../tablolar.html#m13">Stok Hareketleri (INV)</a></nav>
+<h1><code>MTL_TRANSACTION_ACCOUNTS</code> tablosu</h1>
+<p>Stok hareketlerinin muhasebe kayıtları. Oracle EBS veritabanında, Stok Hareketleri (INV) modülünde yer alır.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>TRANSACTION_ID</code></td><td>Hareket kimliği</td><td>NUMBER</td></tr>
+<tr><td><code>INV_SUB_LEDGER_ID</code></td><td>Stok muhasebe satırı</td><td>NUMBER</td></tr>
+<tr><td><code>ACCOUNTING_LINE_TYPE</code></td><td>Muhasebe satır türü</td><td>NUMBER</td></tr>
+<tr><td><code>REFERENCE_ACCOUNT</code></td><td>Karşı hesap</td><td>NUMBER</td></tr>
+<tr><td><code>BASE_TRANSACTION_VALUE</code></td><td>Hareketin değeri (şirket para birimi)</td><td>NUMBER</td></tr>
+<tr><td><code>ORGANIZATION_ID</code></td><td>Organizasyon</td><td>NUMBER</td></tr>
+<tr><td><code>TRANSACTION_DATE</code></td><td>Hareket tarihi</td><td>DATE</td></tr>
+<tr><td><code>PRIMARY_QUANTITY</code></td><td>Miktar (ana birim)</td><td>NUMBER</td></tr>
+<tr><td><code>TRANSACTION_SOURCE_TYPE_ID</code></td><td>Hareket kaynağı türü (1 satınalma, 2 satış siparişi, 5 iş emri, 6 hesap takma adı, 8 iç sipariş, 13 stok)</td><td>NUMBER</td></tr>
+<tr><td><code>COST_ELEMENT_ID</code></td><td>Maliyet unsuru kimliği</td><td>NUMBER</td></tr>
+<tr><td><code>INVENTORY_ITEM_ID</code></td><td>Stok kimliği</td><td>NUMBER</td></tr>
+<tr><td><code>TRANSACTION_SOURCE_ID</code></td><td>Hareketin kaynak kaydı</td><td>NUMBER</td></tr>
+<tr><td><code>RATE_OR_AMOUNT</code></td><td>Yüzde mi tutar mı?</td><td>VARCHAR2</td></tr>
+<tr><td><code>RESOURCE_ID</code></td><td>Kaynak (kişi, makine veya işçilik)</td><td>NUMBER</td></tr>
+<tr><td><code>BASIS_TYPE</code></td><td>Esas türü (birim, lot)</td><td>VARCHAR2</td></tr>
+<tr><td><code>CURRENCY_CONVERSION_RATE</code></td><td>Döviz kuru değeri</td><td>NUMBER</td></tr>
+<tr><td><code>CREATION_DATE</code></td><td>Oluşturulma tarihi</td><td>DATE</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>TRANSACTION_ID</code></td><td><a href="MTL_MATERIAL_TRANSACTIONS.html"><code>MTL_MATERIAL_TRANSACTIONS</code></a></td><td>TRANSACTION_ID ile eşleşir</td></tr>
+<tr><td><code>REFERENCE_ACCOUNT</code></td><td><a href="GL_CODE_COMBINATIONS.html"><code>GL_CODE_COMBINATIONS</code></a></td><td>CODE_COMBINATION_ID ile eşleşir</td></tr>
+<tr><td><code>TRANSACTION_SOURCE_TYPE_ID</code></td><td><a href="MTL_TXN_SOURCE_TYPES.html"><code>MTL_TXN_SOURCE_TYPES</code></a></td><td>TRANSACTION_SOURCE_TYPE_ID ile eşleşir</td></tr>
+<tr><td><code>COST_ELEMENT_ID</code></td><td><a href="CST_COST_ELEMENTS.html"><code>CST_COST_ELEMENTS</code></a></td><td>COST_ELEMENT_ID ile eşleşir</td></tr>
+<tr><td><code>INVENTORY_ITEM_ID</code></td><td><a href="MTL_SYSTEM_ITEMS_B.html"><code>MTL_SYSTEM_ITEMS_B</code></a></td><td>INVENTORY_ITEM_ID ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/moduller/14-stok-hareket.md#mtl_transaction_accounts">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo ve alan adları herkese açık EBS sorgularından derlendi, açıklamalar bu rehber için yazıldı. Tipler tahminidir, alan listeleri eksiksiz değildir. Oracle'ın resmî dokümanı değildir. Oracle ve E-Business Suite, Oracle'ın markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/MTL_TRANSACTION_ACCOUNTS.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OE_ORDER_HEADERS_ALL tablosu: Satış siparişi başlıkları | Oracle EBS</title>
+<meta name="description" content="Oracle EBS OE_ORDER_HEADERS_ALL tablosu: Satış siparişi başlıkları. 38 alanın Türkçe açıklaması ve tipi: HEADER_ID, ORDER_NUMBER, ORDER_TYPE_ID, SOLD_TO_ORG_ID, CUST_PO_NUMBER, ORG_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/OE_ORDER_HEADERS_ALL.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/OE_ORDER_HEADERS_ALL.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/OE_ORDER_HEADERS_ALL.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Tablo Rehberi", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "OE_ORDER_HEADERS_ALL", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/OE_ORDER_HEADERS_ALL.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Tablo Rehberi</a> / <a href="../tablolar.html#m10">Sipariş Yönetimi (OM)</a></nav>
+<h1><code>OE_ORDER_HEADERS_ALL</code> tablosu</h1>
+<p>Satış siparişi başlıkları. Oracle EBS veritabanında, Sipariş Yönetimi (OM) modülünde yer alır.</p>
+<p class="not">Bütün faaliyet birimlerini birlikte tutar: <code>ORG_ID</code> süzgeci yazın.</p>
+<p class="not">Sorgularda görülen, açıklaması yazılmayan alanlar: <code>BOOKED_DATE</code>, <code>CUSTOMER_PREFERENCE_SET_CODE</code>, <code>DELIVER_TO_ORG_ID</code>, <code>QUOTE_DATE</code></p>
+<p>Birincil anahtar: <code>HEADER_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>HEADER_ID</code></td><td>Sipariş kimliği</td><td>NUMBER</td></tr>
+<tr><td><code>ORDER_NUMBER</code></td><td>Sipariş numarası</td><td>NUMBER</td></tr>
+<tr><td><code>ORDER_TYPE_ID</code></td><td>Sipariş türü kimliği</td><td>NUMBER</td></tr>
+<tr><td><code>SOLD_TO_ORG_ID</code></td><td>Satılan müşteri hesabı</td><td>NUMBER</td></tr>
+<tr><td><code>CUST_PO_NUMBER</code></td><td>Müşteri sipariş numarası</td><td>VARCHAR2</td></tr>
+<tr><td><code>ORG_ID</code></td><td>Faaliyet birimi (org_id)</td><td>NUMBER</td></tr>
+<tr><td><code>ORDERED_DATE</code></td><td>Sipariş tarihi</td><td>DATE</td></tr>
+<tr><td><code>TRANSACTIONAL_CURR_CODE</code></td><td>İşlem para birimi</td><td>VARCHAR2</td></tr>
+<tr><td><code>FOB_POINT_CODE</code></td><td>FOB kodu</td><td>VARCHAR2</td></tr>
+<tr><td><code>FREIGHT_TERMS_CODE</code></td><td>Navlun koşulu</td><td>VARCHAR2</td></tr>
+<tr><td><code>INVOICE_TO_ORG_ID</code></td><td>Fatura adresi (müşteri)</td><td>NUMBER</td></tr>
+<tr><td><code>SHIP_FROM_ORG_ID</code></td><td>Çıkış organizasyonu</td><td>NUMBER</td></tr>
+<tr><td><code>SHIP_TO_ORG_ID</code></td><td>Teslimat adresi (müşteri)</td><td>NUMBER</td></tr>
+<tr><td><code>FLOW_STATUS_CODE</code></td><td>Sipariş durumu (ENTERED girildi, BOOKED kesinleşti, CLOSED kapandı, CANCELLED iptal)</td><td>VARCHAR2</td></tr>
+<tr><td><code>SALESREP_ID</code></td><td>Satış temsilcisi</td><td>NUMBER</td></tr>
+<tr><td><code>ORIG_SYS_DOCUMENT_REF</code></td><td>Kaynak sistemdeki belge</td><td>VARCHAR2</td></tr>
+<tr><td><code>PRICE_LIST_ID</code></td><td>Fiyat listesi (sipariş)</td><td>NUMBER</td></tr>
+<tr><td><code>SOURCE_DOCUMENT_ID</code></td><td>Kaynak belge</td><td>NUMBER</td></tr>
+<tr><td><code>TRANSACTION_PHASE_CODE</code></td><td>Belgenin aşaması</td><td>VARCHAR2</td></tr>
+<tr><td><code>ORDER_SOURCE_ID</code></td><td>Sipariş kaynağı</td><td>NUMBER</td></tr>
+<tr><td><code>QUOTE_NUMBER</code></td><td>Teklif numarası</td><td>NUMBER</td></tr>
+<tr><td><code>SOURCE_DOCUMENT_TYPE_ID</code></td><td>Kaynak belge türü</td><td>NUMBER</td></tr>
+<tr><td><code>ORDER_CATEGORY_CODE</code></td><td>Sipariş kategorisi</td><td>VARCHAR2</td></tr>
+<tr><td><code>PACKING_INSTRUCTIONS</code></td><td>Paketleme yönergesi</td><td>VARCHAR2</td></tr>
+<tr><td><code>PAYMENT_TERM_ID</code></td><td>Ödeme koşulu</td><td>NUMBER</td></tr>
+<tr><td><code>SHIPMENT_PRIORITY_CODE</code></td><td>Sevkiyat önceliği</td><td>VARCHAR2</td></tr>
+<tr><td><code>SHIPPING_INSTRUCTIONS</code></td><td>Sevkiyat yönergesi</td><td>VARCHAR2</td></tr>
+<tr><td><code>SHIPPING_METHOD_CODE</code></td><td>Sevkiyat yöntemi kodu</td><td>VARCHAR2</td></tr>
+<tr><td><code>CANCELLED_FLAG</code></td><td>İptal edildi mi?</td><td>VARCHAR2</td></tr>
+<tr><td><code>CONVERSION_RATE</code></td><td>Döviz kuru</td><td>NUMBER</td></tr>
+<tr><td><code>DEMAND_CLASS_CODE</code></td><td>Talep sınıfı</td><td>VARCHAR2</td></tr>
+<tr><td><code>EXPIRATION_DATE</code></td><td>Son geçerlilik tarihi</td><td>DATE</td></tr>
+<tr><td><code>OPEN_FLAG</code></td><td>Açık mı?</td><td>VARCHAR2</td></tr>
+<tr><td><code>REQUEST_DATE</code></td><td>İstek tarihi</td><td>DATE</td></tr>
+<tr><td><code>CREATED_BY</code></td><td>Oluşturan kullanıcı</td><td>NUMBER</td></tr>
+<tr><td><code>CREATION_DATE</code></td><td>Oluşturulma tarihi</td><td>DATE</td></tr>
+<tr><td><code>LAST_UPDATED_BY</code></td><td>Son değiştiren kullanıcı</td><td>NUMBER</td></tr>
+<tr><td><code>LAST_UPDATE_DATE</code></td><td>Son değişiklik tarihi</td><td>DATE</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>ORDER_TYPE_ID</code></td><td><a href="OE_TRANSACTION_TYPES_ALL.html"><code>OE_TRANSACTION_TYPES_ALL</code></a></td><td>TRANSACTION_TYPE_ID ile eşleşir</td></tr>
+<tr><td><code>SOLD_TO_ORG_ID</code></td><td><a href="HZ_CUST_ACCOUNTS.html"><code>HZ_CUST_ACCOUNTS</code></a></td><td>CUST_ACCOUNT_ID ile eşleşir</td></tr>
+<tr><td><code>ORG_ID</code></td><td><a href="HR_OPERATING_UNITS.html"><code>HR_OPERATING_UNITS</code></a></td><td>ORGANIZATION_ID ile eşleşir</td></tr>
+<tr><td><code>TRANSACTIONAL_CURR_CODE</code></td><td><a href="FND_CURRENCIES.html"><code>FND_CURRENCIES</code></a></td><td>CURRENCY_CODE ile eşleşir</td></tr>
+<tr><td><code>INVOICE_TO_ORG_ID</code></td><td><a href="HZ_CUST_SITE_USES_ALL.html"><code>HZ_CUST_SITE_USES_ALL</code></a></td><td>SITE_USE_ID ile eşleşir</td></tr>
+<tr><td><code>SHIP_FROM_ORG_ID</code></td><td><a href="MTL_PARAMETERS.html"><code>MTL_PARAMETERS</code></a></td><td>ORGANIZATION_ID ile eşleşir</td></tr>
+<tr><td><code>SHIP_TO_ORG_ID</code></td><td><a href="HZ_CUST_SITE_USES_ALL.html"><code>HZ_CUST_SITE_USES_ALL</code></a></td><td>SITE_USE_ID ile eşleşir</td></tr>
+<tr><td><code>SALESREP_ID</code></td><td><a href="JTF_RS_SALESREPS.html"><code>JTF_RS_SALESREPS</code></a></td><td>SALESREP_ID ile eşleşir</td></tr>
+<tr><td><code>PRICE_LIST_ID</code></td><td><a href="QP_LIST_HEADERS_B.html"><code>QP_LIST_HEADERS_B</code></a></td><td>LIST_HEADER_ID ile eşleşir</td></tr>
+<tr><td><code>ORDER_SOURCE_ID</code></td><td><a href="OE_ORDER_SOURCES.html"><code>OE_ORDER_SOURCES</code></a></td><td>ORDER_SOURCE_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="OE_ORDER_LINES_ALL.html"><code>OE_ORDER_LINES_ALL</code></a>, <a href="OE_ORDER_HOLDS_ALL.html"><code>OE_ORDER_HOLDS_ALL</code></a>, <a href="OE_PRICE_ADJUSTMENTS.html"><code>OE_PRICE_ADJUSTMENTS</code></a>, <a href="WSH_DELIVERY_DETAILS.html"><code>WSH_DELIVERY_DETAILS</code></a></p>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/moduller/11-siparis.md#oe_order_headers_all">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo ve alan adları herkese açık EBS sorgularından derlendi, açıklamalar bu rehber için yazıldı. Tipler tahminidir, alan listeleri eksiksiz değildir. Oracle'ın resmî dokümanı değildir. Oracle ve E-Business Suite, Oracle'ın markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/OE_ORDER_HEADERS_ALL.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

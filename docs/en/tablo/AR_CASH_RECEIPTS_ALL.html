@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AR_CASH_RECEIPTS_ALL table: Receipts | Oracle EBS</title>
+<meta name="description" content="Oracle EBS table AR_CASH_RECEIPTS_ALL: Receipts. Descriptions and types of its 30 fields: CASH_RECEIPT_ID, RECEIPT_NUMBER, PAY_FROM_CUSTOMER, DOC_SEQUENCE_VALUE, RECEIPT_DATE, AMOUNT.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/AR_CASH_RECEIPTS_ALL.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/AR_CASH_RECEIPTS_ALL.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/AR_CASH_RECEIPTS_ALL.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Table Guide", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "AR_CASH_RECEIPTS_ALL", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/AR_CASH_RECEIPTS_ALL.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Table Guide</a> / <a href="../tablolar.html#m4">Receivables (AR)</a></nav>
+<h1><code>AR_CASH_RECEIPTS_ALL</code> table</h1>
+<p>Receipts. Part of the Receivables (AR) module in the Oracle EBS database.</p>
+<p class="not">Holds all operating units together: filter on <code>ORG_ID</code>.</p>
+<p class="not">Fields seen in queries, without a description: <code>ANTICIPATED_CLEARING_DATE</code>, <code>ISSUE_DATE</code>, <code>REVERSAL_DATE</code></p>
+<p>Primary key: <code>CASH_RECEIPT_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>CASH_RECEIPT_ID</code></td><td>Cash receipt</td><td>NUMBER</td></tr>
+<tr><td><code>RECEIPT_NUMBER</code></td><td>Receipt number (cash)</td><td>VARCHAR2</td></tr>
+<tr><td><code>PAY_FROM_CUSTOMER</code></td><td>Paying customer</td><td>NUMBER</td></tr>
+<tr><td><code>DOC_SEQUENCE_VALUE</code></td><td>Document sequence number</td><td>NUMBER</td></tr>
+<tr><td><code>RECEIPT_DATE</code></td><td>Receipt date</td><td>DATE</td></tr>
+<tr><td><code>AMOUNT</code></td><td>Amount</td><td>NUMBER</td></tr>
+<tr><td><code>CUSTOMER_SITE_USE_ID</code></td><td>Customer site use</td><td>NUMBER</td></tr>
+<tr><td><code>STATUS</code></td><td>Status (APP applied, UNAPP unapplied, UNID unidentified, NSF non-sufficient funds, REV reversed)</td><td>VARCHAR2</td></tr>
+<tr><td><code>CURRENCY_CODE</code></td><td>Currency</td><td>VARCHAR2</td></tr>
+<tr><td><code>REMIT_BANK_ACCT_USE_ID</code></td><td>Remit bank account use</td><td>NUMBER</td></tr>
+<tr><td><code>RECEIPT_METHOD_ID</code></td><td>Receipt method</td><td>NUMBER</td></tr>
+<tr><td><code>TYPE</code></td><td>Receipt type (CASH customer, MISC miscellaneous)</td><td>VARCHAR2</td></tr>
+<tr><td><code>ORG_ID</code></td><td>Operating unit (org_id)</td><td>NUMBER</td></tr>
+<tr><td><code>MISC_PAYMENT_SOURCE</code></td><td>Miscellaneous payment source</td><td>VARCHAR2</td></tr>
+<tr><td><code>COMMENTS</code></td><td>Comments</td><td>VARCHAR2</td></tr>
+<tr><td><code>DEPOSIT_DATE</code></td><td>Deposit date</td><td>DATE</td></tr>
+<tr><td><code>ATTRIBUTE_CATEGORY</code></td><td>Attribute category</td><td>VARCHAR2</td></tr>
+<tr><td><code>CUSTOMER_RECEIPT_REFERENCE</code></td><td>Customer receipt reference</td><td>VARCHAR2</td></tr>
+<tr><td><code>EXCHANGE_RATE</code></td><td>Exchange rate</td><td>NUMBER</td></tr>
+<tr><td><code>PAYMENT_TRXN_EXTENSION_ID</code></td><td>Payment transaction extension</td><td>NUMBER</td></tr>
+<tr><td><code>RECEIVABLES_TRX_ID</code></td><td>Receivables transaction</td><td>NUMBER</td></tr>
+<tr><td><code>CONFIRMED_FLAG</code></td><td>Confirmed flag</td><td>VARCHAR2</td></tr>
+<tr><td><code>EXCHANGE_DATE</code></td><td>Exchange date</td><td>DATE</td></tr>
+<tr><td><code>EXCHANGE_RATE_TYPE</code></td><td>Rate type (document)</td><td>VARCHAR2</td></tr>
+<tr><td><code>LEGAL_ENTITY_ID</code></td><td>Legal entity</td><td>NUMBER</td></tr>
+<tr><td><code>REFERENCE_TYPE</code></td><td>Reference type</td><td>VARCHAR2</td></tr>
+<tr><td><code>CREATED_BY</code></td><td>Created by</td><td>NUMBER</td></tr>
+<tr><td><code>CREATION_DATE</code></td><td>Creation date</td><td>DATE</td></tr>
+<tr><td><code>LAST_UPDATED_BY</code></td><td>Last updated by</td><td>NUMBER</td></tr>
+<tr><td><code>LAST_UPDATE_DATE</code></td><td>Last update date</td><td>DATE</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>PAY_FROM_CUSTOMER</code></td><td><a href="HZ_CUST_ACCOUNTS.html"><code>HZ_CUST_ACCOUNTS</code></a></td><td>matches CUST_ACCOUNT_ID</td></tr>
+<tr><td><code>CUSTOMER_SITE_USE_ID</code></td><td><a href="HZ_CUST_SITE_USES_ALL.html"><code>HZ_CUST_SITE_USES_ALL</code></a></td><td>matches SITE_USE_ID</td></tr>
+<tr><td><code>CURRENCY_CODE</code></td><td><a href="FND_CURRENCIES.html"><code>FND_CURRENCIES</code></a></td><td>matches CURRENCY_CODE</td></tr>
+<tr><td><code>REMIT_BANK_ACCT_USE_ID</code></td><td><a href="CE_BANK_ACCT_USES_ALL.html"><code>CE_BANK_ACCT_USES_ALL</code></a></td><td>matches BANK_ACCT_USE_ID</td></tr>
+<tr><td><code>RECEIPT_METHOD_ID</code></td><td><a href="AR_RECEIPT_METHODS.html"><code>AR_RECEIPT_METHODS</code></a></td><td>matches RECEIPT_METHOD_ID</td></tr>
+<tr><td><code>ORG_ID</code></td><td><a href="HR_OPERATING_UNITS.html"><code>HR_OPERATING_UNITS</code></a></td><td>matches ORGANIZATION_ID</td></tr>
+<tr><td><code>LEGAL_ENTITY_ID</code></td><td><a href="XLE_ENTITY_PROFILES.html"><code>XLE_ENTITY_PROFILES</code></a></td><td>matches LEGAL_ENTITY_ID</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="AR_PAYMENT_SCHEDULES_ALL.html"><code>AR_PAYMENT_SCHEDULES_ALL</code></a>, <a href="AR_CASH_RECEIPT_HISTORY_ALL.html"><code>AR_CASH_RECEIPT_HISTORY_ALL</code></a>, <a href="AR_RECEIVABLE_APPLICATIONS_ALL.html"><code>AR_RECEIVABLE_APPLICATIONS_ALL</code></a>, <a href="AR_MISC_CASH_DISTRIBUTIONS_ALL.html"><code>AR_MISC_CASH_DISTRIBUTIONS_ALL</code></a></p>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/en/modules/05-alacaklar.md#ar_cash_receipts_all">Open on GitHub</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Table and field names were collected from public EBS queries; the descriptions were written for this guide. Types are estimates and field lists are not complete. Not official Oracle documentation. Oracle and E-Business Suite are trademarks of Oracle.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/AR_CASH_RECEIPTS_ALL.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

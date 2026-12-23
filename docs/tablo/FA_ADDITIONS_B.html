@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FA_ADDITIONS_B tablosu: Duran varlıklar | Oracle EBS</title>
+<meta name="description" content="Oracle EBS FA_ADDITIONS_B tablosu: Duran varlıklar. 12 alanın Türkçe açıklaması ve tipi: ASSET_ID, ASSET_NUMBER, ASSET_KEY_CCID, ASSET_TYPE, TAG_NUMBER, IN_USE_FLAG.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/FA_ADDITIONS_B.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/FA_ADDITIONS_B.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/FA_ADDITIONS_B.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Tablo Rehberi", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "FA_ADDITIONS_B", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/FA_ADDITIONS_B.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Tablo Rehberi</a> / <a href="../tablolar.html#m8">Duran Varlık (FA)</a></nav>
+<h1><code>FA_ADDITIONS_B</code> tablosu</h1>
+<p>Duran varlıklar. Oracle EBS veritabanında, Duran Varlık (FA) modülünde yer alır.</p>
+<p class="not">Sorgularda görülen, açıklaması yazılmayan alanlar: <code>CURRENT_UNITS</code>, <code>NEW_USED</code>, <code>OWNED_LEASED</code>, <code>PARENT_ASSET_ID</code>, <code>PROPERTY_1245_1250_CODE</code>, <code>PROPERTY_TYPE_CODE</code></p>
+<p>Birincil anahtar: <code>ASSET_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>ASSET_ID</code></td><td>Varlık kimliği</td><td>NUMBER</td></tr>
+<tr><td><code>ASSET_NUMBER</code></td><td>Varlık numarası</td><td>VARCHAR2</td></tr>
+<tr><td><code>ASSET_KEY_CCID</code></td><td>Varlık anahtarı</td><td>NUMBER</td></tr>
+<tr><td><code>ASSET_TYPE</code></td><td>Varlık türü</td><td>VARCHAR2</td></tr>
+<tr><td><code>TAG_NUMBER</code></td><td>Etiket numarası</td><td>VARCHAR2</td></tr>
+<tr><td><code>IN_USE_FLAG</code></td><td>Kullanımda mı?</td><td>VARCHAR2</td></tr>
+<tr><td><code>SERIAL_NUMBER</code></td><td>Seri numarası</td><td>VARCHAR2</td></tr>
+<tr><td><code>ASSET_CATEGORY_ID</code></td><td>Varlık kategorisi</td><td>NUMBER</td></tr>
+<tr><td><code>MANUFACTURER_NAME</code></td><td>Üretici adı</td><td>VARCHAR2</td></tr>
+<tr><td><code>MODEL_NUMBER</code></td><td>Model numarası</td><td>VARCHAR2</td></tr>
+<tr><td><code>CREATION_DATE</code></td><td>Oluşturulma tarihi</td><td>DATE</td></tr>
+<tr><td><code>LAST_UPDATED_BY</code></td><td>Son değiştiren kullanıcı</td><td>NUMBER</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>ASSET_CATEGORY_ID</code></td><td><a href="FA_CATEGORIES_B.html"><code>FA_CATEGORIES_B</code></a></td><td>CATEGORY_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="FA_ADDITIONS_TL.html"><code>FA_ADDITIONS_TL</code></a>, <a href="FA_BOOKS.html"><code>FA_BOOKS</code></a>, <a href="FA_ASSET_HISTORY.html"><code>FA_ASSET_HISTORY</code></a>, <a href="FA_DISTRIBUTION_HISTORY.html"><code>FA_DISTRIBUTION_HISTORY</code></a>, <a href="FA_TRANSACTION_HEADERS.html"><code>FA_TRANSACTION_HEADERS</code></a>, <a href="FA_ADJUSTMENTS.html"><code>FA_ADJUSTMENTS</code></a>, <a href="FA_RETIREMENTS.html"><code>FA_RETIREMENTS</code></a>, <a href="FA_DEPRN_SUMMARY.html"><code>FA_DEPRN_SUMMARY</code></a>, <a href="FA_DEPRN_DETAIL.html"><code>FA_DEPRN_DETAIL</code></a>, <a href="FA_ASSET_INVOICES.html"><code>FA_ASSET_INVOICES</code></a></p>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/moduller/09-duran-varlik.md#fa_additions_b">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo ve alan adları herkese açık EBS sorgularından derlendi, açıklamalar bu rehber için yazıldı. Tipler tahminidir, alan listeleri eksiksiz değildir. Oracle'ın resmî dokümanı değildir. Oracle ve E-Business Suite, Oracle'ın markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/FA_ADDITIONS_B.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

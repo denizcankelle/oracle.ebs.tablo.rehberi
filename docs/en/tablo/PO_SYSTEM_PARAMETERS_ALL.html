@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PO_SYSTEM_PARAMETERS_ALL table: Purchasing options | Oracle EBS</title>
+<meta name="description" content="Oracle EBS table PO_SYSTEM_PARAMETERS_ALL: Purchasing options. Descriptions and types of its 7 fields: ORG_ID, EXPENSE_ACCRUAL_CODE, INVENTORY_ACCRUAL_CODE, ACCRUED_CODE_COMBINATION_ID, MANUAL_PO_NUM_TYPE, MANUAL_REQ_NUM_TYPE.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/PO_SYSTEM_PARAMETERS_ALL.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/PO_SYSTEM_PARAMETERS_ALL.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/PO_SYSTEM_PARAMETERS_ALL.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Table Guide", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PO_SYSTEM_PARAMETERS_ALL", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/PO_SYSTEM_PARAMETERS_ALL.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Table Guide</a> / <a href="../tablolar.html#m9">Purchasing (PO)</a></nav>
+<h1><code>PO_SYSTEM_PARAMETERS_ALL</code> table</h1>
+<p>Purchasing options. Part of the Purchasing (PO) module in the Oracle EBS database.</p>
+<p class="not">Holds all operating units together: filter on <code>ORG_ID</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>ORG_ID</code></td><td>Operating unit (org_id)</td><td>NUMBER</td></tr>
+<tr><td><code>EXPENSE_ACCRUAL_CODE</code></td><td>When expense purchases accrue</td><td>VARCHAR2</td></tr>
+<tr><td><code>INVENTORY_ACCRUAL_CODE</code></td><td>When inventory purchases accrue *</td><td>VARCHAR2</td></tr>
+<tr><td><code>ACCRUED_CODE_COMBINATION_ID</code></td><td>Accrued payables account *</td><td>NUMBER</td></tr>
+<tr><td><code>MANUAL_PO_NUM_TYPE</code></td><td>Type of manual order numbers *</td><td>VARCHAR2</td></tr>
+<tr><td><code>MANUAL_REQ_NUM_TYPE</code></td><td>Type of manual requisition numbers *</td><td>VARCHAR2</td></tr>
+<tr><td><code>ORDER_SOURCE_ID</code></td><td>Order source *</td><td>NUMBER</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>ORG_ID</code></td><td><a href="HR_OPERATING_UNITS.html"><code>HR_OPERATING_UNITS</code></a></td><td>matches ORGANIZATION_ID</td></tr>
+<tr><td><code>ORDER_SOURCE_ID</code></td><td><a href="OE_ORDER_SOURCES.html"><code>OE_ORDER_SOURCES</code></a></td><td>matches ORDER_SOURCE_ID</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/en/modules/10-satinalma.md#po_system_parameters_all">Open on GitHub</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Table and field names were collected from public EBS queries; the descriptions were written for this guide. Types are estimates and field lists are not complete. Not official Oracle documentation. Oracle and E-Business Suite are trademarks of Oracle.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/PO_SYSTEM_PARAMETERS_ALL.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

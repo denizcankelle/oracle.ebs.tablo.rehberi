@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MTL_TXN_REQUEST_LINES table: Move order lines | Oracle EBS</title>
+<meta name="description" content="Oracle EBS table MTL_TXN_REQUEST_LINES: Move order lines. Descriptions and types of its 22 fields: LINE_ID, HEADER_ID, QUANTITY, FROM_SUBINVENTORY_CODE, LINE_NUMBER, LOT_NUMBER.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/MTL_TXN_REQUEST_LINES.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/MTL_TXN_REQUEST_LINES.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/MTL_TXN_REQUEST_LINES.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Table Guide", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "MTL_TXN_REQUEST_LINES", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/MTL_TXN_REQUEST_LINES.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Table Guide</a> / <a href="../tablolar.html#m13">Inventory Transactions (INV)</a></nav>
+<h1><code>MTL_TXN_REQUEST_LINES</code> table</h1>
+<p>Move order lines. Part of the Inventory Transactions (INV) module in the Oracle EBS database.</p>
+<p class="not">Fields seen in queries, without a description: <code>FROM_LOCATOR_ID</code>, <code>TO_ACCOUNT_ID</code>, <code>TO_LOCATOR_ID</code>, <code>TXN_SOURCE_LINE_ID</code></p>
+<p>Primary key: <code>LINE_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LINE_ID</code></td><td>Line</td><td>NUMBER</td></tr>
+<tr><td><code>HEADER_ID</code></td><td>Header</td><td>NUMBER</td></tr>
+<tr><td><code>QUANTITY</code></td><td>Quantity</td><td>NUMBER</td></tr>
+<tr><td><code>FROM_SUBINVENTORY_CODE</code></td><td>From subinventory code</td><td>VARCHAR2</td></tr>
+<tr><td><code>LINE_NUMBER</code></td><td>Line no.</td><td>NUMBER</td></tr>
+<tr><td><code>LOT_NUMBER</code></td><td>Lot number</td><td>VARCHAR2</td></tr>
+<tr><td><code>QUANTITY_DELIVERED</code></td><td>Quantity delivered</td><td>NUMBER</td></tr>
+<tr><td><code>QUANTITY_DETAILED</code></td><td>Quantity detailed</td><td>NUMBER</td></tr>
+<tr><td><code>SERIAL_NUMBER_END</code></td><td>Serial number end</td><td>VARCHAR2</td></tr>
+<tr><td><code>SERIAL_NUMBER_START</code></td><td>Serial number start</td><td>VARCHAR2</td></tr>
+<tr><td><code>TO_SUBINVENTORY_CODE</code></td><td>To subinventory code</td><td>VARCHAR2</td></tr>
+<tr><td><code>UOM_CODE</code></td><td>Unit code</td><td>VARCHAR2</td></tr>
+<tr><td><code>DATE_REQUIRED</code></td><td>Date required</td><td>DATE</td></tr>
+<tr><td><code>INVENTORY_ITEM_ID</code></td><td>Inventory item ID</td><td>NUMBER</td></tr>
+<tr><td><code>LINE_STATUS</code></td><td>Line status</td><td>VARCHAR2</td></tr>
+<tr><td><code>ORGANIZATION_ID</code></td><td>Organization</td><td>NUMBER</td></tr>
+<tr><td><code>PICK_SLIP_NUMBER</code></td><td>Pick slip number</td><td>NUMBER</td></tr>
+<tr><td><code>REASON_ID</code></td><td>Reason</td><td>NUMBER</td></tr>
+<tr><td><code>REFERENCE</code></td><td>Reference</td><td>VARCHAR2</td></tr>
+<tr><td><code>REVISION</code></td><td>Revision</td><td>VARCHAR2</td></tr>
+<tr><td><code>TRANSACTION_TYPE_ID</code></td><td>Transaction type</td><td>NUMBER</td></tr>
+<tr><td><code>CREATION_DATE</code></td><td>Creation date</td><td>DATE</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>HEADER_ID</code></td><td><a href="MTL_TXN_REQUEST_HEADERS.html"><code>MTL_TXN_REQUEST_HEADERS</code></a></td><td>matches HEADER_ID</td></tr>
+<tr><td><code>INVENTORY_ITEM_ID</code></td><td><a href="MTL_SYSTEM_ITEMS_B.html"><code>MTL_SYSTEM_ITEMS_B</code></a></td><td>matches INVENTORY_ITEM_ID</td></tr>
+<tr><td><code>REASON_ID</code></td><td><a href="MTL_TRANSACTION_REASONS.html"><code>MTL_TRANSACTION_REASONS</code></a></td><td>matches REASON_ID</td></tr>
+<tr><td><code>TRANSACTION_TYPE_ID</code></td><td><a href="MTL_TRANSACTION_TYPES.html"><code>MTL_TRANSACTION_TYPES</code></a></td><td>matches TRANSACTION_TYPE_ID</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/en/modules/14-stok-hareket.md#mtl_txn_request_lines">Open on GitHub</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Table and field names were collected from public EBS queries; the descriptions were written for this guide. Types are estimates and field lists are not complete. Not official Oracle documentation. Oracle and E-Business Suite are trademarks of Oracle.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/MTL_TXN_REQUEST_LINES.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

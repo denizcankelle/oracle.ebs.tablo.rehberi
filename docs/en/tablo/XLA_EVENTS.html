@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>XLA_EVENTS table: Accounting events | Oracle EBS</title>
+<meta name="description" content="Oracle EBS table XLA_EVENTS: Accounting events. Descriptions and types of its 11 fields: EVENT_ID, APPLICATION_ID, ENTITY_ID, EVENT_TYPE_CODE, EVENT_STATUS_CODE, EVENT_DATE.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/XLA_EVENTS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/XLA_EVENTS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/XLA_EVENTS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Table Guide", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "XLA_EVENTS", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/XLA_EVENTS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Table Guide</a> / <a href="../tablolar.html#m1">Subledger Accounting (XLA)</a></nav>
+<h1><code>XLA_EVENTS</code> table</h1>
+<p>Accounting events. Part of the Subledger Accounting (XLA) module in the Oracle EBS database.</p>
+<p class="not">Fields seen in queries, without a description: <code>BUDGETARY_CONTROL_FLAG</code></p>
+<p>Primary key: <code>EVENT_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>EVENT_ID</code></td><td>Event</td><td>NUMBER</td></tr>
+<tr><td><code>APPLICATION_ID</code></td><td>Application</td><td>NUMBER</td></tr>
+<tr><td><code>ENTITY_ID</code></td><td>Source document entity</td><td>NUMBER</td></tr>
+<tr><td><code>EVENT_TYPE_CODE</code></td><td>Event type</td><td>VARCHAR2</td></tr>
+<tr><td><code>EVENT_STATUS_CODE</code></td><td>Event status (U unprocessed, P processed, I incomplete, N no action)</td><td>VARCHAR2</td></tr>
+<tr><td><code>EVENT_DATE</code></td><td>Event date</td><td>DATE</td></tr>
+<tr><td><code>PROCESS_STATUS_CODE</code></td><td>Process status</td><td>VARCHAR2</td></tr>
+<tr><td><code>EVENT_NUMBER</code></td><td>Event number</td><td>NUMBER</td></tr>
+<tr><td><code>TRANSACTION_DATE</code></td><td>Transaction date</td><td>DATE</td></tr>
+<tr><td><code>CREATED_BY</code></td><td>Created by</td><td>NUMBER</td></tr>
+<tr><td><code>CREATION_DATE</code></td><td>Creation date</td><td>DATE</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>APPLICATION_ID</code></td><td><a href="FND_APPLICATION.html"><code>FND_APPLICATION</code></a></td><td>matches APPLICATION_ID</td></tr>
+<tr><td><code>ENTITY_ID</code></td><td><a href="XLA_TRANSACTION_ENTITIES.html"><code>XLA_TRANSACTION_ENTITIES</code></a></td><td>matches ENTITY_ID</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="XLA_AE_HEADERS.html"><code>XLA_AE_HEADERS</code></a>, <a href="XLA_DISTRIBUTION_LINKS.html"><code>XLA_DISTRIBUTION_LINKS</code></a>, <a href="XLA_ACCOUNTING_ERRORS.html"><code>XLA_ACCOUNTING_ERRORS</code></a>, <a href="RA_CUST_TRX_LINE_GL_DIST_ALL.html"><code>RA_CUST_TRX_LINE_GL_DIST_ALL</code></a>, <a href="FA_TRANSACTION_HEADERS.html"><code>FA_TRANSACTION_HEADERS</code></a>, <a href="FA_DEPRN_DETAIL.html"><code>FA_DEPRN_DETAIL</code></a>, <a href="PA_DRAFT_REVENUES_ALL.html"><code>PA_DRAFT_REVENUES_ALL</code></a></p>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/en/modules/02-alt-defter.md#xla_events">Open on GitHub</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Table and field names were collected from public EBS queries; the descriptions were written for this guide. Types are estimates and field lists are not complete. Not official Oracle documentation. Oracle and E-Business Suite are trademarks of Oracle.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/XLA_EVENTS.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

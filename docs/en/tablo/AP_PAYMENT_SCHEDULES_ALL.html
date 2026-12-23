@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AP_PAYMENT_SCHEDULES_ALL table: Invoice instalments and due dates | Oracle EBS</title>
+<meta name="description" content="Oracle EBS table AP_PAYMENT_SCHEDULES_ALL: Invoice instalments and due dates. Descriptions and types of its 24 fields: INVOICE_ID, PAYMENT_NUM, DUE_DATE, AMOUNT_REMAINING, HOLD_FLAG, PAYMENT_STATUS_FLAG.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/AP_PAYMENT_SCHEDULES_ALL.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/AP_PAYMENT_SCHEDULES_ALL.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/AP_PAYMENT_SCHEDULES_ALL.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Table Guide", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "AP_PAYMENT_SCHEDULES_ALL", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/AP_PAYMENT_SCHEDULES_ALL.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Table Guide</a> / <a href="../tablolar.html#m2">Payables (AP)</a></nav>
+<h1><code>AP_PAYMENT_SCHEDULES_ALL</code> table</h1>
+<p>Invoice instalments and due dates. Part of the Payables (AP) module in the Oracle EBS database.</p>
+<p class="not">Fields seen in queries, without a description: <code>PAYMENT_METHOD_LOOKUP_CODE</code></p>
+<p>Primary key: <code>INVOICE_ID, PAYMENT_NUM</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>INVOICE_ID</code></td><td>Invoice</td><td>NUMBER</td></tr>
+<tr><td><code>PAYMENT_NUM</code></td><td>Instalment number</td><td>NUMBER</td></tr>
+<tr><td><code>DUE_DATE</code></td><td>Due date</td><td>DATE</td></tr>
+<tr><td><code>AMOUNT_REMAINING</code></td><td>Amount remaining</td><td>NUMBER</td></tr>
+<tr><td><code>HOLD_FLAG</code></td><td>Hold flag</td><td>VARCHAR2</td></tr>
+<tr><td><code>PAYMENT_STATUS_FLAG</code></td><td>Payment status (Y paid, P partially, N not paid)</td><td>VARCHAR2</td></tr>
+<tr><td><code>GROSS_AMOUNT</code></td><td>Gross amount</td><td>NUMBER</td></tr>
+<tr><td><code>PAYMENT_PRIORITY</code></td><td>Payment priority</td><td>NUMBER</td></tr>
+<tr><td><code>CHECKRUN_ID</code></td><td>Payment batch</td><td>NUMBER</td></tr>
+<tr><td><code>EXTERNAL_BANK_ACCOUNT_ID</code></td><td>External bank account</td><td>NUMBER</td></tr>
+<tr><td><code>PAYMENT_METHOD_CODE</code></td><td>Payment method</td><td>VARCHAR2</td></tr>
+<tr><td><code>DISCOUNT_AMOUNT_AVAILABLE</code></td><td>Discount amount available</td><td>NUMBER</td></tr>
+<tr><td><code>DISCOUNT_AMOUNT_REMAINING</code></td><td>Discount amount remaining</td><td>NUMBER</td></tr>
+<tr><td><code>DISCOUNT_DATE</code></td><td>Discount date</td><td>DATE</td></tr>
+<tr><td><code>FUTURE_PAY_DUE_DATE</code></td><td>Future payment due date</td><td>DATE</td></tr>
+<tr><td><code>IBY_HOLD_REASON</code></td><td>Payments hold reason</td><td>VARCHAR2</td></tr>
+<tr><td><code>INV_CURR_GROSS_AMOUNT</code></td><td>Gross amount (invoice currency)</td><td>NUMBER</td></tr>
+<tr><td><code>SECOND_DISCOUNT_DATE</code></td><td>Second discount date</td><td>DATE</td></tr>
+<tr><td><code>SECOND_DISC_AMT_AVAILABLE</code></td><td>Second discount amount</td><td>NUMBER</td></tr>
+<tr><td><code>THIRD_DISCOUNT_DATE</code></td><td>Third discount date</td><td>DATE</td></tr>
+<tr><td><code>THIRD_DISC_AMT_AVAILABLE</code></td><td>Third discount amount</td><td>NUMBER</td></tr>
+<tr><td><code>CREATION_DATE</code></td><td>Creation date</td><td>DATE</td></tr>
+<tr><td><code>LAST_UPDATED_BY</code></td><td>Last updated by</td><td>NUMBER</td></tr>
+<tr><td><code>LAST_UPDATE_DATE</code></td><td>Last update date</td><td>DATE</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>INVOICE_ID</code></td><td><a href="AP_INVOICES_ALL.html"><code>AP_INVOICES_ALL</code></a></td><td>matches INVOICE_ID</td></tr>
+<tr><td><code>CHECKRUN_ID</code></td><td><a href="AP_INV_SELECTION_CRITERIA_ALL.html"><code>AP_INV_SELECTION_CRITERIA_ALL</code></a></td><td>matches CHECKRUN_ID</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/en/modules/03-borclar.md#ap_payment_schedules_all">Open on GitHub</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Table and field names were collected from public EBS queries; the descriptions were written for this guide. Types are estimates and field lists are not complete. Not official Oracle documentation. Oracle and E-Business Suite are trademarks of Oracle.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/AP_PAYMENT_SCHEDULES_ALL.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AP_INVOICE_DISTRIBUTIONS_ALL tablosu: Fatura muhasebe dağıtımları | Oracle EBS</title>
+<meta name="description" content="Oracle EBS AP_INVOICE_DISTRIBUTIONS_ALL tablosu: Fatura muhasebe dağıtımları. 36 alanın Türkçe açıklaması ve tipi: INVOICE_DISTRIBUTION_ID, INVOICE_ID, INVOICE_LINE_NUMBER, AMOUNT, PO_DISTRIBUTION_ID, DIST_CODE_COMBINATION_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/AP_INVOICE_DISTRIBUTIONS_ALL.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/AP_INVOICE_DISTRIBUTIONS_ALL.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/AP_INVOICE_DISTRIBUTIONS_ALL.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Tablo Rehberi", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "AP_INVOICE_DISTRIBUTIONS_ALL", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/AP_INVOICE_DISTRIBUTIONS_ALL.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Tablo Rehberi</a> / <a href="../tablolar.html#m2">Borçlar (AP)</a></nav>
+<h1><code>AP_INVOICE_DISTRIBUTIONS_ALL</code> tablosu</h1>
+<p>Fatura muhasebe dağıtımları. Oracle EBS veritabanında, Borçlar (AP) modülünde yer alır.</p>
+<p class="not">Bütün faaliyet birimlerini birlikte tutar: <code>ORG_ID</code> süzgeci yazın.</p>
+<p class="not">Sorgularda görülen, açıklaması yazılmayan alanlar: <code>ACCRUAL_POSTED_FLAG</code>, <code>CANCELLATION_FLAG</code>, <code>DIST_MATCH_TYPE</code>, <code>PARENT_REVERSAL_ID</code>, <code>PA_QUANTITY</code>, <code>SUMMARY_TAX_LINE_ID</code>, <code>TAX_RECOVERY_OVERRIDE_FLAG</code>, <code>TAX_RECOVERY_RATE</code>, <code>TOTAL_DIST_AMOUNT</code>, <code>WITHHOLDING_TAX_CODE_ID</code></p>
+<p>Birincil anahtar: <code>INVOICE_DISTRIBUTION_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>INVOICE_DISTRIBUTION_ID</code></td><td>Fatura dağıtımı</td><td>NUMBER</td></tr>
+<tr><td><code>INVOICE_ID</code></td><td>Fatura</td><td>NUMBER</td></tr>
+<tr><td><code>INVOICE_LINE_NUMBER</code></td><td>Fatura satır numarası</td><td>NUMBER</td></tr>
+<tr><td><code>AMOUNT</code></td><td>Tutar</td><td>NUMBER</td></tr>
+<tr><td><code>PO_DISTRIBUTION_ID</code></td><td>Sipariş dağıtımı</td><td>NUMBER</td></tr>
+<tr><td><code>DIST_CODE_COMBINATION_ID</code></td><td>Dağıtım hesabı (birleşim kimliği)</td><td>NUMBER</td></tr>
+<tr><td><code>DISTRIBUTION_LINE_NUMBER</code></td><td>Dağıtım satır numarası</td><td>NUMBER</td></tr>
+<tr><td><code>ACCOUNTING_DATE</code></td><td>Muhasebe tarihi</td><td>DATE</td></tr>
+<tr><td><code>LINE_TYPE_LOOKUP_CODE</code></td><td>Satır türü (ITEM, TAX, FREIGHT)</td><td>VARCHAR2</td></tr>
+<tr><td><code>DESCRIPTION</code></td><td>Açıklama</td><td>VARCHAR2</td></tr>
+<tr><td><code>PERIOD_NAME</code></td><td>Dönem adı</td><td>VARCHAR2</td></tr>
+<tr><td><code>PROJECT_ID</code></td><td>Proje</td><td>NUMBER</td></tr>
+<tr><td><code>QUANTITY_INVOICED</code></td><td>Faturaya yazılan miktar</td><td>NUMBER</td></tr>
+<tr><td><code>BASE_AMOUNT</code></td><td>Tutar (şirket para birimi)</td><td>NUMBER</td></tr>
+<tr><td><code>TASK_ID</code></td><td>Görev</td><td>NUMBER</td></tr>
+<tr><td><code>RCV_TRANSACTION_ID</code></td><td>Mal kabul hareketi</td><td>NUMBER</td></tr>
+<tr><td><code>RECOVERY_RATE_NAME</code></td><td>Vergi indirim oranı adı</td><td>VARCHAR2</td></tr>
+<tr><td><code>ACCOUNTING_EVENT_ID</code></td><td>Muhasebe olayı</td><td>NUMBER</td></tr>
+<tr><td><code>MATCH_STATUS_FLAG</code></td><td>Doğrulama durumu (A onaylı, T test, N ve boş doğrulanmadı)</td><td>VARCHAR2</td></tr>
+<tr><td><code>RECOVERY_RATE_ID</code></td><td>Vergi indirim oranı</td><td>NUMBER</td></tr>
+<tr><td><code>EXPENDITURE_ITEM_DATE</code></td><td>Harcama tarihi</td><td>DATE</td></tr>
+<tr><td><code>PA_ADDITION_FLAG</code></td><td>Projelere aktarıldı mı?</td><td>VARCHAR2</td></tr>
+<tr><td><code>POSTED_FLAG</code></td><td>Kaydedildi mi?</td><td>VARCHAR2</td></tr>
+<tr><td><code>TAX_CODE_ID</code></td><td>Vergi kodu kimliği</td><td>NUMBER</td></tr>
+<tr><td><code>UNIT_PRICE</code></td><td>Birim fiyat</td><td>NUMBER</td></tr>
+<tr><td><code>EXPENDITURE_TYPE</code></td><td>Harcama türü</td><td>VARCHAR2</td></tr>
+<tr><td><code>ORG_ID</code></td><td>Faaliyet birimi (org_id)</td><td>NUMBER</td></tr>
+<tr><td><code>REFERENCE_2</code></td><td>Referans 2 (alt defter)</td><td>VARCHAR2</td></tr>
+<tr><td><code>REVERSAL_FLAG</code></td><td>Ters kayıt mı?</td><td>VARCHAR2</td></tr>
+<tr><td><code>VAT_CODE</code></td><td>Vergi kodu (11i)</td><td>VARCHAR2</td></tr>
+<tr><td><code>ENCUMBERED_FLAG</code></td><td>Taahhüt edildi mi? *</td><td>VARCHAR2</td></tr>
+<tr><td><code>TAX_RECOVERABLE_FLAG</code></td><td>Vergi indirilebilir mi? *</td><td>VARCHAR2</td></tr>
+<tr><td><code>CREATED_BY</code></td><td>Oluşturan kullanıcı</td><td>NUMBER</td></tr>
+<tr><td><code>CREATION_DATE</code></td><td>Oluşturulma tarihi</td><td>DATE</td></tr>
+<tr><td><code>LAST_UPDATED_BY</code></td><td>Son değiştiren kullanıcı</td><td>NUMBER</td></tr>
+<tr><td><code>LAST_UPDATE_DATE</code></td><td>Son değişiklik tarihi</td><td>DATE</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>INVOICE_ID</code></td><td><a href="AP_INVOICES_ALL.html"><code>AP_INVOICES_ALL</code></a></td><td>INVOICE_ID ile eşleşir</td></tr>
+<tr><td><code>PO_DISTRIBUTION_ID</code></td><td><a href="PO_DISTRIBUTIONS_ALL.html"><code>PO_DISTRIBUTIONS_ALL</code></a></td><td>PO_DISTRIBUTION_ID ile eşleşir</td></tr>
+<tr><td><code>DIST_CODE_COMBINATION_ID</code></td><td><a href="GL_CODE_COMBINATIONS.html"><code>GL_CODE_COMBINATIONS</code></a></td><td>CODE_COMBINATION_ID ile eşleşir</td></tr>
+<tr><td><code>PROJECT_ID</code></td><td><a href="PA_PROJECTS_ALL.html"><code>PA_PROJECTS_ALL</code></a></td><td>PROJECT_ID ile eşleşir</td></tr>
+<tr><td><code>TASK_ID</code></td><td><a href="PA_TASKS.html"><code>PA_TASKS</code></a></td><td>TASK_ID ile eşleşir</td></tr>
+<tr><td><code>RCV_TRANSACTION_ID</code></td><td><a href="RCV_TRANSACTIONS.html"><code>RCV_TRANSACTIONS</code></a></td><td>TRANSACTION_ID ile eşleşir</td></tr>
+<tr><td><code>EXPENDITURE_TYPE</code></td><td><a href="PA_EXPENDITURE_TYPES.html"><code>PA_EXPENDITURE_TYPES</code></a></td><td>EXPENDITURE_TYPE ile eşleşir</td></tr>
+<tr><td><code>ORG_ID</code></td><td><a href="HR_OPERATING_UNITS.html"><code>HR_OPERATING_UNITS</code></a></td><td>ORGANIZATION_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="AP_PREPAY_APP_DISTS.html"><code>AP_PREPAY_APP_DISTS</code></a>, <a href="FA_MASS_ADDITIONS.html"><code>FA_MASS_ADDITIONS</code></a></p>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/moduller/03-borclar.md#ap_invoice_distributions_all">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo ve alan adları herkese açık EBS sorgularından derlendi, açıklamalar bu rehber için yazıldı. Tipler tahminidir, alan listeleri eksiksiz değildir. Oracle'ın resmî dokümanı değildir. Oracle ve E-Business Suite, Oracle'ın markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/AP_INVOICE_DISTRIBUTIONS_ALL.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

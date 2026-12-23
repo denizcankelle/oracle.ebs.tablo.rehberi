@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MTL_MATERIAL_TRANSACTIONS_TEMP tablosu: İşlenmeyi bekleyen stok hareketleri | Oracle EBS</title>
+<meta name="description" content="Oracle EBS MTL_MATERIAL_TRANSACTIONS_TEMP tablosu: İşlenmeyi bekleyen stok hareketleri. 8 alanın Türkçe açıklaması ve tipi: TRANSACTION_TEMP_ID, ORGANIZATION_ID, MOVE_ORDER_LINE_ID, TRANSACTION_DATE, TRANSACTION_SOURCE_TYPE_ID, PICK_SLIP_NUMBER.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/MTL_MATERIAL_TRANSACTIONS_TEMP.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/MTL_MATERIAL_TRANSACTIONS_TEMP.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/MTL_MATERIAL_TRANSACTIONS_TEMP.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Tablo Rehberi", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "MTL_MATERIAL_TRANSACTIONS_TEMP", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/MTL_MATERIAL_TRANSACTIONS_TEMP.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Tablo Rehberi</a> / <a href="../tablolar.html#m13">Stok Hareketleri (INV)</a></nav>
+<h1><code>MTL_MATERIAL_TRANSACTIONS_TEMP</code> tablosu</h1>
+<p>İşlenmeyi bekleyen stok hareketleri. Oracle EBS veritabanında, Stok Hareketleri (INV) modülünde yer alır.</p>
+<p>Birincil anahtar: <code>TRANSACTION_TEMP_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>TRANSACTION_TEMP_ID</code></td><td>Geçici hareket kaydı</td><td>NUMBER</td></tr>
+<tr><td><code>ORGANIZATION_ID</code></td><td>Organizasyon</td><td>NUMBER</td></tr>
+<tr><td><code>MOVE_ORDER_LINE_ID</code></td><td>Taşıma emri satırı</td><td>NUMBER</td></tr>
+<tr><td><code>TRANSACTION_DATE</code></td><td>Hareket tarihi</td><td>DATE</td></tr>
+<tr><td><code>TRANSACTION_SOURCE_TYPE_ID</code></td><td>Hareket kaynağı türü (1 satınalma, 2 satış siparişi, 5 iş emri, 6 hesap takma adı, 8 iç sipariş, 13 stok)</td><td>NUMBER</td></tr>
+<tr><td><code>PICK_SLIP_NUMBER</code></td><td>Toplama fişi numarası</td><td>NUMBER</td></tr>
+<tr><td><code>TRANSACTION_SOURCE_ID</code></td><td>Hareketin kaynak kaydı</td><td>NUMBER</td></tr>
+<tr><td><code>TRANSFER_LPN_ID</code></td><td>Aktarılan taşıma birimi</td><td>NUMBER</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>TRANSACTION_SOURCE_TYPE_ID</code></td><td><a href="MTL_TXN_SOURCE_TYPES.html"><code>MTL_TXN_SOURCE_TYPES</code></a></td><td>TRANSACTION_SOURCE_TYPE_ID ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/moduller/14-stok-hareket.md#mtl_material_transactions_temp">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo ve alan adları herkese açık EBS sorgularından derlendi, açıklamalar bu rehber için yazıldı. Tipler tahminidir, alan listeleri eksiksiz değildir. Oracle'ın resmî dokümanı değildir. Oracle ve E-Business Suite, Oracle'ın markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/MTL_MATERIAL_TRANSACTIONS_TEMP.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>
