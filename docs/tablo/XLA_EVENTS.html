@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>XLA_EVENTS tablosu: Muhasebe olayları | Oracle EBS</title>
+<meta name="description" content="Oracle EBS XLA_EVENTS tablosu: Muhasebe olayları. 11 alanın Türkçe açıklaması ve tipi: EVENT_ID, APPLICATION_ID, ENTITY_ID, EVENT_TYPE_CODE, EVENT_STATUS_CODE, EVENT_DATE.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/XLA_EVENTS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/XLA_EVENTS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/XLA_EVENTS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Tablo Rehberi", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "XLA_EVENTS", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/XLA_EVENTS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Tablo Rehberi</a> / <a href="../tablolar.html#m1">Alt Defter Muhasebesi (XLA)</a></nav>
+<h1><code>XLA_EVENTS</code> tablosu</h1>
+<p>Muhasebe olayları. Oracle EBS veritabanında, Alt Defter Muhasebesi (XLA) modülünde yer alır.</p>
+<p class="not">Sorgularda görülen, açıklaması yazılmayan alanlar: <code>BUDGETARY_CONTROL_FLAG</code></p>
+<p>Birincil anahtar: <code>EVENT_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>EVENT_ID</code></td><td>Olay</td><td>NUMBER</td></tr>
+<tr><td><code>APPLICATION_ID</code></td><td>Uygulama kimliği</td><td>NUMBER</td></tr>
+<tr><td><code>ENTITY_ID</code></td><td>Kaynak belge kimliği</td><td>NUMBER</td></tr>
+<tr><td><code>EVENT_TYPE_CODE</code></td><td>Olay türü kodu</td><td>VARCHAR2</td></tr>
+<tr><td><code>EVENT_STATUS_CODE</code></td><td>Olay durumu (U işlenmedi, P işlendi, I eksik, N işlem gerekmez)</td><td>VARCHAR2</td></tr>
+<tr><td><code>EVENT_DATE</code></td><td>Olay tarihi</td><td>DATE</td></tr>
+<tr><td><code>PROCESS_STATUS_CODE</code></td><td>İşleme durumu</td><td>VARCHAR2</td></tr>
+<tr><td><code>EVENT_NUMBER</code></td><td>Olay numarası</td><td>NUMBER</td></tr>
+<tr><td><code>TRANSACTION_DATE</code></td><td>Hareket tarihi</td><td>DATE</td></tr>
+<tr><td><code>CREATED_BY</code></td><td>Oluşturan kullanıcı</td><td>NUMBER</td></tr>
+<tr><td><code>CREATION_DATE</code></td><td>Oluşturulma tarihi</td><td>DATE</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>APPLICATION_ID</code></td><td><a href="FND_APPLICATION.html"><code>FND_APPLICATION</code></a></td><td>APPLICATION_ID ile eşleşir</td></tr>
+<tr><td><code>ENTITY_ID</code></td><td><a href="XLA_TRANSACTION_ENTITIES.html"><code>XLA_TRANSACTION_ENTITIES</code></a></td><td>ENTITY_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="XLA_AE_HEADERS.html"><code>XLA_AE_HEADERS</code></a>, <a href="XLA_DISTRIBUTION_LINKS.html"><code>XLA_DISTRIBUTION_LINKS</code></a>, <a href="XLA_ACCOUNTING_ERRORS.html"><code>XLA_ACCOUNTING_ERRORS</code></a>, <a href="RA_CUST_TRX_LINE_GL_DIST_ALL.html"><code>RA_CUST_TRX_LINE_GL_DIST_ALL</code></a>, <a href="FA_TRANSACTION_HEADERS.html"><code>FA_TRANSACTION_HEADERS</code></a>, <a href="FA_DEPRN_DETAIL.html"><code>FA_DEPRN_DETAIL</code></a>, <a href="PA_DRAFT_REVENUES_ALL.html"><code>PA_DRAFT_REVENUES_ALL</code></a></p>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/moduller/02-alt-defter.md#xla_events">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo ve alan adları herkese açık EBS sorgularından derlendi, açıklamalar bu rehber için yazıldı. Tipler tahminidir, alan listeleri eksiksiz değildir. Oracle'ın resmî dokümanı değildir. Oracle ve E-Business Suite, Oracle'ın markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/XLA_EVENTS.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

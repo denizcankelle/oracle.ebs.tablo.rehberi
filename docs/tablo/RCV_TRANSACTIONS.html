@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RCV_TRANSACTIONS tablosu: Mal kabul hareketleri (kabul, iade, stoka giriş) | Oracle EBS</title>
+<meta name="description" content="Oracle EBS RCV_TRANSACTIONS tablosu: Mal kabul hareketleri (kabul, iade, stoka giriş). 35 alanın Türkçe açıklaması ve tipi: TRANSACTION_ID, SHIPMENT_HEADER_ID, PO_HEADER_ID, PO_LINE_ID, TRANSACTION_TYPE, TRANSACTION_DATE.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/RCV_TRANSACTIONS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/RCV_TRANSACTIONS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/RCV_TRANSACTIONS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Tablo Rehberi", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "RCV_TRANSACTIONS", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/RCV_TRANSACTIONS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Tablo Rehberi</a> / <a href="../tablolar.html#m9">Satınalma (PO)</a></nav>
+<h1><code>RCV_TRANSACTIONS</code> tablosu</h1>
+<p>Mal kabul hareketleri (kabul, iade, stoka giriş). Oracle EBS veritabanında, Satınalma (PO) modülünde yer alır.</p>
+<p class="not">Sorgularda görülen, açıklaması yazılmayan alanlar: <code>CHILD_TRANSACTION_ID</code>, <code>RMA_REFERENCE</code></p>
+<p>Birincil anahtar: <code>TRANSACTION_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>TRANSACTION_ID</code></td><td>Hareket kimliği</td><td>NUMBER</td></tr>
+<tr><td><code>SHIPMENT_HEADER_ID</code></td><td>Mal kabul başlığı</td><td>NUMBER</td></tr>
+<tr><td><code>PO_HEADER_ID</code></td><td>Satınalma siparişi (kimlik)</td><td>NUMBER</td></tr>
+<tr><td><code>PO_LINE_ID</code></td><td>Sipariş satırı</td><td>NUMBER</td></tr>
+<tr><td><code>TRANSACTION_TYPE</code></td><td>Hareket türü (RECEIVE, ACCEPT, REJECT, DELIVER, CORRECT, RETURN TO VENDOR, RETURN TO RECEIVING)</td><td>VARCHAR2</td></tr>
+<tr><td><code>TRANSACTION_DATE</code></td><td>Hareket tarihi</td><td>DATE</td></tr>
+<tr><td><code>ORGANIZATION_ID</code></td><td>Organizasyon</td><td>NUMBER</td></tr>
+<tr><td><code>SHIPMENT_LINE_ID</code></td><td>Mal kabul satırı</td><td>NUMBER</td></tr>
+<tr><td><code>PO_LINE_LOCATION_ID</code></td><td>Sipariş teslimat planı</td><td>NUMBER</td></tr>
+<tr><td><code>QUANTITY</code></td><td>Miktar</td><td>NUMBER</td></tr>
+<tr><td><code>PRIMARY_QUANTITY</code></td><td>Miktar (ana birim)</td><td>NUMBER</td></tr>
+<tr><td><code>PO_DISTRIBUTION_ID</code></td><td>Sipariş dağıtımı</td><td>NUMBER</td></tr>
+<tr><td><code>VENDOR_ID</code></td><td>Tedarikçi</td><td>NUMBER</td></tr>
+<tr><td><code>PO_RELEASE_ID</code></td><td>Çerçeve sipariş çekişi</td><td>NUMBER</td></tr>
+<tr><td><code>PARENT_TRANSACTION_ID</code></td><td>Üst hareket</td><td>NUMBER</td></tr>
+<tr><td><code>PO_UNIT_PRICE</code></td><td>Sipariş birim fiyatı</td><td>NUMBER</td></tr>
+<tr><td><code>CURRENCY_CONVERSION_RATE</code></td><td>Döviz kuru değeri</td><td>NUMBER</td></tr>
+<tr><td><code>PRIMARY_UNIT_OF_MEASURE</code></td><td>Ana birim adı</td><td>VARCHAR2</td></tr>
+<tr><td><code>REQUISITION_LINE_ID</code></td><td>Talep satırı</td><td>NUMBER</td></tr>
+<tr><td><code>SOURCE_DOC_QUANTITY</code></td><td>Kaynak belge miktarı</td><td>NUMBER</td></tr>
+<tr><td><code>SUBINVENTORY</code></td><td>Alt depo</td><td>VARCHAR2</td></tr>
+<tr><td><code>UNIT_OF_MEASURE</code></td><td>Ölçü birimi</td><td>VARCHAR2</td></tr>
+<tr><td><code>LCM_SHIPMENT_LINE_ID</code></td><td>Ek alış maliyeti kabul satırı</td><td>NUMBER</td></tr>
+<tr><td><code>OE_ORDER_HEADER_ID</code></td><td>Satış siparişi (kimlik)</td><td>NUMBER</td></tr>
+<tr><td><code>OE_ORDER_LINE_ID</code></td><td>Satış siparişi satırı</td><td>NUMBER</td></tr>
+<tr><td><code>CONSIGNED_FLAG</code></td><td>Konsinye mi?</td><td>VARCHAR2</td></tr>
+<tr><td><code>DESTINATION_TYPE_CODE</code></td><td>Hedef türü (stok, gider, üretim)</td><td>VARCHAR2</td></tr>
+<tr><td><code>EMPLOYEE_ID</code></td><td>Çalışan</td><td>NUMBER</td></tr>
+<tr><td><code>LOCATION_ID</code></td><td>Yer kimliği</td><td>NUMBER</td></tr>
+<tr><td><code>COMMENTS</code></td><td>Açıklamalar</td><td>VARCHAR2</td></tr>
+<tr><td><code>CURRENCY_CODE</code></td><td>Para birimi</td><td>VARCHAR2</td></tr>
+<tr><td><code>SOURCE_DOCUMENT_CODE</code></td><td>Kaynak belge kodu</td><td>VARCHAR2</td></tr>
+<tr><td><code>VENDOR_SITE_ID</code></td><td>Tedarikçi adresi</td><td>NUMBER</td></tr>
+<tr><td><code>CREATED_BY</code></td><td>Oluşturan kullanıcı</td><td>NUMBER</td></tr>
+<tr><td><code>CREATION_DATE</code></td><td>Oluşturulma tarihi</td><td>DATE</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>SHIPMENT_HEADER_ID</code></td><td><a href="RCV_SHIPMENT_HEADERS.html"><code>RCV_SHIPMENT_HEADERS</code></a></td><td>SHIPMENT_HEADER_ID ile eşleşir</td></tr>
+<tr><td><code>PO_HEADER_ID</code></td><td><a href="PO_HEADERS_ALL.html"><code>PO_HEADERS_ALL</code></a></td><td>PO_HEADER_ID ile eşleşir</td></tr>
+<tr><td><code>PO_LINE_ID</code></td><td><a href="PO_LINES_ALL.html"><code>PO_LINES_ALL</code></a></td><td>PO_LINE_ID ile eşleşir</td></tr>
+<tr><td><code>SHIPMENT_LINE_ID</code></td><td><a href="RCV_SHIPMENT_LINES.html"><code>RCV_SHIPMENT_LINES</code></a></td><td>SHIPMENT_LINE_ID ile eşleşir</td></tr>
+<tr><td><code>PO_LINE_LOCATION_ID</code></td><td><a href="PO_LINE_LOCATIONS_ALL.html"><code>PO_LINE_LOCATIONS_ALL</code></a></td><td>LINE_LOCATION_ID ile eşleşir</td></tr>
+<tr><td><code>PO_DISTRIBUTION_ID</code></td><td><a href="PO_DISTRIBUTIONS_ALL.html"><code>PO_DISTRIBUTIONS_ALL</code></a></td><td>PO_DISTRIBUTION_ID ile eşleşir</td></tr>
+<tr><td><code>VENDOR_ID</code></td><td><a href="AP_SUPPLIERS.html"><code>AP_SUPPLIERS</code></a></td><td>VENDOR_ID ile eşleşir</td></tr>
+<tr><td><code>PO_RELEASE_ID</code></td><td><a href="PO_RELEASES_ALL.html"><code>PO_RELEASES_ALL</code></a></td><td>PO_RELEASE_ID ile eşleşir</td></tr>
+<tr><td><code>REQUISITION_LINE_ID</code></td><td><a href="PO_REQUISITION_LINES_ALL.html"><code>PO_REQUISITION_LINES_ALL</code></a></td><td>REQUISITION_LINE_ID ile eşleşir</td></tr>
+<tr><td><code>EMPLOYEE_ID</code></td><td><a href="PER_ALL_PEOPLE_F.html"><code>PER_ALL_PEOPLE_F</code></a></td><td>PERSON_ID ile eşleşir</td></tr>
+<tr><td><code>CURRENCY_CODE</code></td><td><a href="FND_CURRENCIES.html"><code>FND_CURRENCIES</code></a></td><td>CURRENCY_CODE ile eşleşir</td></tr>
+<tr><td><code>VENDOR_SITE_ID</code></td><td><a href="AP_SUPPLIER_SITES_ALL.html"><code>AP_SUPPLIER_SITES_ALL</code></a></td><td>VENDOR_SITE_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="AP_INVOICE_DISTRIBUTIONS_ALL.html"><code>AP_INVOICE_DISTRIBUTIONS_ALL</code></a>, <a href="RCV_RECEIVING_SUB_LEDGER.html"><code>RCV_RECEIVING_SUB_LEDGER</code></a>, <a href="MTL_MATERIAL_TRANSACTIONS.html"><code>MTL_MATERIAL_TRANSACTIONS</code></a></p>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/moduller/10-satinalma.md#rcv_transactions">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo ve alan adları herkese açık EBS sorgularından derlendi, açıklamalar bu rehber için yazıldı. Tipler tahminidir, alan listeleri eksiksiz değildir. Oracle'ın resmî dokümanı değildir. Oracle ve E-Business Suite, Oracle'ın markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/RCV_TRANSACTIONS.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

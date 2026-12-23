@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WIP_DISCRETE_JOBS table: Discrete jobs | Oracle EBS</title>
+<meta name="description" content="Oracle EBS table WIP_DISCRETE_JOBS: Discrete jobs. Descriptions and types of its 46 fields: WIP_ENTITY_ID, ORGANIZATION_ID, STATUS_TYPE, PRIMARY_ITEM_ID, CLASS_CODE, DATE_CLOSED.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/WIP_DISCRETE_JOBS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/WIP_DISCRETE_JOBS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/WIP_DISCRETE_JOBS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Table Guide", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "WIP_DISCRETE_JOBS", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/WIP_DISCRETE_JOBS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Table Guide</a> / <a href="../tablolar.html#m15">Manufacturing (WIP and BOM)</a></nav>
+<h1><code>WIP_DISCRETE_JOBS</code> table</h1>
+<p>Discrete jobs. Part of the Manufacturing (WIP and BOM) module in the Oracle EBS database.</p>
+<p class="not">Fields seen in queries, without a description: <code>ACTIVITY_CAUSE</code>, <code>ACTIVITY_SOURCE</code>, <code>ACTIVITY_TYPE</code>, <code>ESTIMATION_STATUS</code>, <code>EST_SCRAP_ACCOUNT</code>, <code>ISSUE_ZERO_COST_FLAG</code>, <code>MAINTENANCE_OBJECT_SOURCE</code>, <code>NET_QUANTITY</code>, <code>SHUTDOWN_TYPE</code>, <code>WORK_ORDER_TYPE</code></p>
+<p>Primary key: <code>WIP_ENTITY_ID, ORGANIZATION_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>WIP_ENTITY_ID</code></td><td>Job (work order)</td><td>NUMBER</td></tr>
+<tr><td><code>ORGANIZATION_ID</code></td><td>Organization</td><td>NUMBER</td></tr>
+<tr><td><code>STATUS_TYPE</code></td><td>Status (1 unreleased, 3 released, 4 complete, 5 complete no charges, 6 on hold, 7 cancelled, 12 closed)</td><td>NUMBER</td></tr>
+<tr><td><code>PRIMARY_ITEM_ID</code></td><td>Assembly (item to make)</td><td>NUMBER</td></tr>
+<tr><td><code>CLASS_CODE</code></td><td>Class</td><td>VARCHAR2</td></tr>
+<tr><td><code>DATE_CLOSED</code></td><td>Date closed</td><td>DATE</td></tr>
+<tr><td><code>QUANTITY_COMPLETED</code></td><td>Quantity completed</td><td>NUMBER</td></tr>
+<tr><td><code>SCHEDULED_START_DATE</code></td><td>Scheduled start date</td><td>DATE</td></tr>
+<tr><td><code>START_QUANTITY</code></td><td>Start quantity</td><td>NUMBER</td></tr>
+<tr><td><code>DATE_COMPLETED</code></td><td>Date completed</td><td>DATE</td></tr>
+<tr><td><code>DATE_RELEASED</code></td><td>Date released</td><td>DATE</td></tr>
+<tr><td><code>SCHEDULED_COMPLETION_DATE</code></td><td>Scheduled completion date</td><td>DATE</td></tr>
+<tr><td><code>QUANTITY_SCRAPPED</code></td><td>Quantity scrapped</td><td>NUMBER</td></tr>
+<tr><td><code>PROJECT_ID</code></td><td>Project</td><td>NUMBER</td></tr>
+<tr><td><code>JOB_TYPE</code></td><td>Job type (1 standard, 3 non-standard)</td><td>NUMBER</td></tr>
+<tr><td><code>LOT_NUMBER</code></td><td>Lot number</td><td>VARCHAR2</td></tr>
+<tr><td><code>MATERIAL_ACCOUNT</code></td><td>Material account</td><td>NUMBER</td></tr>
+<tr><td><code>OUTSIDE_PROCESSING_ACCOUNT</code></td><td>Outside processing account</td><td>NUMBER</td></tr>
+<tr><td><code>OVERHEAD_ACCOUNT</code></td><td>Overhead account</td><td>NUMBER</td></tr>
+<tr><td><code>RESOURCE_ACCOUNT</code></td><td>Resource account</td><td>NUMBER</td></tr>
+<tr><td><code>COMPLETION_SUBINVENTORY</code></td><td>Completion subinventory</td><td>VARCHAR2</td></tr>
+<tr><td><code>DESCRIPTION</code></td><td>Description</td><td>VARCHAR2</td></tr>
+<tr><td><code>FIRM_PLANNED_FLAG</code></td><td>Firm planned flag</td><td>VARCHAR2</td></tr>
+<tr><td><code>MAINTENANCE_OBJECT_ID</code></td><td>Maintenance object</td><td>NUMBER</td></tr>
+<tr><td><code>MAINTENANCE_OBJECT_TYPE</code></td><td>Maintenance object type</td><td>VARCHAR2</td></tr>
+<tr><td><code>MATERIAL_OVERHEAD_ACCOUNT</code></td><td>Material overhead account</td><td>NUMBER</td></tr>
+<tr><td><code>SCHEDULE_GROUP_ID</code></td><td>Schedule group</td><td>NUMBER</td></tr>
+<tr><td><code>TASK_ID</code></td><td>Task</td><td>NUMBER</td></tr>
+<tr><td><code>WIP_SUPPLY_TYPE</code></td><td>WIP supply type</td><td>NUMBER</td></tr>
+<tr><td><code>PRIORITY</code></td><td>Priority</td><td>NUMBER</td></tr>
+<tr><td><code>ASSET_GROUP_ID</code></td><td>Asset group</td><td>NUMBER</td></tr>
+<tr><td><code>ASSET_NUMBER</code></td><td>Asset number</td><td>VARCHAR2</td></tr>
+<tr><td><code>BOM_REVISION</code></td><td>BOM revision</td><td>VARCHAR2</td></tr>
+<tr><td><code>BUILD_SEQUENCE</code></td><td>Build sequence</td><td>NUMBER</td></tr>
+<tr><td><code>LINE_ID</code></td><td>Production line</td><td>NUMBER</td></tr>
+<tr><td><code>OWNING_DEPARTMENT</code></td><td>Owning department</td><td>VARCHAR2</td></tr>
+<tr><td><code>REBUILD_ITEM_ID</code></td><td>Rebuild item</td><td>NUMBER</td></tr>
+<tr><td><code>SERIALIZATION_START_OP</code></td><td>Serialization start operation</td><td>NUMBER</td></tr>
+<tr><td><code>COMPLETION_LOCATOR_ID</code></td><td>Completion locator</td><td>NUMBER</td></tr>
+<tr><td><code>PM_SCHEDULE_ID</code></td><td>Source product schedule</td><td>NUMBER</td></tr>
+<tr><td><code>SOURCE_CODE</code></td><td>Source code</td><td>VARCHAR2</td></tr>
+<tr><td><code>SOURCE_LINE_ID</code></td><td>Source line</td><td>NUMBER</td></tr>
+<tr><td><code>CREATED_BY</code></td><td>Created by</td><td>NUMBER</td></tr>
+<tr><td><code>CREATION_DATE</code></td><td>Creation date</td><td>DATE</td></tr>
+<tr><td><code>LAST_UPDATED_BY</code></td><td>Last updated by</td><td>NUMBER</td></tr>
+<tr><td><code>LAST_UPDATE_DATE</code></td><td>Last update date</td><td>DATE</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>WIP_ENTITY_ID</code></td><td><a href="WIP_ENTITIES.html"><code>WIP_ENTITIES</code></a></td><td>matches WIP_ENTITY_ID</td></tr>
+<tr><td><code>PRIMARY_ITEM_ID</code></td><td><a href="MTL_SYSTEM_ITEMS_B.html"><code>MTL_SYSTEM_ITEMS_B</code></a></td><td>matches INVENTORY_ITEM_ID</td></tr>
+<tr><td><code>PROJECT_ID</code></td><td><a href="PA_PROJECTS_ALL.html"><code>PA_PROJECTS_ALL</code></a></td><td>matches PROJECT_ID</td></tr>
+<tr><td><code>MATERIAL_ACCOUNT</code></td><td><a href="GL_CODE_COMBINATIONS.html"><code>GL_CODE_COMBINATIONS</code></a></td><td>matches CODE_COMBINATION_ID</td></tr>
+<tr><td><code>TASK_ID</code></td><td><a href="PA_TASKS.html"><code>PA_TASKS</code></a></td><td>matches TASK_ID</td></tr>
+<tr><td><code>LINE_ID</code></td><td><a href="WIP_LINES.html"><code>WIP_LINES</code></a></td><td>matches LINE_ID</td></tr>
+<tr><td><code>COMPLETION_LOCATOR_ID</code></td><td><a href="MTL_ITEM_LOCATIONS.html"><code>MTL_ITEM_LOCATIONS</code></a></td><td>matches INVENTORY_LOCATION_ID</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/en/modules/16-uretim.md#wip_discrete_jobs">Open on GitHub</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Table and field names were collected from public EBS queries; the descriptions were written for this guide. Types are estimates and field lists are not complete. Not official Oracle documentation. Oracle and E-Business Suite are trademarks of Oracle.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/WIP_DISCRETE_JOBS.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

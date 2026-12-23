@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ENG_REVISED_ITEMS tablosu: Mühendislik değişikliğindeki stoklar | Oracle EBS</title>
+<meta name="description" content="Oracle EBS ENG_REVISED_ITEMS tablosu: Mühendislik değişikliğindeki stoklar. 8 alanın Türkçe açıklaması ve tipi: DISPOSITION_TYPE, IMPLEMENTATION_DATE, NEW_ITEM_REVISION, ORGANIZATION_ID, REVISED_ITEM_ID, REVISED_ITEM_SEQUENCE_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/ENG_REVISED_ITEMS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/ENG_REVISED_ITEMS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/ENG_REVISED_ITEMS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Tablo Rehberi", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "ENG_REVISED_ITEMS", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/ENG_REVISED_ITEMS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Tablo Rehberi</a> / <a href="../tablolar.html#m15">Üretim (WIP ve BOM)</a></nav>
+<h1><code>ENG_REVISED_ITEMS</code> tablosu</h1>
+<p>Mühendislik değişikliğindeki stoklar. Oracle EBS veritabanında, Üretim (WIP ve BOM) modülünde yer alır.</p>
+<p class="not">Sorgularda görülen, açıklaması yazılmayan alanlar: <code>DESCRIPTIVE_TEXT</code>, <code>EARLY_SCHEDULE_DATE</code>, <code>MRP_ACTIVE</code>, <code>NEW_ROUTING_REVISION</code>, <code>UPDATE_WIP</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>DISPOSITION_TYPE</code></td><td>Eldeki stokun kullanım kararı</td><td>VARCHAR2</td></tr>
+<tr><td><code>IMPLEMENTATION_DATE</code></td><td>Uygulanma tarihi</td><td>DATE</td></tr>
+<tr><td><code>NEW_ITEM_REVISION</code></td><td>Yeni stok revizyonu</td><td>VARCHAR2</td></tr>
+<tr><td><code>ORGANIZATION_ID</code></td><td>Organizasyon</td><td>NUMBER</td></tr>
+<tr><td><code>REVISED_ITEM_ID</code></td><td>Değişen stok</td><td>NUMBER</td></tr>
+<tr><td><code>REVISED_ITEM_SEQUENCE_ID</code></td><td>Değişen stok kaydı</td><td>NUMBER</td></tr>
+<tr><td><code>SCHEDULED_DATE</code></td><td>Planlanan yürürlük tarihi</td><td>DATE</td></tr>
+<tr><td><code>STATUS_TYPE</code></td><td>Değişiklik satırının durumu</td><td>VARCHAR2</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>REVISED_ITEM_ID</code></td><td><a href="MTL_SYSTEM_ITEMS_B.html"><code>MTL_SYSTEM_ITEMS_B</code></a></td><td>INVENTORY_ITEM_ID ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/moduller/16-uretim.md#eng_revised_items">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo ve alan adları herkese açık EBS sorgularından derlendi, açıklamalar bu rehber için yazıldı. Tipler tahminidir, alan listeleri eksiksiz değildir. Oracle'ın resmî dokümanı değildir. Oracle ve E-Business Suite, Oracle'ın markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/ENG_REVISED_ITEMS.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

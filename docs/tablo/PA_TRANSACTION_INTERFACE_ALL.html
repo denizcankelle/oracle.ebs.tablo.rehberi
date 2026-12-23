@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PA_TRANSACTION_INTERFACE_ALL tablosu: Proje hareketi aktarım tablosu | Oracle EBS</title>
+<meta name="description" content="Oracle EBS PA_TRANSACTION_INTERFACE_ALL tablosu: Proje hareketi aktarım tablosu. 13 alanın Türkçe açıklaması ve tipi: EXPENDITURE_ITEM_DATE, TRANSACTION_SOURCE, BATCH_NAME, EXPENDITURE_TYPE, ORG_ID, ORIG_TRANSACTION_REFERENCE.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/PA_TRANSACTION_INTERFACE_ALL.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/PA_TRANSACTION_INTERFACE_ALL.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/PA_TRANSACTION_INTERFACE_ALL.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Tablo Rehberi", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PA_TRANSACTION_INTERFACE_ALL", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/PA_TRANSACTION_INTERFACE_ALL.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Tablo Rehberi</a> / <a href="../tablolar.html#m18">Projeler (PA)</a></nav>
+<h1><code>PA_TRANSACTION_INTERFACE_ALL</code> tablosu</h1>
+<p>Proje hareketi aktarım tablosu. Oracle EBS veritabanında, Projeler (PA) modülünde yer alır.</p>
+<p class="not">Bütün faaliyet birimlerini birlikte tutar: <code>ORG_ID</code> süzgeci yazın.</p>
+<p class="not">Sorgularda görülen, açıklaması yazılmayan alanlar: <code>ACCT_RAW_COST</code>, <code>EXPENDITURE_COMMENT</code>, <code>TRANSACTION_REJECTION_CODE</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>EXPENDITURE_ITEM_DATE</code></td><td>Harcama tarihi</td><td>DATE</td></tr>
+<tr><td><code>TRANSACTION_SOURCE</code></td><td>Hareketin kaynağı</td><td>VARCHAR2</td></tr>
+<tr><td><code>BATCH_NAME</code></td><td>Toplu iş adı</td><td>VARCHAR2</td></tr>
+<tr><td><code>EXPENDITURE_TYPE</code></td><td>Harcama türü</td><td>VARCHAR2</td></tr>
+<tr><td><code>ORG_ID</code></td><td>Faaliyet birimi (org_id)</td><td>NUMBER</td></tr>
+<tr><td><code>ORIG_TRANSACTION_REFERENCE</code></td><td>Kaynak hareket referansı</td><td>VARCHAR2</td></tr>
+<tr><td><code>PROJECT_NUMBER</code></td><td>Proje numarası</td><td>VARCHAR2</td></tr>
+<tr><td><code>TASK_NUMBER</code></td><td>Görev numarası</td><td>VARCHAR2</td></tr>
+<tr><td><code>TRANSACTION_STATUS_CODE</code></td><td>Hareket durumu</td><td>VARCHAR2</td></tr>
+<tr><td><code>EXPENDITURE_ID</code></td><td>Harcama *</td><td>NUMBER</td></tr>
+<tr><td><code>RAW_COST</code></td><td>Ham maliyet *</td><td>NUMBER</td></tr>
+<tr><td><code>CREATED_BY</code></td><td>Oluşturan kullanıcı</td><td>NUMBER</td></tr>
+<tr><td><code>CREATION_DATE</code></td><td>Oluşturulma tarihi</td><td>DATE</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>EXPENDITURE_TYPE</code></td><td><a href="PA_EXPENDITURE_TYPES.html"><code>PA_EXPENDITURE_TYPES</code></a></td><td>EXPENDITURE_TYPE ile eşleşir</td></tr>
+<tr><td><code>ORG_ID</code></td><td><a href="HR_OPERATING_UNITS.html"><code>HR_OPERATING_UNITS</code></a></td><td>ORGANIZATION_ID ile eşleşir</td></tr>
+<tr><td><code>EXPENDITURE_ID</code></td><td><a href="PA_EXPENDITURES_ALL.html"><code>PA_EXPENDITURES_ALL</code></a></td><td>EXPENDITURE_ID ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/moduller/19-proje.md#pa_transaction_interface_all">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo ve alan adları herkese açık EBS sorgularından derlendi, açıklamalar bu rehber için yazıldı. Tipler tahminidir, alan listeleri eksiksiz değildir. Oracle'ın resmî dokümanı değildir. Oracle ve E-Business Suite, Oracle'ın markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/PA_TRANSACTION_INTERFACE_ALL.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

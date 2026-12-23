@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PA_BUDGET_LINES tablosu: Proje bütçe satırları | Oracle EBS</title>
+<meta name="description" content="Oracle EBS PA_BUDGET_LINES tablosu: Proje bütçe satırları. 13 alanın Türkçe açıklaması ve tipi: BURDENED_COST, REVENUE, BUDGET_VERSION_ID, END_DATE, PERIOD_NAME, RAW_COST.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/PA_BUDGET_LINES.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/PA_BUDGET_LINES.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/PA_BUDGET_LINES.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Tablo Rehberi", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PA_BUDGET_LINES", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/PA_BUDGET_LINES.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Tablo Rehberi</a> / <a href="../tablolar.html#m18">Projeler (PA)</a></nav>
+<h1><code>PA_BUDGET_LINES</code> tablosu</h1>
+<p>Proje bütçe satırları. Oracle EBS veritabanında, Projeler (PA) modülünde yer alır.</p>
+<p class="not">Sorgularda görülen, açıklaması yazılmayan alanlar: <code>BUDGET_LINE_ID</code>, <code>BURDEN_COST_RATE</code>, <code>BURDEN_COST_RATE_OVERRIDE</code>, <code>PROJECT_COST_EXCHANGE_RATE</code>, <code>PROJECT_COST_RATE_DATE</code>, <code>PROJECT_COST_RATE_DATE_TYPE</code>, <code>PROJECT_COST_RATE_TYPE</code>, <code>PROJECT_REV_EXCHANGE_RATE</code>, <code>PROJECT_REV_RATE_DATE</code>, <code>PROJECT_REV_RATE_DATE_TYPE</code>, <code>PROJECT_REV_RATE_TYPE</code>, <code>PROJFUNC_COST_EXCHANGE_RATE</code>, <code>PROJFUNC_COST_RATE_DATE</code>, <code>PROJFUNC_COST_RATE_DATE_TYPE</code>, <code>PROJFUNC_COST_RATE_TYPE</code>, <code>PROJFUNC_REV_EXCHANGE_RATE</code>, <code>PROJFUNC_REV_RATE_DATE</code>, <code>PROJFUNC_REV_RATE_DATE_TYPE</code>, <code>PROJFUNC_REV_RATE_TYPE</code>, <code>TRANSFER_PRICE_RATE</code>, <code>TXN_BILL_RATE_OVERRIDE</code>, <code>TXN_COST_RATE_OVERRIDE</code>, <code>TXN_STANDARD_BILL_RATE</code>, <code>TXN_STANDARD_COST_RATE</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>BURDENED_COST</code></td><td>Yüklenmiş maliyet</td><td>NUMBER</td></tr>
+<tr><td><code>REVENUE</code></td><td>Gelir</td><td>NUMBER</td></tr>
+<tr><td><code>BUDGET_VERSION_ID</code></td><td>Bütçe sürümü</td><td>NUMBER</td></tr>
+<tr><td><code>END_DATE</code></td><td>Bitiş tarihi</td><td>DATE</td></tr>
+<tr><td><code>PERIOD_NAME</code></td><td>Dönem adı</td><td>VARCHAR2</td></tr>
+<tr><td><code>RAW_COST</code></td><td>Ham maliyet</td><td>NUMBER</td></tr>
+<tr><td><code>START_DATE</code></td><td>Başlangıç tarihi</td><td>DATE</td></tr>
+<tr><td><code>DESCRIPTION</code></td><td>Açıklama</td><td>VARCHAR2</td></tr>
+<tr><td><code>QUANTITY</code></td><td>Miktar</td><td>NUMBER</td></tr>
+<tr><td><code>RESOURCE_ASSIGNMENT_ID</code></td><td>Kaynak ataması</td><td>NUMBER</td></tr>
+<tr><td><code>PM_PRODUCT_CODE</code></td><td>Kaynak ürün kodu *</td><td>VARCHAR2</td></tr>
+<tr><td><code>CREATION_DATE</code></td><td>Oluşturulma tarihi</td><td>DATE</td></tr>
+<tr><td><code>LAST_UPDATE_DATE</code></td><td>Son değişiklik tarihi</td><td>DATE</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>BUDGET_VERSION_ID</code></td><td><a href="PA_BUDGET_VERSIONS.html"><code>PA_BUDGET_VERSIONS</code></a></td><td>BUDGET_VERSION_ID ile eşleşir</td></tr>
+<tr><td><code>RESOURCE_ASSIGNMENT_ID</code></td><td><a href="PA_RESOURCE_ASSIGNMENTS.html"><code>PA_RESOURCE_ASSIGNMENTS</code></a></td><td>RESOURCE_ASSIGNMENT_ID ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/moduller/19-proje.md#pa_budget_lines">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo ve alan adları herkese açık EBS sorgularından derlendi, açıklamalar bu rehber için yazıldı. Tipler tahminidir, alan listeleri eksiksiz değildir. Oracle'ın resmî dokümanı değildir. Oracle ve E-Business Suite, Oracle'ın markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/PA_BUDGET_LINES.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RA_CUSTOMER_TRX_LINES_ALL table: Customer invoice lines | Oracle EBS</title>
+<meta name="description" content="Oracle EBS table RA_CUSTOMER_TRX_LINES_ALL: Customer invoice lines. Descriptions and types of its 29 fields: CUSTOMER_TRX_LINE_ID, CUSTOMER_TRX_ID, LINE_TYPE, EXTENDED_AMOUNT, INVENTORY_ITEM_ID, LINE_NUMBER.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/RA_CUSTOMER_TRX_LINES_ALL.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/RA_CUSTOMER_TRX_LINES_ALL.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/RA_CUSTOMER_TRX_LINES_ALL.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Table Guide", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "RA_CUSTOMER_TRX_LINES_ALL", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/RA_CUSTOMER_TRX_LINES_ALL.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Table Guide</a> / <a href="../tablolar.html#m4">Receivables (AR)</a></nav>
+<h1><code>RA_CUSTOMER_TRX_LINES_ALL</code> table</h1>
+<p>Customer invoice lines. Part of the Receivables (AR) module in the Oracle EBS database.</p>
+<p class="not">Holds all operating units together: filter on <code>ORG_ID</code>.</p>
+<p class="not">Fields seen in queries, without a description: <code>HISTORICAL_FLAG</code>, <code>TAXABLE_AMOUNT</code>, <code>TAX_EXEMPT_NUMBER</code>, <code>TAX_EXEMPT_REASON_CODE</code>, <code>TRANSLATED_DESCRIPTION</code></p>
+<p>Primary key: <code>CUSTOMER_TRX_LINE_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>CUSTOMER_TRX_LINE_ID</code></td><td>Invoice line ID</td><td>NUMBER</td></tr>
+<tr><td><code>CUSTOMER_TRX_ID</code></td><td>Invoice (transaction) ID</td><td>NUMBER</td></tr>
+<tr><td><code>LINE_TYPE</code></td><td>Line type (LINE, TAX, FREIGHT, CB)</td><td>VARCHAR2</td></tr>
+<tr><td><code>EXTENDED_AMOUNT</code></td><td>Extended amount</td><td>NUMBER</td></tr>
+<tr><td><code>INVENTORY_ITEM_ID</code></td><td>Inventory item ID</td><td>NUMBER</td></tr>
+<tr><td><code>LINE_NUMBER</code></td><td>Line no.</td><td>NUMBER</td></tr>
+<tr><td><code>QUANTITY_INVOICED</code></td><td>Quantity invoiced</td><td>NUMBER</td></tr>
+<tr><td><code>DESCRIPTION</code></td><td>Description</td><td>VARCHAR2</td></tr>
+<tr><td><code>WAREHOUSE_ID</code></td><td>Warehouse (organization)</td><td>NUMBER</td></tr>
+<tr><td><code>INTERFACE_LINE_CONTEXT</code></td><td>Interface line context</td><td>VARCHAR2</td></tr>
+<tr><td><code>UNIT_SELLING_PRICE</code></td><td>Unit selling price</td><td>NUMBER</td></tr>
+<tr><td><code>TAX_RECOVERABLE</code></td><td>Tax recoverable</td><td>NUMBER</td></tr>
+<tr><td><code>ORG_ID</code></td><td>Operating unit (org_id)</td><td>NUMBER</td></tr>
+<tr><td><code>LINE_RECOVERABLE</code></td><td>Line recoverable</td><td>NUMBER</td></tr>
+<tr><td><code>SALES_ORDER_LINE</code></td><td>Sales order line</td><td>VARCHAR2</td></tr>
+<tr><td><code>ACCOUNTING_RULE_ID</code></td><td>Accounting rule</td><td>NUMBER</td></tr>
+<tr><td><code>SALES_ORDER</code></td><td>Sales order</td><td>VARCHAR2</td></tr>
+<tr><td><code>LINK_TO_CUST_TRX_LINE_ID</code></td><td>Parent invoice line</td><td>NUMBER</td></tr>
+<tr><td><code>UOM_CODE</code></td><td>Unit code</td><td>VARCHAR2</td></tr>
+<tr><td><code>TAX_CLASSIFICATION_CODE</code></td><td>Tax classification code</td><td>VARCHAR2</td></tr>
+<tr><td><code>TAX_RATE</code></td><td>Tax rate</td><td>NUMBER</td></tr>
+<tr><td><code>PREVIOUS_CUSTOMER_TRX_LINE_ID</code></td><td>Invoice line credited by the memo</td><td>NUMBER</td></tr>
+<tr><td><code>QUANTITY_CREDITED</code></td><td>Quantity credited</td><td>NUMBER</td></tr>
+<tr><td><code>REVENUE_AMOUNT</code></td><td>Revenue amount</td><td>NUMBER</td></tr>
+<tr><td><code>SALES_ORDER_DATE</code></td><td>Sales order date</td><td>DATE</td></tr>
+<tr><td><code>UNIT_STANDARD_PRICE</code></td><td>Unit standard price</td><td>NUMBER</td></tr>
+<tr><td><code>REASON_CODE</code></td><td>Reason</td><td>VARCHAR2</td></tr>
+<tr><td><code>TAX_LINE_ID</code></td><td>Tax line</td><td>NUMBER</td></tr>
+<tr><td><code>CREATION_DATE</code></td><td>Creation date</td><td>DATE</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>CUSTOMER_TRX_ID</code></td><td><a href="RA_CUSTOMER_TRX_ALL.html"><code>RA_CUSTOMER_TRX_ALL</code></a></td><td>matches CUSTOMER_TRX_ID</td></tr>
+<tr><td><code>INVENTORY_ITEM_ID</code></td><td><a href="MTL_SYSTEM_ITEMS_B.html"><code>MTL_SYSTEM_ITEMS_B</code></a></td><td>matches INVENTORY_ITEM_ID</td></tr>
+<tr><td><code>WAREHOUSE_ID</code></td><td><a href="MTL_PARAMETERS.html"><code>MTL_PARAMETERS</code></a></td><td>matches ORGANIZATION_ID</td></tr>
+<tr><td><code>ORG_ID</code></td><td><a href="HR_OPERATING_UNITS.html"><code>HR_OPERATING_UNITS</code></a></td><td>matches ORGANIZATION_ID</td></tr>
+<tr><td><code>TAX_LINE_ID</code></td><td><a href="ZX_LINES.html"><code>ZX_LINES</code></a></td><td>matches TAX_LINE_ID</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="RA_CUST_TRX_LINE_GL_DIST_ALL.html"><code>RA_CUST_TRX_LINE_GL_DIST_ALL</code></a>, <a href="RA_CUST_TRX_LINE_SALESREPS_ALL.html"><code>RA_CUST_TRX_LINE_SALESREPS_ALL</code></a></p>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/en/modules/05-alacaklar.md#ra_customer_trx_lines_all">Open on GitHub</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Table and field names were collected from public EBS queries; the descriptions were written for this guide. Types are estimates and field lists are not complete. Not official Oracle documentation. Oracle and E-Business Suite are trademarks of Oracle.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/RA_CUSTOMER_TRX_LINES_ALL.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

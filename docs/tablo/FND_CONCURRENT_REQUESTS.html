@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FND_CONCURRENT_REQUESTS tablosu: Eşzamanlı işlem istekleri (raporlar) | Oracle EBS</title>
+<meta name="description" content="Oracle EBS FND_CONCURRENT_REQUESTS tablosu: Eşzamanlı işlem istekleri (raporlar). 39 alanın Türkçe açıklaması ve tipi: REQUEST_ID, PHASE_CODE, CONCURRENT_PROGRAM_ID, REQUESTED_BY, STATUS_CODE, ACTUAL_START_DATE.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/FND_CONCURRENT_REQUESTS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/FND_CONCURRENT_REQUESTS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/FND_CONCURRENT_REQUESTS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Tablo Rehberi", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "FND_CONCURRENT_REQUESTS", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/FND_CONCURRENT_REQUESTS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Tablo Rehberi</a> / <a href="../tablolar.html#m21">Sistem Yönetimi (FND)</a></nav>
+<h1><code>FND_CONCURRENT_REQUESTS</code> tablosu</h1>
+<p>Eşzamanlı işlem istekleri (raporlar). Oracle EBS veritabanında, Sistem Yönetimi (FND) modülünde yer alır.</p>
+<p class="not">Sorgularda görülen, açıklaması yazılmayan alanlar: <code>ARGUMENT10</code>, <code>ARGUMENT11</code>, <code>ARGUMENT12</code>, <code>ARGUMENT13</code>, <code>ARGUMENT14</code>, <code>ARGUMENT15</code>, <code>ARGUMENT16</code>, <code>ARGUMENT17</code>, <code>ARGUMENT18</code>, <code>ARGUMENT19</code>, <code>ARGUMENT20</code>, <code>ARGUMENT21</code>, <code>ARGUMENT22</code>, <code>ARGUMENT23</code>, <code>ARGUMENT24</code>, <code>ARGUMENT25</code>, <code>ARGUMENT4</code>, <code>ARGUMENT5</code>, <code>ARGUMENT6</code>, <code>ARGUMENT7</code>, <code>ARGUMENT8</code>, <code>ARGUMENT9</code>, <code>COMPLETION_CODE</code>, <code>LOGFILE_NODE_NAME</code>, <code>NON_CONFLICT_WAIT_SECONDS</code>, <code>NUMBER_OF_ARGUMENTS</code>, <code>NUMBER_OF_COPIES</code>, <code>PRINTER</code>, <code>PRINT_STYLE</code>, <code>RESUBMIT_INTERVAL</code>, <code>RESUBMIT_INTERVAL_TYPE_CODE</code>, <code>RESUBMIT_INTERVAL_UNIT_CODE</code>, <code>RESUB_COUNT</code>, <code>ROOT_REQUEST_ID</code>, <code>WAIT_SECONDS</code></p>
+<p>Birincil anahtar: <code>REQUEST_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>REQUEST_ID</code></td><td>Eşzamanlı istek</td><td>NUMBER</td></tr>
+<tr><td><code>PHASE_CODE</code></td><td>İşlemin aşaması (P bekliyor, R çalışıyor, C bitti, I pasif)</td><td>VARCHAR2</td></tr>
+<tr><td><code>CONCURRENT_PROGRAM_ID</code></td><td>Eşzamanlı program</td><td>NUMBER</td></tr>
+<tr><td><code>REQUESTED_BY</code></td><td>İsteyen kullanıcı</td><td>NUMBER</td></tr>
+<tr><td><code>STATUS_CODE</code></td><td>Sonuç (C normal, G uyarı, E hata, X sonlandırıldı, D iptal, H beklemede, W duraklatıldı)</td><td>VARCHAR2</td></tr>
+<tr><td><code>ACTUAL_START_DATE</code></td><td>Gerçekleşen başlangıç</td><td>DATE</td></tr>
+<tr><td><code>PROGRAM_APPLICATION_ID</code></td><td>Programın uygulaması</td><td>NUMBER</td></tr>
+<tr><td><code>ACTUAL_COMPLETION_DATE</code></td><td>Gerçekleşen tamamlanma tarihi</td><td>DATE</td></tr>
+<tr><td><code>DESCRIPTION</code></td><td>Açıklama</td><td>VARCHAR2</td></tr>
+<tr><td><code>REQUEST_DATE</code></td><td>İstek tarihi</td><td>DATE</td></tr>
+<tr><td><code>COMPLETION_TEXT</code></td><td>Tamamlanma mesajı</td><td>VARCHAR2</td></tr>
+<tr><td><code>ARGUMENT_TEXT</code></td><td>Parametrelerin metni</td><td>VARCHAR2</td></tr>
+<tr><td><code>HOLD_FLAG</code></td><td>Engelli mi?</td><td>VARCHAR2</td></tr>
+<tr><td><code>REQUESTED_START_DATE</code></td><td>İstenen başlama zamanı</td><td>DATE</td></tr>
+<tr><td><code>RESPONSIBILITY_ID</code></td><td>Sorumluluk</td><td>NUMBER</td></tr>
+<tr><td><code>LOGFILE_NAME</code></td><td>Günlük dosyası</td><td>VARCHAR2</td></tr>
+<tr><td><code>OUTFILE_NAME</code></td><td>Çıktı dosyası</td><td>VARCHAR2</td></tr>
+<tr><td><code>CONTROLLING_MANAGER</code></td><td>Yürüten yönetici</td><td>VARCHAR2</td></tr>
+<tr><td><code>RELEASE_CLASS_ID</code></td><td>Zamanlama</td><td>NUMBER</td></tr>
+<tr><td><code>ARGUMENT1</code></td><td>Parametre 1</td><td>VARCHAR2</td></tr>
+<tr><td><code>PARENT_REQUEST_ID</code></td><td>Üst istek</td><td>NUMBER</td></tr>
+<tr><td><code>RELEASE_CLASS_APP_ID</code></td><td>Zamanlamanın uygulaması</td><td>NUMBER</td></tr>
+<tr><td><code>ARGUMENT2</code></td><td>Parametre 2</td><td>VARCHAR2</td></tr>
+<tr><td><code>ARGUMENT3</code></td><td>Parametre 3</td><td>VARCHAR2</td></tr>
+<tr><td><code>CONFLICT_WAIT_SECONDS</code></td><td>Çakışma bekleme süresi (sn)</td><td>NUMBER</td></tr>
+<tr><td><code>CRM_RELEASE_DATE</code></td><td>CRM sürüm tarihi</td><td>DATE</td></tr>
+<tr><td><code>CRM_TSTMP</code></td><td>CRM zaman damgası</td><td>DATE</td></tr>
+<tr><td><code>INCREMENT_DATES</code></td><td>Tarihleri artır</td><td>VARCHAR2</td></tr>
+<tr><td><code>LFILE_SIZE</code></td><td>Günlük dosyası boyutu</td><td>NUMBER</td></tr>
+<tr><td><code>OFILE_SIZE</code></td><td>Çıktı dosyası boyutu</td><td>NUMBER</td></tr>
+<tr><td><code>ORACLE_PROCESS_ID</code></td><td>İşletim sistemi süreci</td><td>NUMBER</td></tr>
+<tr><td><code>ORACLE_SESSION_ID</code></td><td>Veritabanı oturumu</td><td>NUMBER</td></tr>
+<tr><td><code>REQUEST_TYPE</code></td><td>İstek türü</td><td>VARCHAR2</td></tr>
+<tr><td><code>RESPONSIBILITY_APPLICATION_ID</code></td><td>Sorumluluğun uygulaması</td><td>NUMBER</td></tr>
+<tr><td><code>OS_PROCESS_ID</code></td><td>İşletim sistemi süreç kimliği</td><td>NUMBER</td></tr>
+<tr><td><code>PRIORITY</code></td><td>Öncelik</td><td>NUMBER</td></tr>
+<tr><td><code>ENABLE_TRACE</code></td><td>İzleme (trace) açık mı? *</td><td>VARCHAR2</td></tr>
+<tr><td><code>LAST_UPDATED_BY</code></td><td>Son değiştiren kullanıcı</td><td>NUMBER</td></tr>
+<tr><td><code>LAST_UPDATE_DATE</code></td><td>Son değişiklik tarihi</td><td>DATE</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>REQUESTED_BY</code></td><td><a href="FND_USER.html"><code>FND_USER</code></a></td><td>USER_ID ile eşleşir</td></tr>
+<tr><td><code>PROGRAM_APPLICATION_ID</code></td><td><a href="FND_APPLICATION.html"><code>FND_APPLICATION</code></a></td><td>APPLICATION_ID ile eşleşir</td></tr>
+<tr><td><code>PARENT_REQUEST_ID</code></td><td><a href="FND_CONCURRENT_REQUESTS.html"><code>FND_CONCURRENT_REQUESTS</code></a></td><td>REQUEST_ID ile eşleşir (aynı tablo)</td></tr>
+<tr><td><code>RESPONSIBILITY_APPLICATION_ID</code></td><td><a href="FND_APPLICATION.html"><code>FND_APPLICATION</code></a></td><td>APPLICATION_ID ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/moduller/22-sistem.md#fnd_concurrent_requests">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo ve alan adları herkese açık EBS sorgularından derlendi, açıklamalar bu rehber için yazıldı. Tipler tahminidir, alan listeleri eksiksiz değildir. Oracle'ın resmî dokümanı değildir. Oracle ve E-Business Suite, Oracle'ın markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/FND_CONCURRENT_REQUESTS.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

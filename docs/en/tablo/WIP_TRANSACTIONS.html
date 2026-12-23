@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WIP_TRANSACTIONS table: Resource and cost transactions | Oracle EBS</title>
+<meta name="description" content="Oracle EBS table WIP_TRANSACTIONS: Resource and cost transactions. Descriptions and types of its 33 fields: TRANSACTION_ID, WIP_ENTITY_ID, OPERATION_SEQ_NUM, TRANSACTION_DATE, TRANSACTION_TYPE, DEPARTMENT_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/WIP_TRANSACTIONS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/WIP_TRANSACTIONS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/WIP_TRANSACTIONS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Table Guide", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "WIP_TRANSACTIONS", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/WIP_TRANSACTIONS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Table Guide</a> / <a href="../tablolar.html#m15">Manufacturing (WIP and BOM)</a></nav>
+<h1><code>WIP_TRANSACTIONS</code> table</h1>
+<p>Resource and cost transactions. Part of the Manufacturing (WIP and BOM) module in the Oracle EBS database.</p>
+<p class="not">Fields seen in queries, without a description: <code>COMPLETION_TRANSACTION_ID</code></p>
+<p>Primary key: <code>TRANSACTION_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>TRANSACTION_ID</code></td><td>Transaction</td><td>NUMBER</td></tr>
+<tr><td><code>WIP_ENTITY_ID</code></td><td>Job (work order)</td><td>NUMBER</td></tr>
+<tr><td><code>OPERATION_SEQ_NUM</code></td><td>Operation sequence number</td><td>NUMBER</td></tr>
+<tr><td><code>TRANSACTION_DATE</code></td><td>Transaction date</td><td>DATE</td></tr>
+<tr><td><code>TRANSACTION_TYPE</code></td><td>Transaction type</td><td>VARCHAR2</td></tr>
+<tr><td><code>DEPARTMENT_ID</code></td><td>Department</td><td>NUMBER</td></tr>
+<tr><td><code>ORGANIZATION_ID</code></td><td>Organization</td><td>NUMBER</td></tr>
+<tr><td><code>RESOURCE_SEQ_NUM</code></td><td>Resource sequence number</td><td>NUMBER</td></tr>
+<tr><td><code>PO_HEADER_ID</code></td><td>Purchase order header</td><td>NUMBER</td></tr>
+<tr><td><code>PRIMARY_QUANTITY</code></td><td>Quantity (primary unit)</td><td>NUMBER</td></tr>
+<tr><td><code>RCV_TRANSACTION_ID</code></td><td>Receiving transaction</td><td>NUMBER</td></tr>
+<tr><td><code>RESOURCE_ID</code></td><td>Resource (person, machine or labour)</td><td>NUMBER</td></tr>
+<tr><td><code>STANDARD_RATE_FLAG</code></td><td>Standard rate flag</td><td>VARCHAR2</td></tr>
+<tr><td><code>ACTUAL_RESOURCE_RATE</code></td><td>Actual resource rate</td><td>NUMBER</td></tr>
+<tr><td><code>ACCT_PERIOD_ID</code></td><td>Account period</td><td>NUMBER</td></tr>
+<tr><td><code>LINE_ID</code></td><td>Production line</td><td>NUMBER</td></tr>
+<tr><td><code>STANDARD_RESOURCE_RATE</code></td><td>Standard resource rate</td><td>NUMBER</td></tr>
+<tr><td><code>TRANSACTION_QUANTITY</code></td><td>Transaction quantity</td><td>NUMBER</td></tr>
+<tr><td><code>TRANSACTION_UOM</code></td><td>Transaction unit</td><td>VARCHAR2</td></tr>
+<tr><td><code>ACTIVITY_ID</code></td><td>Activity</td><td>NUMBER</td></tr>
+<tr><td><code>AUTOCHARGE_TYPE</code></td><td>Autocharge type</td><td>VARCHAR2</td></tr>
+<tr><td><code>PO_LINE_ID</code></td><td>Purchase order line</td><td>NUMBER</td></tr>
+<tr><td><code>BASIS_TYPE</code></td><td>Basis type (item, lot)</td><td>VARCHAR2</td></tr>
+<tr><td><code>EMPLOYEE_ID</code></td><td>Employee</td><td>NUMBER</td></tr>
+<tr><td><code>MOVE_TRANSACTION_ID</code></td><td>Move transaction</td><td>NUMBER</td></tr>
+<tr><td><code>PM_COST_COLLECTED</code></td><td>Source product cost collected</td><td>VARCHAR2</td></tr>
+<tr><td><code>PROJECT_ID</code></td><td>Project</td><td>NUMBER</td></tr>
+<tr><td><code>REFERENCE</code></td><td>Reference</td><td>VARCHAR2</td></tr>
+<tr><td><code>SOURCE_CODE</code></td><td>Source code</td><td>VARCHAR2</td></tr>
+<tr><td><code>TASK_ID</code></td><td>Task</td><td>NUMBER</td></tr>
+<tr><td><code>USAGE_RATE_OR_AMOUNT</code></td><td>Usage rate or amount</td><td>NUMBER</td></tr>
+<tr><td><code>CREATED_BY</code></td><td>Created by</td><td>NUMBER</td></tr>
+<tr><td><code>CREATION_DATE</code></td><td>Creation date</td><td>DATE</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>WIP_ENTITY_ID</code></td><td><a href="WIP_ENTITIES.html"><code>WIP_ENTITIES</code></a></td><td>matches WIP_ENTITY_ID</td></tr>
+<tr><td><code>DEPARTMENT_ID</code></td><td><a href="BOM_DEPARTMENTS.html"><code>BOM_DEPARTMENTS</code></a></td><td>matches DEPARTMENT_ID</td></tr>
+<tr><td><code>PO_HEADER_ID</code></td><td><a href="PO_HEADERS_ALL.html"><code>PO_HEADERS_ALL</code></a></td><td>matches PO_HEADER_ID</td></tr>
+<tr><td><code>RESOURCE_ID</code></td><td><a href="BOM_RESOURCES.html"><code>BOM_RESOURCES</code></a></td><td>matches RESOURCE_ID</td></tr>
+<tr><td><code>PO_LINE_ID</code></td><td><a href="PO_LINES_ALL.html"><code>PO_LINES_ALL</code></a></td><td>matches PO_LINE_ID</td></tr>
+<tr><td><code>EMPLOYEE_ID</code></td><td><a href="PER_ALL_PEOPLE_F.html"><code>PER_ALL_PEOPLE_F</code></a></td><td>matches PERSON_ID</td></tr>
+<tr><td><code>PROJECT_ID</code></td><td><a href="PA_PROJECTS_ALL.html"><code>PA_PROJECTS_ALL</code></a></td><td>matches PROJECT_ID</td></tr>
+<tr><td><code>TASK_ID</code></td><td><a href="PA_TASKS.html"><code>PA_TASKS</code></a></td><td>matches TASK_ID</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="WIP_TRANSACTION_ACCOUNTS.html"><code>WIP_TRANSACTION_ACCOUNTS</code></a></p>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/en/modules/16-uretim.md#wip_transactions">Open on GitHub</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Table and field names were collected from public EBS queries; the descriptions were written for this guide. Types are estimates and field lists are not complete. Not official Oracle documentation. Oracle and E-Business Suite are trademarks of Oracle.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/WIP_TRANSACTIONS.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

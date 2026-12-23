@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GL_DAILY_RATES tablosu: Günlük döviz kurları | Oracle EBS</title>
+<meta name="description" content="Oracle EBS GL_DAILY_RATES tablosu: Günlük döviz kurları. 7 alanın Türkçe açıklaması ve tipi: CONVERSION_TYPE, CONVERSION_RATE, TO_CURRENCY, FROM_CURRENCY, CONVERSION_DATE, CREATED_BY.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/GL_DAILY_RATES.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/GL_DAILY_RATES.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/GL_DAILY_RATES.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Tablo Rehberi", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "GL_DAILY_RATES", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/GL_DAILY_RATES.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Tablo Rehberi</a> / <a href="../tablolar.html#m0">Genel Muhasebe (GL)</a></nav>
+<h1><code>GL_DAILY_RATES</code> tablosu</h1>
+<p>Günlük döviz kurları. Oracle EBS veritabanında, Genel Muhasebe (GL) modülünde yer alır.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>CONVERSION_TYPE</code></td><td>Kur türü</td><td>VARCHAR2</td></tr>
+<tr><td><code>CONVERSION_RATE</code></td><td>Döviz kuru</td><td>NUMBER</td></tr>
+<tr><td><code>TO_CURRENCY</code></td><td>Hedef para birimi</td><td>VARCHAR2</td></tr>
+<tr><td><code>FROM_CURRENCY</code></td><td>Kaynak para birimi</td><td>VARCHAR2</td></tr>
+<tr><td><code>CONVERSION_DATE</code></td><td>Kur tarihi</td><td>DATE</td></tr>
+<tr><td><code>CREATED_BY</code></td><td>Oluşturan kullanıcı</td><td>NUMBER</td></tr>
+<tr><td><code>CREATION_DATE</code></td><td>Oluşturulma tarihi</td><td>DATE</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>TO_CURRENCY</code></td><td><a href="FND_CURRENCIES.html"><code>FND_CURRENCIES</code></a></td><td>CURRENCY_CODE ile eşleşir</td></tr>
+<tr><td><code>FROM_CURRENCY</code></td><td><a href="FND_CURRENCIES.html"><code>FND_CURRENCIES</code></a></td><td>CURRENCY_CODE ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/moduller/01-genel-muhasebe.md#gl_daily_rates">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo ve alan adları herkese açık EBS sorgularından derlendi, açıklamalar bu rehber için yazıldı. Tipler tahminidir, alan listeleri eksiksiz değildir. Oracle'ın resmî dokümanı değildir. Oracle ve E-Business Suite, Oracle'ın markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/GL_DAILY_RATES.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

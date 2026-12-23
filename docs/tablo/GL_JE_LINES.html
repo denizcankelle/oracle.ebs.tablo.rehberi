@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GL_JE_LINES tablosu: Yevmiye fişi satırları | Oracle EBS</title>
+<meta name="description" content="Oracle EBS GL_JE_LINES tablosu: Yevmiye fişi satırları. 30 alanın Türkçe açıklaması ve tipi: JE_HEADER_ID, JE_LINE_NUM, ACCOUNTED_CR, ACCOUNTED_DR, ENTERED_CR, ENTERED_DR.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/GL_JE_LINES.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/GL_JE_LINES.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/GL_JE_LINES.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Tablo Rehberi", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "GL_JE_LINES", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/GL_JE_LINES.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Tablo Rehberi</a> / <a href="../tablolar.html#m0">Genel Muhasebe (GL)</a></nav>
+<h1><code>GL_JE_LINES</code> tablosu</h1>
+<p>Yevmiye fişi satırları. Oracle EBS veritabanında, Genel Muhasebe (GL) modülünde yer alır.</p>
+<p class="not">Sorgularda görülen, açıklaması yazılmayan alanlar: <code>REFERENCE_10</code>, <code>STAT_AMOUNT</code>, <code>SUBLEDGER_DOC_SEQUENCE_ID</code></p>
+<p>Birincil anahtar: <code>JE_HEADER_ID, JE_LINE_NUM</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>JE_HEADER_ID</code></td><td>Yevmiye fişi</td><td>NUMBER</td></tr>
+<tr><td><code>JE_LINE_NUM</code></td><td>Yevmiye satır numarası</td><td>NUMBER</td></tr>
+<tr><td><code>ACCOUNTED_CR</code></td><td>Alacak (defter para birimi)</td><td>NUMBER</td></tr>
+<tr><td><code>ACCOUNTED_DR</code></td><td>Borç (defter para birimi)</td><td>NUMBER</td></tr>
+<tr><td><code>ENTERED_CR</code></td><td>Alacak (işlem para birimi)</td><td>NUMBER</td></tr>
+<tr><td><code>ENTERED_DR</code></td><td>Borç (işlem para birimi)</td><td>NUMBER</td></tr>
+<tr><td><code>CODE_COMBINATION_ID</code></td><td>Hesap birleşimi kimliği</td><td>NUMBER</td></tr>
+<tr><td><code>DESCRIPTION</code></td><td>Açıklama</td><td>VARCHAR2</td></tr>
+<tr><td><code>PERIOD_NAME</code></td><td>Dönem adı</td><td>VARCHAR2</td></tr>
+<tr><td><code>EFFECTIVE_DATE</code></td><td>Yürürlük tarihi</td><td>DATE</td></tr>
+<tr><td><code>LEDGER_ID</code></td><td>Defter</td><td>NUMBER</td></tr>
+<tr><td><code>STATUS</code></td><td>Durum (P deftere işlendi, U işlenmedi)</td><td>VARCHAR2</td></tr>
+<tr><td><code>TAX_CODE_ID</code></td><td>Vergi kodu kimliği</td><td>NUMBER</td></tr>
+<tr><td><code>CONTEXT</code></td><td>Bağlam</td><td>VARCHAR2</td></tr>
+<tr><td><code>SUBLEDGER_DOC_SEQUENCE_VALUE</code></td><td>Alt defter belge sıra numarası</td><td>NUMBER</td></tr>
+<tr><td><code>REFERENCE_6</code></td><td>Referans 6 (alt defter)</td><td>VARCHAR2</td></tr>
+<tr><td><code>AMOUNT_INCLUDES_TAX_FLAG</code></td><td>Tutara vergi dahil mi?</td><td>VARCHAR2</td></tr>
+<tr><td><code>JGZZ_RECON_DATE_11I</code></td><td>Mutabakat tarihi (11i)</td><td>DATE</td></tr>
+<tr><td><code>JGZZ_RECON_REF_11I</code></td><td>Mutabakat referansı (11i)</td><td>VARCHAR2</td></tr>
+<tr><td><code>REFERENCE_5</code></td><td>Referans 5 (alt defter)</td><td>VARCHAR2</td></tr>
+<tr><td><code>REFERENCE_8</code></td><td>Referans 8 (alt defter)</td><td>VARCHAR2</td></tr>
+<tr><td><code>TAXABLE_LINE_FLAG</code></td><td>Vergilendirilebilir satır mı?</td><td>VARCHAR2</td></tr>
+<tr><td><code>TAX_LINE_FLAG</code></td><td>Vergi satırı mı?</td><td>VARCHAR2</td></tr>
+<tr><td><code>TAX_TYPE_CODE</code></td><td>Vergi türü</td><td>VARCHAR2</td></tr>
+<tr><td><code>GL_SL_LINK_ID</code></td><td>Alt defter bağlantı numarası</td><td>NUMBER</td></tr>
+<tr><td><code>REFERENCE_2</code></td><td>Referans 2 (alt defter)</td><td>VARCHAR2</td></tr>
+<tr><td><code>CREATED_BY</code></td><td>Oluşturan kullanıcı</td><td>NUMBER</td></tr>
+<tr><td><code>CREATION_DATE</code></td><td>Oluşturulma tarihi</td><td>DATE</td></tr>
+<tr><td><code>LAST_UPDATED_BY</code></td><td>Son değiştiren kullanıcı</td><td>NUMBER</td></tr>
+<tr><td><code>LAST_UPDATE_DATE</code></td><td>Son değişiklik tarihi</td><td>DATE</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>JE_HEADER_ID</code></td><td><a href="GL_JE_HEADERS.html"><code>GL_JE_HEADERS</code></a></td><td>JE_HEADER_ID ile eşleşir</td></tr>
+<tr><td><code>CODE_COMBINATION_ID</code></td><td><a href="GL_CODE_COMBINATIONS.html"><code>GL_CODE_COMBINATIONS</code></a></td><td>CODE_COMBINATION_ID ile eşleşir</td></tr>
+<tr><td><code>LEDGER_ID</code></td><td><a href="GL_LEDGERS.html"><code>GL_LEDGERS</code></a></td><td>LEDGER_ID ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/moduller/01-genel-muhasebe.md#gl_je_lines">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo ve alan adları herkese açık EBS sorgularından derlendi, açıklamalar bu rehber için yazıldı. Tipler tahminidir, alan listeleri eksiksiz değildir. Oracle'ın resmî dokümanı değildir. Oracle ve E-Business Suite, Oracle'ın markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/GL_JE_LINES.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

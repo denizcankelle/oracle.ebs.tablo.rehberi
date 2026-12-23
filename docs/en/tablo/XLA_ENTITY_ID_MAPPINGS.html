@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>XLA_ENTITY_ID_MAPPINGS table: Mapping of identifier columns to source fields | Oracle EBS</title>
+<meta name="description" content="Oracle EBS table XLA_ENTITY_ID_MAPPINGS: Mapping of identifier columns to source fields. Descriptions and types of its 6 fields: APPLICATION_ID, ENTITY_CODE, SOURCE_ID_COL_NAME_2, TRANSACTION_ID_COL_NAME_2, SOURCE_ID_COL_NAME_1, TRANSACTION_ID_COL_NAME_1.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/XLA_ENTITY_ID_MAPPINGS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/XLA_ENTITY_ID_MAPPINGS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/XLA_ENTITY_ID_MAPPINGS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Table Guide", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "XLA_ENTITY_ID_MAPPINGS", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/XLA_ENTITY_ID_MAPPINGS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Table Guide</a> / <a href="../tablolar.html#m1">Subledger Accounting (XLA)</a></nav>
+<h1><code>XLA_ENTITY_ID_MAPPINGS</code> table</h1>
+<p>Mapping of identifier columns to source fields. Part of the Subledger Accounting (XLA) module in the Oracle EBS database.</p>
+<p class="not">Fields seen in queries, without a description: <code>SOURCE_ID_COL_NAME_3</code>, <code>SOURCE_ID_COL_NAME_4</code>, <code>TRANSACTION_ID_COL_NAME_3</code>, <code>TRANSACTION_ID_COL_NAME_4</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>APPLICATION_ID</code></td><td>Application</td><td>NUMBER</td></tr>
+<tr><td><code>ENTITY_CODE</code></td><td>Entity code (kind of source document)</td><td>VARCHAR2</td></tr>
+<tr><td><code>SOURCE_ID_COL_NAME_2</code></td><td>Column that holds source ID 2</td><td>VARCHAR2</td></tr>
+<tr><td><code>TRANSACTION_ID_COL_NAME_2</code></td><td>ID column 2 in the source table</td><td>VARCHAR2</td></tr>
+<tr><td><code>SOURCE_ID_COL_NAME_1</code></td><td>Column that holds source ID 1 (such as SOURCE_ID_INT_1)</td><td>VARCHAR2</td></tr>
+<tr><td><code>TRANSACTION_ID_COL_NAME_1</code></td><td>ID column 1 in the source table (such as INVOICE_ID)</td><td>VARCHAR2</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>APPLICATION_ID</code></td><td><a href="FND_APPLICATION.html"><code>FND_APPLICATION</code></a></td><td>matches APPLICATION_ID</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/en/modules/02-alt-defter.md#xla_entity_id_mappings">Open on GitHub</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Table and field names were collected from public EBS queries; the descriptions were written for this guide. Types are estimates and field lists are not complete. Not official Oracle documentation. Oracle and E-Business Suite are trademarks of Oracle.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/XLA_ENTITY_ID_MAPPINGS.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

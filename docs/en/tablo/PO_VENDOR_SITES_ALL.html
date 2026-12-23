@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PO_VENDOR_SITES_ALL table: Supplier sites of release 11i (a view in release 12) | Oracle EBS</title>
+<meta name="description" content="Oracle EBS table PO_VENDOR_SITES_ALL: Supplier sites of release 11i (a view in release 12). Descriptions and types of its 22 fields: VENDOR_SITE_CODE, VENDOR_SITE_ID, VENDOR_ID, ADDRESS_LINE1, CITY, STATE.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/PO_VENDOR_SITES_ALL.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/PO_VENDOR_SITES_ALL.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/PO_VENDOR_SITES_ALL.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Table Guide", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PO_VENDOR_SITES_ALL", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/PO_VENDOR_SITES_ALL.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Table Guide</a> / <a href="../tablolar.html#m3">Suppliers and Payment Setup</a></nav>
+<h1><code>PO_VENDOR_SITES_ALL</code> table</h1>
+<p>Supplier sites of release 11i (a view in release 12). Part of the Suppliers and Payment Setup module in the Oracle EBS database.</p>
+<p class="not">In release 12 the records are in <code>AP_SUPPLIER_SITES_ALL</code>; this name is kept for backward compatibility.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>VENDOR_SITE_CODE</code></td><td>Vendor site code</td><td>VARCHAR2</td></tr>
+<tr><td><code>VENDOR_SITE_ID</code></td><td>Vendor site</td><td>NUMBER</td></tr>
+<tr><td><code>VENDOR_ID</code></td><td>Vendor</td><td>NUMBER</td></tr>
+<tr><td><code>ADDRESS_LINE1</code></td><td>Address, line 1</td><td>VARCHAR2</td></tr>
+<tr><td><code>CITY</code></td><td>City</td><td>VARCHAR2</td></tr>
+<tr><td><code>STATE</code></td><td>State</td><td>VARCHAR2</td></tr>
+<tr><td><code>ZIP</code></td><td>ZIP code</td><td>VARCHAR2</td></tr>
+<tr><td><code>ADDRESS_LINE2</code></td><td>Address, line 2</td><td>VARCHAR2</td></tr>
+<tr><td><code>ADDRESS_LINE3</code></td><td>Address, line 3</td><td>VARCHAR2</td></tr>
+<tr><td><code>ADDRESS_LINE4</code></td><td>Address, line 4</td><td>VARCHAR2</td></tr>
+<tr><td><code>AREA_CODE</code></td><td>Phone area code</td><td>VARCHAR2</td></tr>
+<tr><td><code>COUNTRY</code></td><td>Country</td><td>VARCHAR2</td></tr>
+<tr><td><code>COUNTY</code></td><td>County</td><td>VARCHAR2</td></tr>
+<tr><td><code>EMAIL_ADDRESS</code></td><td>Email address</td><td>VARCHAR2</td></tr>
+<tr><td><code>FAX</code></td><td>Fax</td><td>VARCHAR2</td></tr>
+<tr><td><code>FAX_AREA_CODE</code></td><td>Fax area code</td><td>VARCHAR2</td></tr>
+<tr><td><code>PAY_SITE_FLAG</code></td><td>Payment site flag</td><td>VARCHAR2</td></tr>
+<tr><td><code>PHONE</code></td><td>Phone</td><td>VARCHAR2</td></tr>
+<tr><td><code>PROVINCE</code></td><td>Province</td><td>VARCHAR2</td></tr>
+<tr><td><code>PURCHASING_SITE_FLAG</code></td><td>Purchasing site flag</td><td>VARCHAR2</td></tr>
+<tr><td><code>SUPPLIER_NOTIF_METHOD</code></td><td>Supplier notif method</td><td>VARCHAR2</td></tr>
+<tr><td><code>CREATION_DATE</code></td><td>Creation date</td><td>DATE</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>VENDOR_SITE_ID</code></td><td><a href="AP_SUPPLIER_SITES_ALL.html"><code>AP_SUPPLIER_SITES_ALL</code></a></td><td>matches VENDOR_SITE_ID</td></tr>
+<tr><td><code>VENDOR_ID</code></td><td><a href="AP_SUPPLIERS.html"><code>AP_SUPPLIERS</code></a></td><td>matches VENDOR_ID</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/en/modules/04-tedarikci.md#po_vendor_sites_all">Open on GitHub</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Table and field names were collected from public EBS queries; the descriptions were written for this guide. Types are estimates and field lists are not complete. Not official Oracle documentation. Oracle and E-Business Suite are trademarks of Oracle.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/PO_VENDOR_SITES_ALL.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

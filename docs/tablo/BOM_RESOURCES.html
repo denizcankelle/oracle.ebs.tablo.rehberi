@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BOM_RESOURCES tablosu: Kaynaklar (makine, işçilik) | Oracle EBS</title>
+<meta name="description" content="Oracle EBS BOM_RESOURCES tablosu: Kaynaklar (makine, işçilik). 17 alanın Türkçe açıklaması ve tipi: RESOURCE_ID, RESOURCE_CODE, UNIT_OF_MEASURE, COST_ELEMENT_ID, DESCRIPTION, ORGANIZATION_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/BOM_RESOURCES.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/BOM_RESOURCES.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/BOM_RESOURCES.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Tablo Rehberi", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "BOM_RESOURCES", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/BOM_RESOURCES.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Tablo Rehberi</a> / <a href="../tablolar.html#m15">Üretim (WIP ve BOM)</a></nav>
+<h1><code>BOM_RESOURCES</code> tablosu</h1>
+<p>Kaynaklar (makine, işçilik). Oracle EBS veritabanında, Üretim (WIP ve BOM) modülünde yer alır.</p>
+<p class="not">Sorgularda görülen, açıklaması yazılmayan alanlar: <code>RATE_VARIANCE_ACCOUNT</code></p>
+<p>Birincil anahtar: <code>RESOURCE_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>RESOURCE_ID</code></td><td>Kaynak (kişi, makine veya işçilik)</td><td>NUMBER</td></tr>
+<tr><td><code>RESOURCE_CODE</code></td><td>Üretim kaynağı kodu</td><td>VARCHAR2</td></tr>
+<tr><td><code>UNIT_OF_MEASURE</code></td><td>Ölçü birimi</td><td>VARCHAR2</td></tr>
+<tr><td><code>COST_ELEMENT_ID</code></td><td>Maliyet unsuru kimliği</td><td>NUMBER</td></tr>
+<tr><td><code>DESCRIPTION</code></td><td>Açıklama</td><td>VARCHAR2</td></tr>
+<tr><td><code>ORGANIZATION_ID</code></td><td>Organizasyon</td><td>NUMBER</td></tr>
+<tr><td><code>ALLOW_COSTS_FLAG</code></td><td>Maliyet girilebilir mi?</td><td>VARCHAR2</td></tr>
+<tr><td><code>DISABLE_DATE</code></td><td>Devre dışı kalma tarihi</td><td>DATE</td></tr>
+<tr><td><code>PURCHASE_ITEM_ID</code></td><td>Satın alınan stok</td><td>NUMBER</td></tr>
+<tr><td><code>RESOURCE_TYPE</code></td><td>Kaynak türü</td><td>VARCHAR2</td></tr>
+<tr><td><code>ABSORPTION_ACCOUNT</code></td><td>Genel gider dağıtım hesabı</td><td>NUMBER</td></tr>
+<tr><td><code>DEFAULT_ACTIVITY_ID</code></td><td>Varsayılan aktivite</td><td>NUMBER</td></tr>
+<tr><td><code>DEFAULT_BASIS_TYPE</code></td><td>Varsayılan esas türü</td><td>VARCHAR2</td></tr>
+<tr><td><code>AUTOCHARGE_TYPE</code></td><td>Maliyet yükleme şekli</td><td>VARCHAR2</td></tr>
+<tr><td><code>FUNCTIONAL_CURRENCY_FLAG</code></td><td>Defter para birimiyle mi?</td><td>VARCHAR2</td></tr>
+<tr><td><code>COST_CODE_TYPE</code></td><td>Maliyet kodu türü</td><td>VARCHAR2</td></tr>
+<tr><td><code>STANDARD_RATE_FLAG</code></td><td>Standart ücret mi?</td><td>VARCHAR2</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>COST_ELEMENT_ID</code></td><td><a href="CST_COST_ELEMENTS.html"><code>CST_COST_ELEMENTS</code></a></td><td>COST_ELEMENT_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="CST_ITEM_COST_DETAILS.html"><code>CST_ITEM_COST_DETAILS</code></a>, <a href="CST_RESOURCE_COSTS.html"><code>CST_RESOURCE_COSTS</code></a>, <a href="WIP_OPERATION_RESOURCES.html"><code>WIP_OPERATION_RESOURCES</code></a>, <a href="WIP_TRANSACTIONS.html"><code>WIP_TRANSACTIONS</code></a>, <a href="BOM_OPERATION_RESOURCES.html"><code>BOM_OPERATION_RESOURCES</code></a>, <a href="BOM_DEPARTMENT_RESOURCES.html"><code>BOM_DEPARTMENT_RESOURCES</code></a></p>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/moduller/16-uretim.md#bom_resources">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo ve alan adları herkese açık EBS sorgularından derlendi, açıklamalar bu rehber için yazıldı. Tipler tahminidir, alan listeleri eksiksiz değildir. Oracle'ın resmî dokümanı değildir. Oracle ve E-Business Suite, Oracle'ın markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/BOM_RESOURCES.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

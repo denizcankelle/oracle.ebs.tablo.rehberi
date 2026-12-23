@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PO_REQ_DISTRIBUTIONS_ALL tablosu: Satınalma talebi dağıtımları | Oracle EBS</title>
+<meta name="description" content="Oracle EBS PO_REQ_DISTRIBUTIONS_ALL tablosu: Satınalma talebi dağıtımları. 19 alanın Türkçe açıklaması ve tipi: DISTRIBUTION_ID, REQUISITION_LINE_ID, PROJECT_ID, CODE_COMBINATION_ID, DISTRIBUTION_NUM, TASK_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/PO_REQ_DISTRIBUTIONS_ALL.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/PO_REQ_DISTRIBUTIONS_ALL.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/PO_REQ_DISTRIBUTIONS_ALL.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Tablo Rehberi", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PO_REQ_DISTRIBUTIONS_ALL", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/PO_REQ_DISTRIBUTIONS_ALL.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Tablo Rehberi</a> / <a href="../tablolar.html#m9">Satınalma (PO)</a></nav>
+<h1><code>PO_REQ_DISTRIBUTIONS_ALL</code> tablosu</h1>
+<p>Satınalma talebi dağıtımları. Oracle EBS veritabanında, Satınalma (PO) modülünde yer alır.</p>
+<p class="not">Bütün faaliyet birimlerini birlikte tutar: <code>ORG_ID</code> süzgeci yazın.</p>
+<p class="not">Sorgularda görülen, açıklaması yazılmayan alanlar: <code>PROJECT_ACCOUNTING_CONTEXT</code></p>
+<p>Birincil anahtar: <code>DISTRIBUTION_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>DISTRIBUTION_ID</code></td><td>Dağıtım kimliği</td><td>NUMBER</td></tr>
+<tr><td><code>REQUISITION_LINE_ID</code></td><td>Talep satırı</td><td>NUMBER</td></tr>
+<tr><td><code>PROJECT_ID</code></td><td>Proje</td><td>NUMBER</td></tr>
+<tr><td><code>CODE_COMBINATION_ID</code></td><td>Hesap birleşimi kimliği</td><td>NUMBER</td></tr>
+<tr><td><code>DISTRIBUTION_NUM</code></td><td>Dağıtım numarası</td><td>NUMBER</td></tr>
+<tr><td><code>TASK_ID</code></td><td>Görev</td><td>NUMBER</td></tr>
+<tr><td><code>REQ_LINE_QUANTITY</code></td><td>Talep dağıtım miktarı</td><td>NUMBER</td></tr>
+<tr><td><code>EXPENDITURE_ORGANIZATION_ID</code></td><td>Harcamayı yapan kuruluş</td><td>NUMBER</td></tr>
+<tr><td><code>EXPENDITURE_TYPE</code></td><td>Harcama türü</td><td>VARCHAR2</td></tr>
+<tr><td><code>GL_ENCUMBERED_DATE</code></td><td>Taahhüt muhasebe tarihi</td><td>DATE</td></tr>
+<tr><td><code>ORG_ID</code></td><td>Faaliyet birimi (org_id)</td><td>NUMBER</td></tr>
+<tr><td><code>ATTRIBUTE_CATEGORY</code></td><td>Açıklayıcı alan bağlamı</td><td>VARCHAR2</td></tr>
+<tr><td><code>ENCUMBERED_FLAG</code></td><td>Taahhüt edildi mi?</td><td>VARCHAR2</td></tr>
+<tr><td><code>EXPENDITURE_ITEM_DATE</code></td><td>Harcama tarihi</td><td>DATE</td></tr>
+<tr><td><code>NONRECOVERABLE_TAX</code></td><td>İndirilemeyen vergi</td><td>NUMBER</td></tr>
+<tr><td><code>PREVENT_ENCUMBRANCE_FLAG</code></td><td>Taahhüt kaydı engellensin mi?</td><td>VARCHAR2</td></tr>
+<tr><td><code>RECOVERABLE_TAX</code></td><td>İndirilebilir vergi *</td><td>NUMBER</td></tr>
+<tr><td><code>CREATION_DATE</code></td><td>Oluşturulma tarihi</td><td>DATE</td></tr>
+<tr><td><code>LAST_UPDATE_DATE</code></td><td>Son değişiklik tarihi</td><td>DATE</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>REQUISITION_LINE_ID</code></td><td><a href="PO_REQUISITION_LINES_ALL.html"><code>PO_REQUISITION_LINES_ALL</code></a></td><td>REQUISITION_LINE_ID ile eşleşir</td></tr>
+<tr><td><code>PROJECT_ID</code></td><td><a href="PA_PROJECTS_ALL.html"><code>PA_PROJECTS_ALL</code></a></td><td>PROJECT_ID ile eşleşir</td></tr>
+<tr><td><code>CODE_COMBINATION_ID</code></td><td><a href="GL_CODE_COMBINATIONS.html"><code>GL_CODE_COMBINATIONS</code></a></td><td>CODE_COMBINATION_ID ile eşleşir</td></tr>
+<tr><td><code>TASK_ID</code></td><td><a href="PA_TASKS.html"><code>PA_TASKS</code></a></td><td>TASK_ID ile eşleşir</td></tr>
+<tr><td><code>EXPENDITURE_TYPE</code></td><td><a href="PA_EXPENDITURE_TYPES.html"><code>PA_EXPENDITURE_TYPES</code></a></td><td>EXPENDITURE_TYPE ile eşleşir</td></tr>
+<tr><td><code>ORG_ID</code></td><td><a href="HR_OPERATING_UNITS.html"><code>HR_OPERATING_UNITS</code></a></td><td>ORGANIZATION_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="PO_DISTRIBUTIONS_ALL.html"><code>PO_DISTRIBUTIONS_ALL</code></a></p>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/moduller/10-satinalma.md#po_req_distributions_all">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo ve alan adları herkese açık EBS sorgularından derlendi, açıklamalar bu rehber için yazıldı. Tipler tahminidir, alan listeleri eksiksiz değildir. Oracle'ın resmî dokümanı değildir. Oracle ve E-Business Suite, Oracle'ın markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/PO_REQ_DISTRIBUTIONS_ALL.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

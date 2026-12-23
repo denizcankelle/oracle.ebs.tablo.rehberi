@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PO_HEADERS_ALL tablosu: Satınalma siparişi ve sözleşme başlıkları | Oracle EBS</title>
+<meta name="description" content="Oracle EBS PO_HEADERS_ALL tablosu: Satınalma siparişi ve sözleşme başlıkları. 39 alanın Türkçe açıklaması ve tipi: PO_HEADER_ID, VENDOR_ID, CURRENCY_CODE, ORG_ID, AGENT_ID, TYPE_LOOKUP_CODE.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/PO_HEADERS_ALL.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/PO_HEADERS_ALL.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/PO_HEADERS_ALL.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Tablo Rehberi", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PO_HEADERS_ALL", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/PO_HEADERS_ALL.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Tablo Rehberi</a> / <a href="../tablolar.html#m9">Satınalma (PO)</a></nav>
+<h1><code>PO_HEADERS_ALL</code> tablosu</h1>
+<p>Satınalma siparişi ve sözleşme başlıkları. Oracle EBS veritabanında, Satınalma (PO) modülünde yer alır.</p>
+<p class="not">Bütün faaliyet birimlerini birlikte tutar: <code>ORG_ID</code> süzgeci yazın.</p>
+<p class="not">Sorgularda görülen, açıklaması yazılmayan alanlar: <code>CAT_ADMIN_AUTH_ENABLED_FLAG</code>, <code>GLOBAL_AGREEMENT_FLAG</code>, <code>PO_HEADERS_ALL</code>, <code>RCV_SHIPMENT_HEADERS</code>, <code>RCV_TRANSACTIONS</code>, <code>XML_FLAG</code>, <code>XML_SEND_DATE</code></p>
+<p>Birincil anahtar: <code>PO_HEADER_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>PO_HEADER_ID</code></td><td>Satınalma siparişi (kimlik)</td><td>NUMBER</td></tr>
+<tr><td><code>VENDOR_ID</code></td><td>Tedarikçi</td><td>NUMBER</td></tr>
+<tr><td><code>CURRENCY_CODE</code></td><td>Para birimi</td><td>VARCHAR2</td></tr>
+<tr><td><code>ORG_ID</code></td><td>Faaliyet birimi (org_id)</td><td>NUMBER</td></tr>
+<tr><td><code>AGENT_ID</code></td><td>Satınalma sorumlusu</td><td>NUMBER</td></tr>
+<tr><td><code>TYPE_LOOKUP_CODE</code></td><td>Belge türü (STANDARD sipariş, BLANKET çerçeve, CONTRACT sözleşme, PLANNED planlı, QUOTATION, RFQ)</td><td>VARCHAR2</td></tr>
+<tr><td><code>AUTHORIZATION_STATUS</code></td><td>Onay durumu (INCOMPLETE, IN PROCESS, APPROVED, REQUIRES REAPPROVAL, REJECTED)</td><td>VARCHAR2</td></tr>
+<tr><td><code>VENDOR_SITE_ID</code></td><td>Tedarikçi adresi</td><td>NUMBER</td></tr>
+<tr><td><code>CLOSED_CODE</code></td><td>Kapanma durumu</td><td>VARCHAR2</td></tr>
+<tr><td><code>COMMENTS</code></td><td>Açıklamalar</td><td>VARCHAR2</td></tr>
+<tr><td><code>RATE</code></td><td>Oran veya kur</td><td>NUMBER</td></tr>
+<tr><td><code>APPROVED_DATE</code></td><td>Onay tarihi</td><td>DATE</td></tr>
+<tr><td><code>CANCEL_FLAG</code></td><td>İptal mi?</td><td>VARCHAR2</td></tr>
+<tr><td><code>APPROVED_FLAG</code></td><td>Onaylandı mı?</td><td>VARCHAR2</td></tr>
+<tr><td><code>RATE_DATE</code></td><td>Oran tarihi</td><td>DATE</td></tr>
+<tr><td><code>REVISION_NUM</code></td><td>Revizyon numarası</td><td>NUMBER</td></tr>
+<tr><td><code>SHIP_TO_LOCATION_ID</code></td><td>Teslim edilecek yer</td><td>NUMBER</td></tr>
+<tr><td><code>BILL_TO_LOCATION_ID</code></td><td>Fatura yeri</td><td>NUMBER</td></tr>
+<tr><td><code>DOCUMENT_CREATION_METHOD</code></td><td>Belgenin oluşturulma yöntemi</td><td>VARCHAR2</td></tr>
+<tr><td><code>TERMS_ID</code></td><td>Ödeme koşulu (borçlar)</td><td>NUMBER</td></tr>
+<tr><td><code>BLANKET_TOTAL_AMOUNT</code></td><td>Çerçeve sipariş toplamı</td><td>NUMBER</td></tr>
+<tr><td><code>CLM_DOCUMENT_NUMBER</code></td><td>Belge numarası (CLM)</td><td>VARCHAR2</td></tr>
+<tr><td><code>END_DATE</code></td><td>Bitiş tarihi</td><td>DATE</td></tr>
+<tr><td><code>START_DATE</code></td><td>Başlangıç tarihi</td><td>DATE</td></tr>
+<tr><td><code>WF_ITEM_KEY</code></td><td>İş akışı kaydının anahtarı</td><td>VARCHAR2</td></tr>
+<tr><td><code>ATTRIBUTE_CATEGORY</code></td><td>Açıklayıcı alan bağlamı</td><td>VARCHAR2</td></tr>
+<tr><td><code>CLOSED_DATE</code></td><td>Kapanma tarihi</td><td>DATE</td></tr>
+<tr><td><code>NOTE_TO_RECEIVER</code></td><td>Teslim alana not</td><td>VARCHAR2</td></tr>
+<tr><td><code>VENDOR_CONTACT_ID</code></td><td>Tedarikçi ilgili kişisi</td><td>NUMBER</td></tr>
+<tr><td><code>AMOUNT_LIMIT</code></td><td>Tutar sınırı</td><td>NUMBER</td></tr>
+<tr><td><code>NOTE_TO_VENDOR</code></td><td>Tedarikçiye not</td><td>VARCHAR2</td></tr>
+<tr><td><code>PAY_ON_CODE</code></td><td>Otomatik fatura koşulu</td><td>VARCHAR2</td></tr>
+<tr><td><code>RATE_TYPE</code></td><td>Oran türü</td><td>VARCHAR2</td></tr>
+<tr><td><code>WF_ITEM_TYPE</code></td><td>İş akışı kaydının türü *</td><td>VARCHAR2</td></tr>
+<tr><td><code>SEGMENT1</code></td><td>Sipariş veya sözleşme numarası</td><td>VARCHAR2</td></tr>
+<tr><td><code>CREATED_BY</code></td><td>Oluşturan kullanıcı</td><td>NUMBER</td></tr>
+<tr><td><code>CREATION_DATE</code></td><td>Oluşturulma tarihi</td><td>DATE</td></tr>
+<tr><td><code>LAST_UPDATED_BY</code></td><td>Son değiştiren kullanıcı</td><td>NUMBER</td></tr>
+<tr><td><code>LAST_UPDATE_DATE</code></td><td>Son değişiklik tarihi</td><td>DATE</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>VENDOR_ID</code></td><td><a href="AP_SUPPLIERS.html"><code>AP_SUPPLIERS</code></a></td><td>VENDOR_ID ile eşleşir</td></tr>
+<tr><td><code>CURRENCY_CODE</code></td><td><a href="FND_CURRENCIES.html"><code>FND_CURRENCIES</code></a></td><td>CURRENCY_CODE ile eşleşir</td></tr>
+<tr><td><code>ORG_ID</code></td><td><a href="HR_OPERATING_UNITS.html"><code>HR_OPERATING_UNITS</code></a></td><td>ORGANIZATION_ID ile eşleşir</td></tr>
+<tr><td><code>AGENT_ID</code></td><td><a href="PO_AGENTS.html"><code>PO_AGENTS</code></a></td><td>AGENT_ID ile eşleşir</td></tr>
+<tr><td><code>VENDOR_SITE_ID</code></td><td><a href="AP_SUPPLIER_SITES_ALL.html"><code>AP_SUPPLIER_SITES_ALL</code></a></td><td>VENDOR_SITE_ID ile eşleşir</td></tr>
+<tr><td><code>SHIP_TO_LOCATION_ID</code></td><td><a href="HR_LOCATIONS_ALL.html"><code>HR_LOCATIONS_ALL</code></a></td><td>LOCATION_ID ile eşleşir</td></tr>
+<tr><td><code>TERMS_ID</code></td><td><a href="AP_TERMS_TL.html"><code>AP_TERMS_TL</code></a></td><td>TERM_ID ile eşleşir</td></tr>
+<tr><td><code>VENDOR_CONTACT_ID</code></td><td><a href="AP_SUPPLIER_CONTACTS.html"><code>AP_SUPPLIER_CONTACTS</code></a></td><td>VENDOR_CONTACT_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="AP_INVOICE_LINES_ALL.html"><code>AP_INVOICE_LINES_ALL</code></a>, <a href="PO_LINES_ALL.html"><code>PO_LINES_ALL</code></a>, <a href="PO_LINE_LOCATIONS_ALL.html"><code>PO_LINE_LOCATIONS_ALL</code></a>, <a href="PO_DISTRIBUTIONS_ALL.html"><code>PO_DISTRIBUTIONS_ALL</code></a>, <a href="PO_RELEASES_ALL.html"><code>PO_RELEASES_ALL</code></a>, <a href="PO_HEADERS_ARCHIVE_ALL.html"><code>PO_HEADERS_ARCHIVE_ALL</code></a>, <a href="PO_HEADERS_INTERFACE.html"><code>PO_HEADERS_INTERFACE</code></a>, <a href="RCV_SHIPMENT_LINES.html"><code>RCV_SHIPMENT_LINES</code></a>, <a href="RCV_TRANSACTIONS.html"><code>RCV_TRANSACTIONS</code></a>, <a href="MTL_SUPPLY.html"><code>MTL_SUPPLY</code></a>, <a href="WIP_TRANSACTIONS.html"><code>WIP_TRANSACTIONS</code></a></p>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/moduller/10-satinalma.md#po_headers_all">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo ve alan adları herkese açık EBS sorgularından derlendi, açıklamalar bu rehber için yazıldı. Tipler tahminidir, alan listeleri eksiksiz değildir. Oracle'ın resmî dokümanı değildir. Oracle ve E-Business Suite, Oracle'ın markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/PO_HEADERS_ALL.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AP_TAX_CODES_ALL tablosu: 11i vergi kodları | Oracle EBS</title>
+<meta name="description" content="Oracle EBS AP_TAX_CODES_ALL tablosu: 11i vergi kodları. 10 alanın Türkçe açıklaması ve tipi: NAME, TAX_ID, AWT_VENDOR_ID, AWT_VENDOR_SITE_ID, TAX_TYPE, TAX_RATE.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/AP_TAX_CODES_ALL.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/AP_TAX_CODES_ALL.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/AP_TAX_CODES_ALL.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Tablo Rehberi", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "AP_TAX_CODES_ALL", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/AP_TAX_CODES_ALL.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Tablo Rehberi</a> / <a href="../tablolar.html#m2">Borçlar (AP)</a></nav>
+<h1><code>AP_TAX_CODES_ALL</code> tablosu</h1>
+<p>11i vergi kodları. Oracle EBS veritabanında, Borçlar (AP) modülünde yer alır.</p>
+<p class="not">Bütün faaliyet birimlerini birlikte tutar: <code>ORG_ID</code> süzgeci yazın.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>NAME</code></td><td>Vergi kodu adı</td><td>VARCHAR2</td></tr>
+<tr><td><code>TAX_ID</code></td><td>Vergi kimliği</td><td>NUMBER</td></tr>
+<tr><td><code>AWT_VENDOR_ID</code></td><td>Stopajın ödendiği tedarikçi (vergi dairesi)</td><td>NUMBER</td></tr>
+<tr><td><code>AWT_VENDOR_SITE_ID</code></td><td>Vergi dairesi tedarikçi adresi</td><td>NUMBER</td></tr>
+<tr><td><code>TAX_TYPE</code></td><td>Vergi çeşidi *</td><td>VARCHAR2</td></tr>
+<tr><td><code>TAX_RATE</code></td><td>Vergi oranı *</td><td>NUMBER</td></tr>
+<tr><td><code>TAX_CODE_COMBINATION_ID</code></td><td>Vergi muhasebe hesabı *</td><td>NUMBER</td></tr>
+<tr><td><code>DESCRIPTION</code></td><td>Açıklama *</td><td>VARCHAR2</td></tr>
+<tr><td><code>INACTIVE_DATE</code></td><td>Pasif olma tarihi *</td><td>DATE</td></tr>
+<tr><td><code>ORG_ID</code></td><td>Faaliyet birimi (org_id) *</td><td>NUMBER</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>ORG_ID</code></td><td><a href="HR_OPERATING_UNITS.html"><code>HR_OPERATING_UNITS</code></a></td><td>ORGANIZATION_ID ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/moduller/03-borclar.md#ap_tax_codes_all">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo ve alan adları herkese açık EBS sorgularından derlendi, açıklamalar bu rehber için yazıldı. Tipler tahminidir, alan listeleri eksiksiz değildir. Oracle'ın resmî dokümanı değildir. Oracle ve E-Business Suite, Oracle'ın markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/AP_TAX_CODES_ALL.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

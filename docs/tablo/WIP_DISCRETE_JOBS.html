@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WIP_DISCRETE_JOBS tablosu: Kesikli iş emirleri | Oracle EBS</title>
+<meta name="description" content="Oracle EBS WIP_DISCRETE_JOBS tablosu: Kesikli iş emirleri. 46 alanın Türkçe açıklaması ve tipi: WIP_ENTITY_ID, ORGANIZATION_ID, STATUS_TYPE, PRIMARY_ITEM_ID, CLASS_CODE, DATE_CLOSED.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/WIP_DISCRETE_JOBS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/WIP_DISCRETE_JOBS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/WIP_DISCRETE_JOBS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Tablo Rehberi", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "WIP_DISCRETE_JOBS", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/WIP_DISCRETE_JOBS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Tablo Rehberi</a> / <a href="../tablolar.html#m15">Üretim (WIP ve BOM)</a></nav>
+<h1><code>WIP_DISCRETE_JOBS</code> tablosu</h1>
+<p>Kesikli iş emirleri. Oracle EBS veritabanında, Üretim (WIP ve BOM) modülünde yer alır.</p>
+<p class="not">Sorgularda görülen, açıklaması yazılmayan alanlar: <code>ACTIVITY_CAUSE</code>, <code>ACTIVITY_SOURCE</code>, <code>ACTIVITY_TYPE</code>, <code>ESTIMATION_STATUS</code>, <code>EST_SCRAP_ACCOUNT</code>, <code>ISSUE_ZERO_COST_FLAG</code>, <code>MAINTENANCE_OBJECT_SOURCE</code>, <code>NET_QUANTITY</code>, <code>SHUTDOWN_TYPE</code>, <code>WORK_ORDER_TYPE</code></p>
+<p>Birincil anahtar: <code>WIP_ENTITY_ID, ORGANIZATION_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>WIP_ENTITY_ID</code></td><td>İş emri</td><td>NUMBER</td></tr>
+<tr><td><code>ORGANIZATION_ID</code></td><td>Organizasyon</td><td>NUMBER</td></tr>
+<tr><td><code>STATUS_TYPE</code></td><td>Durum (1 serbest bırakılmadı, 3 serbest, 4 tamamlandı, 5 tamamlandı ve maliyete kapalı, 6 beklemede, 7 iptal, 12 kapalı)</td><td>NUMBER</td></tr>
+<tr><td><code>PRIMARY_ITEM_ID</code></td><td>Üretilen stok</td><td>NUMBER</td></tr>
+<tr><td><code>CLASS_CODE</code></td><td>Sınıf kodu</td><td>VARCHAR2</td></tr>
+<tr><td><code>DATE_CLOSED</code></td><td>Kapanış tarihi</td><td>DATE</td></tr>
+<tr><td><code>QUANTITY_COMPLETED</code></td><td>Tamamlanan miktar</td><td>NUMBER</td></tr>
+<tr><td><code>SCHEDULED_START_DATE</code></td><td>Planlanan başlangıç tarihi</td><td>DATE</td></tr>
+<tr><td><code>START_QUANTITY</code></td><td>Başlangıç miktarı</td><td>NUMBER</td></tr>
+<tr><td><code>DATE_COMPLETED</code></td><td>Tamamlandığı tarih</td><td>DATE</td></tr>
+<tr><td><code>DATE_RELEASED</code></td><td>Serbest bırakılma tarihi</td><td>DATE</td></tr>
+<tr><td><code>SCHEDULED_COMPLETION_DATE</code></td><td>Planlanan tamamlanma tarihi</td><td>DATE</td></tr>
+<tr><td><code>QUANTITY_SCRAPPED</code></td><td>Hurda miktarı</td><td>NUMBER</td></tr>
+<tr><td><code>PROJECT_ID</code></td><td>Proje</td><td>NUMBER</td></tr>
+<tr><td><code>JOB_TYPE</code></td><td>İş emri türü (1 standart, 3 standart dışı)</td><td>NUMBER</td></tr>
+<tr><td><code>LOT_NUMBER</code></td><td>Parti (lot) numarası</td><td>VARCHAR2</td></tr>
+<tr><td><code>MATERIAL_ACCOUNT</code></td><td>Malzeme hesabı</td><td>NUMBER</td></tr>
+<tr><td><code>OUTSIDE_PROCESSING_ACCOUNT</code></td><td>Fason hesabı</td><td>NUMBER</td></tr>
+<tr><td><code>OVERHEAD_ACCOUNT</code></td><td>Genel gider hesabı</td><td>NUMBER</td></tr>
+<tr><td><code>RESOURCE_ACCOUNT</code></td><td>Kaynak hesabı</td><td>NUMBER</td></tr>
+<tr><td><code>COMPLETION_SUBINVENTORY</code></td><td>Mamul giriş alt deposu</td><td>VARCHAR2</td></tr>
+<tr><td><code>DESCRIPTION</code></td><td>Açıklama</td><td>VARCHAR2</td></tr>
+<tr><td><code>FIRM_PLANNED_FLAG</code></td><td>Kesin planlı mı?</td><td>VARCHAR2</td></tr>
+<tr><td><code>MAINTENANCE_OBJECT_ID</code></td><td>Bakım nesnesi</td><td>NUMBER</td></tr>
+<tr><td><code>MAINTENANCE_OBJECT_TYPE</code></td><td>Bakım nesnesi türü</td><td>VARCHAR2</td></tr>
+<tr><td><code>MATERIAL_OVERHEAD_ACCOUNT</code></td><td>Malzeme genel gider hesabı</td><td>NUMBER</td></tr>
+<tr><td><code>SCHEDULE_GROUP_ID</code></td><td>Çizelge grubu</td><td>NUMBER</td></tr>
+<tr><td><code>TASK_ID</code></td><td>Görev</td><td>NUMBER</td></tr>
+<tr><td><code>WIP_SUPPLY_TYPE</code></td><td>Malzeme sağlama türü</td><td>NUMBER</td></tr>
+<tr><td><code>PRIORITY</code></td><td>Öncelik</td><td>NUMBER</td></tr>
+<tr><td><code>ASSET_GROUP_ID</code></td><td>Varlık grubu</td><td>NUMBER</td></tr>
+<tr><td><code>ASSET_NUMBER</code></td><td>Varlık numarası</td><td>VARCHAR2</td></tr>
+<tr><td><code>BOM_REVISION</code></td><td>Ürün ağacı revizyonu</td><td>VARCHAR2</td></tr>
+<tr><td><code>BUILD_SEQUENCE</code></td><td>Üretim sırası</td><td>NUMBER</td></tr>
+<tr><td><code>LINE_ID</code></td><td>Üretim hattı</td><td>NUMBER</td></tr>
+<tr><td><code>OWNING_DEPARTMENT</code></td><td>Sahip departman</td><td>VARCHAR2</td></tr>
+<tr><td><code>REBUILD_ITEM_ID</code></td><td>Yeniden kurulan stok</td><td>NUMBER</td></tr>
+<tr><td><code>SERIALIZATION_START_OP</code></td><td>Seri numarası başlama operasyonu</td><td>NUMBER</td></tr>
+<tr><td><code>COMPLETION_LOCATOR_ID</code></td><td>Mamul giriş konumu</td><td>NUMBER</td></tr>
+<tr><td><code>PM_SCHEDULE_ID</code></td><td>Bakım planı</td><td>NUMBER</td></tr>
+<tr><td><code>SOURCE_CODE</code></td><td>Kaynak kodu</td><td>VARCHAR2</td></tr>
+<tr><td><code>SOURCE_LINE_ID</code></td><td>Kaynak satır</td><td>NUMBER</td></tr>
+<tr><td><code>CREATED_BY</code></td><td>Oluşturan kullanıcı</td><td>NUMBER</td></tr>
+<tr><td><code>CREATION_DATE</code></td><td>Oluşturulma tarihi</td><td>DATE</td></tr>
+<tr><td><code>LAST_UPDATED_BY</code></td><td>Son değiştiren kullanıcı</td><td>NUMBER</td></tr>
+<tr><td><code>LAST_UPDATE_DATE</code></td><td>Son değişiklik tarihi</td><td>DATE</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>WIP_ENTITY_ID</code></td><td><a href="WIP_ENTITIES.html"><code>WIP_ENTITIES</code></a></td><td>WIP_ENTITY_ID ile eşleşir</td></tr>
+<tr><td><code>PRIMARY_ITEM_ID</code></td><td><a href="MTL_SYSTEM_ITEMS_B.html"><code>MTL_SYSTEM_ITEMS_B</code></a></td><td>INVENTORY_ITEM_ID ile eşleşir</td></tr>
+<tr><td><code>PROJECT_ID</code></td><td><a href="PA_PROJECTS_ALL.html"><code>PA_PROJECTS_ALL</code></a></td><td>PROJECT_ID ile eşleşir</td></tr>
+<tr><td><code>MATERIAL_ACCOUNT</code></td><td><a href="GL_CODE_COMBINATIONS.html"><code>GL_CODE_COMBINATIONS</code></a></td><td>CODE_COMBINATION_ID ile eşleşir</td></tr>
+<tr><td><code>TASK_ID</code></td><td><a href="PA_TASKS.html"><code>PA_TASKS</code></a></td><td>TASK_ID ile eşleşir</td></tr>
+<tr><td><code>LINE_ID</code></td><td><a href="WIP_LINES.html"><code>WIP_LINES</code></a></td><td>LINE_ID ile eşleşir</td></tr>
+<tr><td><code>COMPLETION_LOCATOR_ID</code></td><td><a href="MTL_ITEM_LOCATIONS.html"><code>MTL_ITEM_LOCATIONS</code></a></td><td>INVENTORY_LOCATION_ID ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/moduller/16-uretim.md#wip_discrete_jobs">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo ve alan adları herkese açık EBS sorgularından derlendi, açıklamalar bu rehber için yazıldı. Tipler tahminidir, alan listeleri eksiksiz değildir. Oracle'ın resmî dokümanı değildir. Oracle ve E-Business Suite, Oracle'ın markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/WIP_DISCRETE_JOBS.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

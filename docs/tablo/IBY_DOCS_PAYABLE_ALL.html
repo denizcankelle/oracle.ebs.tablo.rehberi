@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IBY_DOCS_PAYABLE_ALL tablosu: Ödenecek belgeler | Oracle EBS</title>
+<meta name="description" content="Oracle EBS IBY_DOCS_PAYABLE_ALL tablosu: Ödenecek belgeler. 13 alanın Türkçe açıklaması ve tipi: CALLING_APP_DOC_REF_NUMBER, CALLING_APP_DOC_UNIQUE_REF2, DOCUMENT_AMOUNT, DOCUMENT_CURRENCY_CODE, DOCUMENT_DATE, DOCUMENT_PAYABLE_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/IBY_DOCS_PAYABLE_ALL.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/IBY_DOCS_PAYABLE_ALL.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/IBY_DOCS_PAYABLE_ALL.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Tablo Rehberi", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "IBY_DOCS_PAYABLE_ALL", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/IBY_DOCS_PAYABLE_ALL.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Tablo Rehberi</a> / <a href="../tablolar.html#m3">Tedarikçi ve Ödeme Bilgileri</a></nav>
+<h1><code>IBY_DOCS_PAYABLE_ALL</code> tablosu</h1>
+<p>Ödenecek belgeler. Oracle EBS veritabanında, Tedarikçi ve Ödeme Bilgileri modülünde yer alır.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>CALLING_APP_DOC_REF_NUMBER</code></td><td>Kaynak belge numarası (fatura)</td><td>VARCHAR2</td></tr>
+<tr><td><code>CALLING_APP_DOC_UNIQUE_REF2</code></td><td>Kaynak belge kimliği 2 (fatura)</td><td>VARCHAR2</td></tr>
+<tr><td><code>DOCUMENT_AMOUNT</code></td><td>Belge tutarı</td><td>NUMBER</td></tr>
+<tr><td><code>DOCUMENT_CURRENCY_CODE</code></td><td>Belge para birimi</td><td>VARCHAR2</td></tr>
+<tr><td><code>DOCUMENT_DATE</code></td><td>Belge tarihi</td><td>DATE</td></tr>
+<tr><td><code>DOCUMENT_PAYABLE_ID</code></td><td>Ödenecek belge</td><td>NUMBER</td></tr>
+<tr><td><code>DOCUMENT_STATUS</code></td><td>Belgenin durumu</td><td>VARCHAR2</td></tr>
+<tr><td><code>DOCUMENT_TYPE</code></td><td>Belgenin türü</td><td>VARCHAR2</td></tr>
+<tr><td><code>PAYEE_PARTY_ID</code></td><td>Alıcının taraf kimliği</td><td>NUMBER</td></tr>
+<tr><td><code>PAYMENT_AMOUNT</code></td><td>Ödeme tutarı</td><td>NUMBER</td></tr>
+<tr><td><code>PAYMENT_CURRENCY_CODE</code></td><td>Ödeme para birimi</td><td>VARCHAR2</td></tr>
+<tr><td><code>PAYMENT_DATE</code></td><td>Ödemenin tarihi</td><td>DATE</td></tr>
+<tr><td><code>PAYMENT_SERVICE_REQUEST_ID</code></td><td>Ödeme işlem isteği</td><td>NUMBER</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>PAYMENT_CURRENCY_CODE</code></td><td><a href="FND_CURRENCIES.html"><code>FND_CURRENCIES</code></a></td><td>CURRENCY_CODE ile eşleşir</td></tr>
+<tr><td><code>PAYMENT_SERVICE_REQUEST_ID</code></td><td><a href="IBY_PAY_SERVICE_REQUESTS.html"><code>IBY_PAY_SERVICE_REQUESTS</code></a></td><td>PAYMENT_SERVICE_REQUEST_ID ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/moduller/04-tedarikci.md#iby_docs_payable_all">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo ve alan adları herkese açık EBS sorgularından derlendi, açıklamalar bu rehber için yazıldı. Tipler tahminidir, alan listeleri eksiksiz değildir. Oracle'ın resmî dokümanı değildir. Oracle ve E-Business Suite, Oracle'ın markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/IBY_DOCS_PAYABLE_ALL.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

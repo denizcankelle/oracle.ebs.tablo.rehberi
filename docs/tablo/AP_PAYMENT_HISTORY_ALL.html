@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AP_PAYMENT_HISTORY_ALL tablosu: Ödeme durum geçmişi | Oracle EBS</title>
+<meta name="description" content="Oracle EBS AP_PAYMENT_HISTORY_ALL tablosu: Ödeme durum geçmişi. 9 alanın Türkçe açıklaması ve tipi: CHECK_ID, TRANSACTION_TYPE, ACCOUNTING_DATE, POSTED_FLAG, PAYMENT_HISTORY_ID, ACCOUNTING_EVENT_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/AP_PAYMENT_HISTORY_ALL.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/AP_PAYMENT_HISTORY_ALL.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/AP_PAYMENT_HISTORY_ALL.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Tablo Rehberi", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "AP_PAYMENT_HISTORY_ALL", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/AP_PAYMENT_HISTORY_ALL.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Tablo Rehberi</a> / <a href="../tablolar.html#m2">Borçlar (AP)</a></nav>
+<h1><code>AP_PAYMENT_HISTORY_ALL</code> tablosu</h1>
+<p>Ödeme durum geçmişi. Oracle EBS veritabanında, Borçlar (AP) modülünde yer alır.</p>
+<p class="not">Bütün faaliyet birimlerini birlikte tutar: <code>ORG_ID</code> süzgeci yazın.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>CHECK_ID</code></td><td>Ödeme (çek)</td><td>NUMBER</td></tr>
+<tr><td><code>TRANSACTION_TYPE</code></td><td>Hareket türü</td><td>VARCHAR2</td></tr>
+<tr><td><code>ACCOUNTING_DATE</code></td><td>Muhasebe tarihi</td><td>DATE</td></tr>
+<tr><td><code>POSTED_FLAG</code></td><td>Kaydedildi mi?</td><td>VARCHAR2</td></tr>
+<tr><td><code>PAYMENT_HISTORY_ID</code></td><td>Ödeme geçmişi kaydı *</td><td>NUMBER</td></tr>
+<tr><td><code>ACCOUNTING_EVENT_ID</code></td><td>Muhasebe olayı *</td><td>NUMBER</td></tr>
+<tr><td><code>TRX_PMT_AMOUNT</code></td><td>Hareketin ödeme tutarı *</td><td>NUMBER</td></tr>
+<tr><td><code>TRX_BASE_AMOUNT</code></td><td>Hareketin tutarı (defter para birimi) *</td><td>NUMBER</td></tr>
+<tr><td><code>ORG_ID</code></td><td>Faaliyet birimi (org_id) *</td><td>NUMBER</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>CHECK_ID</code></td><td><a href="AP_CHECKS_ALL.html"><code>AP_CHECKS_ALL</code></a></td><td>CHECK_ID ile eşleşir</td></tr>
+<tr><td><code>ORG_ID</code></td><td><a href="HR_OPERATING_UNITS.html"><code>HR_OPERATING_UNITS</code></a></td><td>ORGANIZATION_ID ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/moduller/03-borclar.md#ap_payment_history_all">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo ve alan adları herkese açık EBS sorgularından derlendi, açıklamalar bu rehber için yazıldı. Tipler tahminidir, alan listeleri eksiksiz değildir. Oracle'ın resmî dokümanı değildir. Oracle ve E-Business Suite, Oracle'ın markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/AP_PAYMENT_HISTORY_ALL.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

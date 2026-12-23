@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FND_DOCUMENTS table: Attached documents | Oracle EBS</title>
+<meta name="description" content="Oracle EBS table FND_DOCUMENTS: Attached documents. Descriptions and types of its 13 fields: DOCUMENT_ID, CATEGORY_ID, DATATYPE_ID, MEDIA_ID, FILE_NAME, URL.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/FND_DOCUMENTS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/FND_DOCUMENTS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/FND_DOCUMENTS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Table Guide", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "FND_DOCUMENTS", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/FND_DOCUMENTS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Table Guide</a> / <a href="../tablolar.html#m21">System Administration (FND)</a></nav>
+<h1><code>FND_DOCUMENTS</code> table</h1>
+<p>Attached documents. Part of the System Administration (FND) module in the Oracle EBS database.</p>
+<p class="not">Fields seen in queries, without a description: <code>DM_NODE</code>, <code>PROGRAM_ID</code>, <code>PUBLISH_FLAG</code>, <code>SECURITY_ID</code>, <code>SECURITY_TYPE</code>, <code>USAGE_TYPE</code></p>
+<p>Primary key: <code>DOCUMENT_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>DOCUMENT_ID</code></td><td>Document</td><td>NUMBER</td></tr>
+<tr><td><code>CATEGORY_ID</code></td><td>Category</td><td>NUMBER</td></tr>
+<tr><td><code>DATATYPE_ID</code></td><td>Data type</td><td>NUMBER</td></tr>
+<tr><td><code>MEDIA_ID</code></td><td>Media</td><td>NUMBER</td></tr>
+<tr><td><code>FILE_NAME</code></td><td>File name</td><td>VARCHAR2</td></tr>
+<tr><td><code>URL</code></td><td>URL</td><td>VARCHAR2</td></tr>
+<tr><td><code>END_DATE_ACTIVE</code></td><td>End date active</td><td>DATE</td></tr>
+<tr><td><code>PROGRAM_APPLICATION_ID</code></td><td>Program application</td><td>NUMBER</td></tr>
+<tr><td><code>PROGRAM_UPDATE_DATE</code></td><td>Program update date</td><td>DATE</td></tr>
+<tr><td><code>REQUEST_ID</code></td><td>Request</td><td>NUMBER</td></tr>
+<tr><td><code>START_DATE_ACTIVE</code></td><td>Start date active</td><td>DATE</td></tr>
+<tr><td><code>CREATED_BY</code></td><td>Created by</td><td>NUMBER</td></tr>
+<tr><td><code>CREATION_DATE</code></td><td>Creation date</td><td>DATE</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>MEDIA_ID</code></td><td><a href="FND_LOBS.html"><code>FND_LOBS</code></a></td><td>matches FILE_ID</td></tr>
+<tr><td><code>PROGRAM_APPLICATION_ID</code></td><td><a href="FND_APPLICATION.html"><code>FND_APPLICATION</code></a></td><td>matches APPLICATION_ID</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="FND_ATTACHED_DOCUMENTS.html"><code>FND_ATTACHED_DOCUMENTS</code></a></p>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/en/modules/22-sistem.md#fnd_documents">Open on GitHub</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Table and field names were collected from public EBS queries; the descriptions were written for this guide. Types are estimates and field lists are not complete. Not official Oracle documentation. Oracle and E-Business Suite are trademarks of Oracle.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/FND_DOCUMENTS.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

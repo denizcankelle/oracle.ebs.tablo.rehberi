@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PO_ASL_ATTRIBUTES table: Approved supplier attributes | Oracle EBS</title>
+<meta name="description" content="Oracle EBS table PO_ASL_ATTRIBUTES: Approved supplier attributes. Descriptions and types of its 16 fields: ASL_ID, PURCHASING_UNIT_OF_MEASURE, RELEASE_GENERATION_METHOD, SCHEDULER_ID, USING_ORGANIZATION_ID, CONSIGNED_FROM_SUPPLIER_FLAG.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/PO_ASL_ATTRIBUTES.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/PO_ASL_ATTRIBUTES.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/PO_ASL_ATTRIBUTES.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Table Guide", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PO_ASL_ATTRIBUTES", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/PO_ASL_ATTRIBUTES.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Table Guide</a> / <a href="../tablolar.html#m9">Purchasing (PO)</a></nav>
+<h1><code>PO_ASL_ATTRIBUTES</code> table</h1>
+<p>Approved supplier attributes. Part of the Purchasing (PO) module in the Oracle EBS database.</p>
+<p class="not">Fields seen in queries, without a description: <code>AGING_PERIOD</code>, <code>CONSIGNED_BILLING_CYCLE</code>, <code>CONSUME_ON_AGING_FLAG</code>, <code>DELIVERY_CALENDAR</code>, <code>ENABLE_AUTHORIZATIONS_FLAG</code>, <code>ENABLE_PLAN_SCHEDULE_FLAG</code>, <code>ENABLE_SHIP_SCHEDULE_FLAG</code>, <code>ENABLE_VMI_AUTO_REPLENISH_FLAG</code>, <code>FORECAST_HORIZON</code>, <code>LAST_BILLING_DATE</code>, <code>PLAN_BUCKET_PATTERN_ID</code>, <code>PLAN_SCHEDULE_TYPE</code>, <code>SHIP_BUCKET_PATTERN_ID</code>, <code>SHIP_SCHEDULE_TYPE</code>, <code>VMI_MAX_DAYS</code>, <code>VMI_MAX_QTY</code>, <code>VMI_MIN_DAYS</code>, <code>VMI_MIN_QTY</code>, <code>VMI_REPLENISHMENT_APPROVAL</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>ASL_ID</code></td><td>Approved supplier list</td><td>NUMBER</td></tr>
+<tr><td><code>PURCHASING_UNIT_OF_MEASURE</code></td><td>Purchasing unit of measure</td><td>VARCHAR2</td></tr>
+<tr><td><code>RELEASE_GENERATION_METHOD</code></td><td>Release generation method</td><td>VARCHAR2</td></tr>
+<tr><td><code>SCHEDULER_ID</code></td><td>Scheduler</td><td>NUMBER</td></tr>
+<tr><td><code>USING_ORGANIZATION_ID</code></td><td>Using organization</td><td>NUMBER</td></tr>
+<tr><td><code>CONSIGNED_FROM_SUPPLIER_FLAG</code></td><td>Consigned from the supplier?</td><td>VARCHAR2</td></tr>
+<tr><td><code>COUNTRY_OF_ORIGIN_CODE</code></td><td>Country of origin code</td><td>VARCHAR2</td></tr>
+<tr><td><code>ENABLE_AUTOSCHEDULE_FLAG</code></td><td>Is autoscheduling enabled?</td><td>VARCHAR2</td></tr>
+<tr><td><code>ENABLE_VMI_FLAG</code></td><td>Is vendor managed inventory (VMI) enabled?</td><td>VARCHAR2</td></tr>
+<tr><td><code>FIXED_LOT_MULTIPLE</code></td><td>Fixed lot multiple</td><td>NUMBER</td></tr>
+<tr><td><code>FIXED_ORDER_QUANTITY</code></td><td>Fixed order quantity</td><td>NUMBER</td></tr>
+<tr><td><code>ITEM_ID</code></td><td>Item (ID)</td><td>NUMBER</td></tr>
+<tr><td><code>MIN_ORDER_QTY</code></td><td>Minimum order quantity (supplier)</td><td>NUMBER</td></tr>
+<tr><td><code>PRICE_UPDATE_TOLERANCE</code></td><td>Price update tolerance</td><td>NUMBER</td></tr>
+<tr><td><code>PROCESSING_LEAD_TIME</code></td><td>Processing lead time (days)</td><td>NUMBER</td></tr>
+<tr><td><code>REPLENISHMENT_METHOD</code></td><td>Replenishment method</td><td>VARCHAR2</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>ASL_ID</code></td><td><a href="PO_APPROVED_SUPPLIER_LIST.html"><code>PO_APPROVED_SUPPLIER_LIST</code></a></td><td>matches ASL_ID</td></tr>
+<tr><td><code>ITEM_ID</code></td><td><a href="MTL_SYSTEM_ITEMS_B.html"><code>MTL_SYSTEM_ITEMS_B</code></a></td><td>matches INVENTORY_ITEM_ID</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/en/modules/10-satinalma.md#po_asl_attributes">Open on GitHub</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Table and field names were collected from public EBS queries; the descriptions were written for this guide. Types are estimates and field lists are not complete. Not official Oracle documentation. Oracle and E-Business Suite are trademarks of Oracle.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/PO_ASL_ATTRIBUTES.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

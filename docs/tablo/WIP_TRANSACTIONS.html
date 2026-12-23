@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WIP_TRANSACTIONS tablosu: Kaynak ve maliyet hareketleri | Oracle EBS</title>
+<meta name="description" content="Oracle EBS WIP_TRANSACTIONS tablosu: Kaynak ve maliyet hareketleri. 33 alanın Türkçe açıklaması ve tipi: TRANSACTION_ID, WIP_ENTITY_ID, OPERATION_SEQ_NUM, TRANSACTION_DATE, TRANSACTION_TYPE, DEPARTMENT_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/WIP_TRANSACTIONS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/WIP_TRANSACTIONS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/WIP_TRANSACTIONS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Tablo Rehberi", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "WIP_TRANSACTIONS", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/WIP_TRANSACTIONS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Tablo Rehberi</a> / <a href="../tablolar.html#m15">Üretim (WIP ve BOM)</a></nav>
+<h1><code>WIP_TRANSACTIONS</code> tablosu</h1>
+<p>Kaynak ve maliyet hareketleri. Oracle EBS veritabanında, Üretim (WIP ve BOM) modülünde yer alır.</p>
+<p class="not">Sorgularda görülen, açıklaması yazılmayan alanlar: <code>COMPLETION_TRANSACTION_ID</code></p>
+<p>Birincil anahtar: <code>TRANSACTION_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>TRANSACTION_ID</code></td><td>Hareket kimliği</td><td>NUMBER</td></tr>
+<tr><td><code>WIP_ENTITY_ID</code></td><td>İş emri</td><td>NUMBER</td></tr>
+<tr><td><code>OPERATION_SEQ_NUM</code></td><td>Operasyon sıra numarası</td><td>NUMBER</td></tr>
+<tr><td><code>TRANSACTION_DATE</code></td><td>Hareket tarihi</td><td>DATE</td></tr>
+<tr><td><code>TRANSACTION_TYPE</code></td><td>Hareket türü</td><td>VARCHAR2</td></tr>
+<tr><td><code>DEPARTMENT_ID</code></td><td>Departman</td><td>NUMBER</td></tr>
+<tr><td><code>ORGANIZATION_ID</code></td><td>Organizasyon</td><td>NUMBER</td></tr>
+<tr><td><code>RESOURCE_SEQ_NUM</code></td><td>Kaynak sıra numarası</td><td>NUMBER</td></tr>
+<tr><td><code>PO_HEADER_ID</code></td><td>Satınalma siparişi (kimlik)</td><td>NUMBER</td></tr>
+<tr><td><code>PRIMARY_QUANTITY</code></td><td>Miktar (ana birim)</td><td>NUMBER</td></tr>
+<tr><td><code>RCV_TRANSACTION_ID</code></td><td>Mal kabul hareketi</td><td>NUMBER</td></tr>
+<tr><td><code>RESOURCE_ID</code></td><td>Kaynak (kişi, makine veya işçilik)</td><td>NUMBER</td></tr>
+<tr><td><code>STANDARD_RATE_FLAG</code></td><td>Standart ücret mi?</td><td>VARCHAR2</td></tr>
+<tr><td><code>ACTUAL_RESOURCE_RATE</code></td><td>Gerçek kaynak ücreti</td><td>NUMBER</td></tr>
+<tr><td><code>ACCT_PERIOD_ID</code></td><td>Stok muhasebe dönemi</td><td>NUMBER</td></tr>
+<tr><td><code>LINE_ID</code></td><td>Üretim hattı</td><td>NUMBER</td></tr>
+<tr><td><code>STANDARD_RESOURCE_RATE</code></td><td>Standart kaynak ücreti</td><td>NUMBER</td></tr>
+<tr><td><code>TRANSACTION_QUANTITY</code></td><td>Hareket miktarı</td><td>NUMBER</td></tr>
+<tr><td><code>TRANSACTION_UOM</code></td><td>Hareket birimi</td><td>VARCHAR2</td></tr>
+<tr><td><code>ACTIVITY_ID</code></td><td>Aktivite</td><td>NUMBER</td></tr>
+<tr><td><code>AUTOCHARGE_TYPE</code></td><td>Maliyet yükleme şekli</td><td>VARCHAR2</td></tr>
+<tr><td><code>PO_LINE_ID</code></td><td>Sipariş satırı</td><td>NUMBER</td></tr>
+<tr><td><code>BASIS_TYPE</code></td><td>Esas türü (birim, lot)</td><td>VARCHAR2</td></tr>
+<tr><td><code>EMPLOYEE_ID</code></td><td>Çalışan</td><td>NUMBER</td></tr>
+<tr><td><code>MOVE_TRANSACTION_ID</code></td><td>İlerletme hareketi</td><td>NUMBER</td></tr>
+<tr><td><code>PM_COST_COLLECTED</code></td><td>Proje maliyetine aktarıldı mı?</td><td>VARCHAR2</td></tr>
+<tr><td><code>PROJECT_ID</code></td><td>Proje</td><td>NUMBER</td></tr>
+<tr><td><code>REFERENCE</code></td><td>Referans</td><td>VARCHAR2</td></tr>
+<tr><td><code>SOURCE_CODE</code></td><td>Kaynak kodu</td><td>VARCHAR2</td></tr>
+<tr><td><code>TASK_ID</code></td><td>Görev</td><td>NUMBER</td></tr>
+<tr><td><code>USAGE_RATE_OR_AMOUNT</code></td><td>Kullanım oranı veya tutarı</td><td>NUMBER</td></tr>
+<tr><td><code>CREATED_BY</code></td><td>Oluşturan kullanıcı</td><td>NUMBER</td></tr>
+<tr><td><code>CREATION_DATE</code></td><td>Oluşturulma tarihi</td><td>DATE</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>WIP_ENTITY_ID</code></td><td><a href="WIP_ENTITIES.html"><code>WIP_ENTITIES</code></a></td><td>WIP_ENTITY_ID ile eşleşir</td></tr>
+<tr><td><code>DEPARTMENT_ID</code></td><td><a href="BOM_DEPARTMENTS.html"><code>BOM_DEPARTMENTS</code></a></td><td>DEPARTMENT_ID ile eşleşir</td></tr>
+<tr><td><code>PO_HEADER_ID</code></td><td><a href="PO_HEADERS_ALL.html"><code>PO_HEADERS_ALL</code></a></td><td>PO_HEADER_ID ile eşleşir</td></tr>
+<tr><td><code>RESOURCE_ID</code></td><td><a href="BOM_RESOURCES.html"><code>BOM_RESOURCES</code></a></td><td>RESOURCE_ID ile eşleşir</td></tr>
+<tr><td><code>PO_LINE_ID</code></td><td><a href="PO_LINES_ALL.html"><code>PO_LINES_ALL</code></a></td><td>PO_LINE_ID ile eşleşir</td></tr>
+<tr><td><code>EMPLOYEE_ID</code></td><td><a href="PER_ALL_PEOPLE_F.html"><code>PER_ALL_PEOPLE_F</code></a></td><td>PERSON_ID ile eşleşir</td></tr>
+<tr><td><code>PROJECT_ID</code></td><td><a href="PA_PROJECTS_ALL.html"><code>PA_PROJECTS_ALL</code></a></td><td>PROJECT_ID ile eşleşir</td></tr>
+<tr><td><code>TASK_ID</code></td><td><a href="PA_TASKS.html"><code>PA_TASKS</code></a></td><td>TASK_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="WIP_TRANSACTION_ACCOUNTS.html"><code>WIP_TRANSACTION_ACCOUNTS</code></a></p>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/moduller/16-uretim.md#wip_transactions">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo ve alan adları herkese açık EBS sorgularından derlendi, açıklamalar bu rehber için yazıldı. Tipler tahminidir, alan listeleri eksiksiz değildir. Oracle'ın resmî dokümanı değildir. Oracle ve E-Business Suite, Oracle'ın markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/WIP_TRANSACTIONS.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

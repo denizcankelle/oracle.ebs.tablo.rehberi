@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PO_LINE_LOCATIONS_ALL table: Shipment schedules of order lines | Oracle EBS</title>
+<meta name="description" content="Oracle EBS table PO_LINE_LOCATIONS_ALL: Shipment schedules of order lines. Descriptions and types of its 30 fields: LINE_LOCATION_ID, PO_LINE_ID, PO_HEADER_ID, QUANTITY, SHIPMENT_NUM, PO_RELEASE_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/PO_LINE_LOCATIONS_ALL.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/PO_LINE_LOCATIONS_ALL.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/PO_LINE_LOCATIONS_ALL.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Table Guide", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PO_LINE_LOCATIONS_ALL", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/PO_LINE_LOCATIONS_ALL.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Table Guide</a> / <a href="../tablolar.html#m9">Purchasing (PO)</a></nav>
+<h1><code>PO_LINE_LOCATIONS_ALL</code> table</h1>
+<p>Shipment schedules of order lines. Part of the Purchasing (PO) module in the Oracle EBS database.</p>
+<p class="not">Holds all operating units together: filter on <code>ORG_ID</code>.</p>
+<p class="not">Fields seen in queries, without a description: <code>AMOUNT_CANCELLED</code>, <code>AMOUNT_RECEIVED</code>, <code>LCM_FLAG</code>, <code>PRICE_DISCOUNT</code>, <code>QUANTITY_ACCEPTED</code></p>
+<p>Primary key: <code>LINE_LOCATION_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LINE_LOCATION_ID</code></td><td>Shipment schedule line</td><td>NUMBER</td></tr>
+<tr><td><code>PO_LINE_ID</code></td><td>Purchase order line</td><td>NUMBER</td></tr>
+<tr><td><code>PO_HEADER_ID</code></td><td>Purchase order header</td><td>NUMBER</td></tr>
+<tr><td><code>QUANTITY</code></td><td>Quantity</td><td>NUMBER</td></tr>
+<tr><td><code>SHIPMENT_NUM</code></td><td>Shipment number</td><td>NUMBER</td></tr>
+<tr><td><code>PO_RELEASE_ID</code></td><td>Purchase order release</td><td>NUMBER</td></tr>
+<tr><td><code>PRICE_OVERRIDE</code></td><td>Price on the shipment schedule</td><td>NUMBER</td></tr>
+<tr><td><code>SHIP_TO_ORGANIZATION_ID</code></td><td>Ship to organization</td><td>NUMBER</td></tr>
+<tr><td><code>NEED_BY_DATE</code></td><td>Need-by date</td><td>DATE</td></tr>
+<tr><td><code>QUANTITY_RECEIVED</code></td><td>Quantity received</td><td>NUMBER</td></tr>
+<tr><td><code>PROMISED_DATE</code></td><td>Promised date</td><td>DATE</td></tr>
+<tr><td><code>CLOSED_CODE</code></td><td>Closure status</td><td>VARCHAR2</td></tr>
+<tr><td><code>QUANTITY_CANCELLED</code></td><td>Quantity canceled</td><td>NUMBER</td></tr>
+<tr><td><code>SHIPMENT_TYPE</code></td><td>Shipment type</td><td>VARCHAR2</td></tr>
+<tr><td><code>SHIP_TO_LOCATION_ID</code></td><td>Ship to location</td><td>NUMBER</td></tr>
+<tr><td><code>CANCEL_FLAG</code></td><td>Cancel flag</td><td>VARCHAR2</td></tr>
+<tr><td><code>QUANTITY_BILLED</code></td><td>Quantity billed</td><td>NUMBER</td></tr>
+<tr><td><code>UNIT_MEAS_LOOKUP_CODE</code></td><td>Unit of measure (order)</td><td>VARCHAR2</td></tr>
+<tr><td><code>COUNTRY_OF_ORIGIN_CODE</code></td><td>Country of origin code</td><td>VARCHAR2</td></tr>
+<tr><td><code>AMOUNT</code></td><td>Amount</td><td>NUMBER</td></tr>
+<tr><td><code>MATCH_OPTION</code></td><td>Invoice match option (order, receipt)</td><td>VARCHAR2</td></tr>
+<tr><td><code>AMOUNT_BILLED</code></td><td>Amount billed</td><td>NUMBER</td></tr>
+<tr><td><code>APPROVED_FLAG</code></td><td>Approved flag</td><td>VARCHAR2</td></tr>
+<tr><td><code>INSPECTION_REQUIRED_FLAG</code></td><td>Inspection required flag</td><td>VARCHAR2</td></tr>
+<tr><td><code>ORG_ID</code></td><td>Operating unit (org_id)</td><td>NUMBER</td></tr>
+<tr><td><code>QUANTITY_REJECTED</code></td><td>Quantity rejected</td><td>NUMBER</td></tr>
+<tr><td><code>ACCRUE_ON_RECEIPT_FLAG</code></td><td>Accrue on receipt flag</td><td>VARCHAR2</td></tr>
+<tr><td><code>RECEIPT_REQUIRED_FLAG</code></td><td>Receipt required flag</td><td>VARCHAR2</td></tr>
+<tr><td><code>CREATION_DATE</code></td><td>Creation date</td><td>DATE</td></tr>
+<tr><td><code>LAST_UPDATE_DATE</code></td><td>Last update date</td><td>DATE</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>PO_LINE_ID</code></td><td><a href="PO_LINES_ALL.html"><code>PO_LINES_ALL</code></a></td><td>matches PO_LINE_ID</td></tr>
+<tr><td><code>PO_HEADER_ID</code></td><td><a href="PO_HEADERS_ALL.html"><code>PO_HEADERS_ALL</code></a></td><td>matches PO_HEADER_ID</td></tr>
+<tr><td><code>PO_RELEASE_ID</code></td><td><a href="PO_RELEASES_ALL.html"><code>PO_RELEASES_ALL</code></a></td><td>matches PO_RELEASE_ID</td></tr>
+<tr><td><code>SHIP_TO_ORGANIZATION_ID</code></td><td><a href="MTL_PARAMETERS.html"><code>MTL_PARAMETERS</code></a></td><td>matches ORGANIZATION_ID</td></tr>
+<tr><td><code>SHIP_TO_LOCATION_ID</code></td><td><a href="HR_LOCATIONS_ALL.html"><code>HR_LOCATIONS_ALL</code></a></td><td>matches LOCATION_ID</td></tr>
+<tr><td><code>ORG_ID</code></td><td><a href="HR_OPERATING_UNITS.html"><code>HR_OPERATING_UNITS</code></a></td><td>matches ORGANIZATION_ID</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="AP_INVOICE_LINES_ALL.html"><code>AP_INVOICE_LINES_ALL</code></a>, <a href="AP_HOLDS_ALL.html"><code>AP_HOLDS_ALL</code></a>, <a href="PO_REQUISITION_LINES_ALL.html"><code>PO_REQUISITION_LINES_ALL</code></a>, <a href="PO_DISTRIBUTIONS_ALL.html"><code>PO_DISTRIBUTIONS_ALL</code></a>, <a href="RCV_SHIPMENT_LINES.html"><code>RCV_SHIPMENT_LINES</code></a>, <a href="RCV_TRANSACTIONS.html"><code>RCV_TRANSACTIONS</code></a>, <a href="MTL_SUPPLY.html"><code>MTL_SUPPLY</code></a></p>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/en/modules/10-satinalma.md#po_line_locations_all">Open on GitHub</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Table and field names were collected from public EBS queries; the descriptions were written for this guide. Types are estimates and field lists are not complete. Not official Oracle documentation. Oracle and E-Business Suite are trademarks of Oracle.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/PO_LINE_LOCATIONS_ALL.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

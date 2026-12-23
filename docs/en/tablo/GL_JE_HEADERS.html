@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GL_JE_HEADERS table: Journal entry headers | Oracle EBS</title>
+<meta name="description" content="Oracle EBS table GL_JE_HEADERS: Journal entry headers. Descriptions and types of its 39 fields: JE_HEADER_ID, DOC_SEQUENCE_VALUE, JE_SOURCE, JE_CATEGORY, STATUS, PERIOD_NAME.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/GL_JE_HEADERS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/GL_JE_HEADERS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/GL_JE_HEADERS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Table Guide", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "GL_JE_HEADERS", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/GL_JE_HEADERS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Table Guide</a> / <a href="../tablolar.html#m0">General Ledger (GL)</a></nav>
+<h1><code>GL_JE_HEADERS</code> table</h1>
+<p>Journal entry headers. Part of the General Ledger (GL) module in the Oracle EBS database.</p>
+<p class="not">Fields seen in queries, without a description: <code>JE_FROM_SLA_FLAG</code></p>
+<p>Primary key: <code>JE_HEADER_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>JE_HEADER_ID</code></td><td>Journal entry</td><td>NUMBER</td></tr>
+<tr><td><code>DOC_SEQUENCE_VALUE</code></td><td>Document sequence number</td><td>NUMBER</td></tr>
+<tr><td><code>JE_SOURCE</code></td><td>Journal source</td><td>VARCHAR2</td></tr>
+<tr><td><code>JE_CATEGORY</code></td><td>Journal category</td><td>VARCHAR2</td></tr>
+<tr><td><code>STATUS</code></td><td>Status (P posted, U unposted)</td><td>VARCHAR2</td></tr>
+<tr><td><code>PERIOD_NAME</code></td><td>Period name</td><td>VARCHAR2</td></tr>
+<tr><td><code>POSTED_DATE</code></td><td>Posted date</td><td>DATE</td></tr>
+<tr><td><code>DEFAULT_EFFECTIVE_DATE</code></td><td>Accounting (effective) date</td><td>DATE</td></tr>
+<tr><td><code>DESCRIPTION</code></td><td>Description</td><td>VARCHAR2</td></tr>
+<tr><td><code>NAME</code></td><td>Name</td><td>VARCHAR2</td></tr>
+<tr><td><code>ACTUAL_FLAG</code></td><td>Entry type: actual, budget or encumbrance</td><td>VARCHAR2</td></tr>
+<tr><td><code>CURRENCY_CODE</code></td><td>Currency</td><td>VARCHAR2</td></tr>
+<tr><td><code>LEDGER_ID</code></td><td>Ledger</td><td>NUMBER</td></tr>
+<tr><td><code>JE_BATCH_ID</code></td><td>Journal batch</td><td>NUMBER</td></tr>
+<tr><td><code>CURRENCY_CONVERSION_DATE</code></td><td>Currency conversion date</td><td>DATE</td></tr>
+<tr><td><code>CURRENCY_CONVERSION_RATE</code></td><td>Currency conversion rate</td><td>NUMBER</td></tr>
+<tr><td><code>CURRENCY_CONVERSION_TYPE</code></td><td>Currency conversion type</td><td>VARCHAR2</td></tr>
+<tr><td><code>ENCUMBRANCE_TYPE_ID</code></td><td>Encumbrance type</td><td>NUMBER</td></tr>
+<tr><td><code>RUNNING_TOTAL_ACCOUNTED_CR</code></td><td>Running credit total (ledger currency)</td><td>NUMBER</td></tr>
+<tr><td><code>RUNNING_TOTAL_ACCOUNTED_DR</code></td><td>Running debit total (ledger currency)</td><td>NUMBER</td></tr>
+<tr><td><code>BUDGET_VERSION_ID</code></td><td>Budget version</td><td>NUMBER</td></tr>
+<tr><td><code>TAX_STATUS_CODE</code></td><td>Tax status</td><td>VARCHAR2</td></tr>
+<tr><td><code>EXTERNAL_REFERENCE</code></td><td>External reference</td><td>VARCHAR2</td></tr>
+<tr><td><code>ACCRUAL_REV_JE_HEADER_ID</code></td><td>Accrual reversal journal entry header</td><td>NUMBER</td></tr>
+<tr><td><code>ACCRUAL_REV_PERIOD_NAME</code></td><td>Accrual reversal period name</td><td>VARCHAR2</td></tr>
+<tr><td><code>ACCRUAL_REV_STATUS</code></td><td>Accrual reversal status</td><td>VARCHAR2</td></tr>
+<tr><td><code>RUNNING_TOTAL_CR</code></td><td>Running credit total</td><td>NUMBER</td></tr>
+<tr><td><code>RUNNING_TOTAL_DR</code></td><td>Running debit total</td><td>NUMBER</td></tr>
+<tr><td><code>ACCRUAL_REV_CHANGE_SIGN_FLAG</code></td><td>Accrual reversal change sign flag</td><td>VARCHAR2</td></tr>
+<tr><td><code>ACCRUAL_REV_EFFECTIVE_DATE</code></td><td>Accrual reversal effective date</td><td>DATE</td></tr>
+<tr><td><code>DATE_CREATED</code></td><td>Date created</td><td>DATE</td></tr>
+<tr><td><code>ORIGINATING_BAL_SEG_VALUE</code></td><td>Originating balancing segment value</td><td>VARCHAR2</td></tr>
+<tr><td><code>SET_OF_BOOKS_ID</code></td><td>Set of books (11i)</td><td>NUMBER</td></tr>
+<tr><td><code>CLOSE_ACCT_SEQ_VALUE</code></td><td>Close sequence value</td><td>VARCHAR2</td></tr>
+<tr><td><code>DOC_SEQUENCE_ID</code></td><td>Document sequence</td><td>NUMBER</td></tr>
+<tr><td><code>CREATED_BY</code></td><td>Created by</td><td>NUMBER</td></tr>
+<tr><td><code>CREATION_DATE</code></td><td>Creation date</td><td>DATE</td></tr>
+<tr><td><code>LAST_UPDATED_BY</code></td><td>Last updated by</td><td>NUMBER</td></tr>
+<tr><td><code>LAST_UPDATE_DATE</code></td><td>Last update date</td><td>DATE</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>CURRENCY_CODE</code></td><td><a href="FND_CURRENCIES.html"><code>FND_CURRENCIES</code></a></td><td>matches CURRENCY_CODE</td></tr>
+<tr><td><code>LEDGER_ID</code></td><td><a href="GL_LEDGERS.html"><code>GL_LEDGERS</code></a></td><td>matches LEDGER_ID</td></tr>
+<tr><td><code>JE_BATCH_ID</code></td><td><a href="GL_JE_BATCHES.html"><code>GL_JE_BATCHES</code></a></td><td>matches JE_BATCH_ID</td></tr>
+<tr><td><code>ENCUMBRANCE_TYPE_ID</code></td><td><a href="GL_ENCUMBRANCE_TYPES.html"><code>GL_ENCUMBRANCE_TYPES</code></a></td><td>matches ENCUMBRANCE_TYPE_ID</td></tr>
+<tr><td><code>BUDGET_VERSION_ID</code></td><td><a href="GL_BUDGET_VERSIONS.html"><code>GL_BUDGET_VERSIONS</code></a></td><td>matches BUDGET_VERSION_ID</td></tr>
+<tr><td><code>SET_OF_BOOKS_ID</code></td><td><a href="GL_LEDGERS.html"><code>GL_LEDGERS</code></a></td><td>matches LEDGER_ID</td></tr>
+<tr><td><code>DOC_SEQUENCE_ID</code></td><td><a href="FND_DOCUMENT_SEQUENCES.html"><code>FND_DOCUMENT_SEQUENCES</code></a></td><td>matches DOC_SEQUENCE_ID</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="GL_JE_LINES.html"><code>GL_JE_LINES</code></a>, <a href="GL_IMPORT_REFERENCES.html"><code>GL_IMPORT_REFERENCES</code></a>, <a href="GL_JE_LINES_RECON.html"><code>GL_JE_LINES_RECON</code></a></p>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/en/modules/01-genel-muhasebe.md#gl_je_headers">Open on GitHub</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Table and field names were collected from public EBS queries; the descriptions were written for this guide. Types are estimates and field lists are not complete. Not official Oracle documentation. Oracle and E-Business Suite are trademarks of Oracle.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/GL_JE_HEADERS.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

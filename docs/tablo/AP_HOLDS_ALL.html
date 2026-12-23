@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AP_HOLDS_ALL tablosu: Fatura engelleri (hold) | Oracle EBS</title>
+<meta name="description" content="Oracle EBS AP_HOLDS_ALL tablosu: Fatura engelleri (hold). 11 alanın Türkçe açıklaması ve tipi: INVOICE_ID, RELEASE_LOOKUP_CODE, HOLD_DATE, HOLD_LOOKUP_CODE, HELD_BY, HOLD_REASON.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/AP_HOLDS_ALL.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/AP_HOLDS_ALL.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/AP_HOLDS_ALL.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Tablo Rehberi", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "AP_HOLDS_ALL", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/AP_HOLDS_ALL.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Tablo Rehberi</a> / <a href="../tablolar.html#m2">Borçlar (AP)</a></nav>
+<h1><code>AP_HOLDS_ALL</code> tablosu</h1>
+<p>Fatura engelleri (hold). Oracle EBS veritabanında, Borçlar (AP) modülünde yer alır.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>INVOICE_ID</code></td><td>Fatura</td><td>NUMBER</td></tr>
+<tr><td><code>RELEASE_LOOKUP_CODE</code></td><td>Engeli kaldırma nedeni</td><td>VARCHAR2</td></tr>
+<tr><td><code>HOLD_DATE</code></td><td>Engel tarihi</td><td>DATE</td></tr>
+<tr><td><code>HOLD_LOOKUP_CODE</code></td><td>Engel kodu</td><td>VARCHAR2</td></tr>
+<tr><td><code>HELD_BY</code></td><td>Engeli koyan</td><td>NUMBER</td></tr>
+<tr><td><code>HOLD_REASON</code></td><td>Engel nedeni</td><td>VARCHAR2</td></tr>
+<tr><td><code>LINE_LOCATION_ID</code></td><td>Teslimat planı satırı</td><td>NUMBER</td></tr>
+<tr><td><code>RELEASE_REASON</code></td><td>Engelin kaldırılma nedeni *</td><td>VARCHAR2</td></tr>
+<tr><td><code>STATUS_FLAG</code></td><td>Durum işareti *</td><td>VARCHAR2</td></tr>
+<tr><td><code>CREATION_DATE</code></td><td>Oluşturulma tarihi</td><td>DATE</td></tr>
+<tr><td><code>LAST_UPDATE_DATE</code></td><td>Son değişiklik tarihi</td><td>DATE</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>INVOICE_ID</code></td><td><a href="AP_INVOICES_ALL.html"><code>AP_INVOICES_ALL</code></a></td><td>INVOICE_ID ile eşleşir</td></tr>
+<tr><td><code>HOLD_LOOKUP_CODE</code></td><td><a href="AP_HOLD_CODES.html"><code>AP_HOLD_CODES</code></a></td><td>HOLD_LOOKUP_CODE ile eşleşir</td></tr>
+<tr><td><code>LINE_LOCATION_ID</code></td><td><a href="PO_LINE_LOCATIONS_ALL.html"><code>PO_LINE_LOCATIONS_ALL</code></a></td><td>LINE_LOCATION_ID ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/moduller/03-borclar.md#ap_holds_all">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo ve alan adları herkese açık EBS sorgularından derlendi, açıklamalar bu rehber için yazıldı. Tipler tahminidir, alan listeleri eksiksiz değildir. Oracle'ın resmî dokümanı değildir. Oracle ve E-Business Suite, Oracle'ın markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/AP_HOLDS_ALL.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WIP_OPERATIONS table: Operations of a job | Oracle EBS</title>
+<meta name="description" content="Oracle EBS table WIP_OPERATIONS: Operations of a job. Descriptions and types of its 17 fields: WIP_ENTITY_ID, DEPARTMENT_ID, OPERATION_SEQ_NUM, ORGANIZATION_ID, QUANTITY_COMPLETED, STANDARD_OPERATION_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/WIP_OPERATIONS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/WIP_OPERATIONS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/WIP_OPERATIONS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Table Guide", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "WIP_OPERATIONS", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/WIP_OPERATIONS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Table Guide</a> / <a href="../tablolar.html#m15">Manufacturing (WIP and BOM)</a></nav>
+<h1><code>WIP_OPERATIONS</code> table</h1>
+<p>Operations of a job. Part of the Manufacturing (WIP and BOM) module in the Oracle EBS database.</p>
+<p class="not">Fields seen in queries, without a description: <code>COMPLETED</code>, <code>CUMULATIVE_SCRAP_QUANTITY</code>, <code>IN_QUEUE</code>, <code>REJECTED</code>, <code>RUNNING</code>, <code>SCRAPPED</code>, <code>TO_MOVE</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>WIP_ENTITY_ID</code></td><td>Job (work order)</td><td>NUMBER</td></tr>
+<tr><td><code>DEPARTMENT_ID</code></td><td>Department</td><td>NUMBER</td></tr>
+<tr><td><code>OPERATION_SEQ_NUM</code></td><td>Operation sequence number</td><td>NUMBER</td></tr>
+<tr><td><code>ORGANIZATION_ID</code></td><td>Organization</td><td>NUMBER</td></tr>
+<tr><td><code>QUANTITY_COMPLETED</code></td><td>Quantity completed</td><td>NUMBER</td></tr>
+<tr><td><code>STANDARD_OPERATION_ID</code></td><td>Standard operation</td><td>NUMBER</td></tr>
+<tr><td><code>DESCRIPTION</code></td><td>Description</td><td>VARCHAR2</td></tr>
+<tr><td><code>FIRST_UNIT_START_DATE</code></td><td>First unit start date</td><td>DATE</td></tr>
+<tr><td><code>LAST_UNIT_COMPLETION_DATE</code></td><td>Last unit completion date</td><td>DATE</td></tr>
+<tr><td><code>QUANTITY_IN_QUEUE</code></td><td>Quantity in queue</td><td>NUMBER</td></tr>
+<tr><td><code>QUANTITY_RUNNING</code></td><td>Quantity running</td><td>NUMBER</td></tr>
+<tr><td><code>QUANTITY_WAITING_TO_MOVE</code></td><td>Quantity waiting to move</td><td>NUMBER</td></tr>
+<tr><td><code>DATE_LAST_MOVED</code></td><td>Date last moved</td><td>DATE</td></tr>
+<tr><td><code>QUANTITY_REJECTED</code></td><td>Quantity rejected</td><td>NUMBER</td></tr>
+<tr><td><code>QUANTITY_SCRAPPED</code></td><td>Quantity scrapped</td><td>NUMBER</td></tr>
+<tr><td><code>REPETITIVE_SCHEDULE_ID</code></td><td>Repetitive schedule</td><td>NUMBER</td></tr>
+<tr><td><code>COUNT_POINT_TYPE</code></td><td>Count point type</td><td>VARCHAR2</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>WIP_ENTITY_ID</code></td><td><a href="WIP_ENTITIES.html"><code>WIP_ENTITIES</code></a></td><td>matches WIP_ENTITY_ID</td></tr>
+<tr><td><code>DEPARTMENT_ID</code></td><td><a href="BOM_DEPARTMENTS.html"><code>BOM_DEPARTMENTS</code></a></td><td>matches DEPARTMENT_ID</td></tr>
+<tr><td><code>STANDARD_OPERATION_ID</code></td><td><a href="BOM_STANDARD_OPERATIONS.html"><code>BOM_STANDARD_OPERATIONS</code></a></td><td>matches STANDARD_OPERATION_ID</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/en/modules/16-uretim.md#wip_operations">Open on GitHub</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Table and field names were collected from public EBS queries; the descriptions were written for this guide. Types are estimates and field lists are not complete. Not official Oracle documentation. Oracle and E-Business Suite are trademarks of Oracle.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/WIP_OPERATIONS.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

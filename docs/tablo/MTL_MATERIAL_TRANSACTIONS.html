@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MTL_MATERIAL_TRANSACTIONS tablosu: Stok hareketleri | Oracle EBS</title>
+<meta name="description" content="Oracle EBS MTL_MATERIAL_TRANSACTIONS tablosu: Stok hareketleri. 60 alanın Türkçe açıklaması ve tipi: TRANSACTION_ID, ORGANIZATION_ID, TRANSACTION_DATE, INVENTORY_ITEM_ID, TRANSACTION_TYPE_ID, PRIMARY_QUANTITY.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/MTL_MATERIAL_TRANSACTIONS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/MTL_MATERIAL_TRANSACTIONS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/MTL_MATERIAL_TRANSACTIONS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Tablo Rehberi", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "MTL_MATERIAL_TRANSACTIONS", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/MTL_MATERIAL_TRANSACTIONS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Tablo Rehberi</a> / <a href="../tablolar.html#m13">Stok Hareketleri (INV)</a></nav>
+<h1><code>MTL_MATERIAL_TRANSACTIONS</code> tablosu</h1>
+<p>Stok hareketleri. Oracle EBS veritabanında, Stok Hareketleri (INV) modülünde yer alır.</p>
+<p class="not">Sorgularda görülen, açıklaması yazılmayan alanlar: <code>OWNING_TP_TYPE</code>, <code>PLANNING_ORGANIZATION_ID</code>, <code>SECONDARY_UOM_CODE</code>, <code>STOCK_IN_12M</code>, <code>STOCK_IN_24M</code>, <code>STOCK_IN_36M</code>, <code>STOCK_IN_3M</code>, <code>STOCK_IN_6M</code>, <code>STOCK_MVMT_12M</code>, <code>STOCK_MVMT_24M</code>, <code>STOCK_MVMT_36M</code>, <code>STOCK_MVMT_3M</code>, <code>STOCK_MVMT_6M</code>, <code>STOCK_OUT_12M</code>, <code>STOCK_OUT_24M</code>, <code>STOCK_OUT_36M</code>, <code>STOCK_OUT_3M</code>, <code>STOCK_OUT_6M</code>, <code>TO_PROJECT_ID</code>, <code>TO_TASK_ID</code></p>
+<p>Birincil anahtar: <code>TRANSACTION_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>TRANSACTION_ID</code></td><td>Hareket kimliği</td><td>NUMBER</td></tr>
+<tr><td><code>ORGANIZATION_ID</code></td><td>Organizasyon</td><td>NUMBER</td></tr>
+<tr><td><code>TRANSACTION_DATE</code></td><td>Hareket tarihi</td><td>DATE</td></tr>
+<tr><td><code>INVENTORY_ITEM_ID</code></td><td>Stok kimliği</td><td>NUMBER</td></tr>
+<tr><td><code>TRANSACTION_TYPE_ID</code></td><td>Hareket türü kimliği</td><td>NUMBER</td></tr>
+<tr><td><code>PRIMARY_QUANTITY</code></td><td>Miktar (ana birim)</td><td>NUMBER</td></tr>
+<tr><td><code>TRANSACTION_SOURCE_ID</code></td><td>Hareketin kaynak kaydı</td><td>NUMBER</td></tr>
+<tr><td><code>TRANSACTION_QUANTITY</code></td><td>Hareket miktarı</td><td>NUMBER</td></tr>
+<tr><td><code>TRANSACTION_SOURCE_TYPE_ID</code></td><td>Hareket kaynağı türü (1 satınalma, 2 satış siparişi, 5 iş emri, 6 hesap takma adı, 8 iç sipariş, 13 stok)</td><td>NUMBER</td></tr>
+<tr><td><code>SUBINVENTORY_CODE</code></td><td>Alt depo kodu</td><td>VARCHAR2</td></tr>
+<tr><td><code>TRANSACTION_ACTION_ID</code></td><td>Hareket işlemi türü (1 çıkış, 2 alt depo transferi, 3 organizasyon transferi, 21 yola çıkış, 27 giriş)</td><td>NUMBER</td></tr>
+<tr><td><code>RCV_TRANSACTION_ID</code></td><td>Mal kabul hareketi</td><td>NUMBER</td></tr>
+<tr><td><code>TRANSACTION_UOM</code></td><td>Hareket birimi</td><td>VARCHAR2</td></tr>
+<tr><td><code>ACTUAL_COST</code></td><td>Gerçek maliyet</td><td>NUMBER</td></tr>
+<tr><td><code>TRANSACTION_SOURCE_NAME</code></td><td>Hareket kaynağının adı</td><td>VARCHAR2</td></tr>
+<tr><td><code>TRX_SOURCE_LINE_ID</code></td><td>Kaynak satırın numarası</td><td>NUMBER</td></tr>
+<tr><td><code>TRANSFER_ORGANIZATION_ID</code></td><td>Karşı organizasyon</td><td>NUMBER</td></tr>
+<tr><td><code>TRANSACTION_REFERENCE</code></td><td>Hareket referansı</td><td>VARCHAR2</td></tr>
+<tr><td><code>TRANSFER_SUBINVENTORY</code></td><td>Karşı alt depo</td><td>VARCHAR2</td></tr>
+<tr><td><code>TRANSFER_TRANSACTION_ID</code></td><td>Karşı hareket</td><td>NUMBER</td></tr>
+<tr><td><code>ACCT_PERIOD_ID</code></td><td>Stok muhasebe dönemi</td><td>NUMBER</td></tr>
+<tr><td><code>COSTED_FLAG</code></td><td>Maliyetlendirildi mi? (N hayır, E hata, boş evet)</td><td>VARCHAR2</td></tr>
+<tr><td><code>TRANSACTION_COST</code></td><td>Hareket maliyeti</td><td>NUMBER</td></tr>
+<tr><td><code>REASON_ID</code></td><td>Neden</td><td>NUMBER</td></tr>
+<tr><td><code>FOB_POINT</code></td><td>FOB noktası</td><td>VARCHAR2</td></tr>
+<tr><td><code>OPERATION_SEQ_NUM</code></td><td>Operasyon sıra numarası</td><td>NUMBER</td></tr>
+<tr><td><code>QUANTITY_ADJUSTED</code></td><td>Düzeltilen miktar</td><td>NUMBER</td></tr>
+<tr><td><code>SHIPMENT_NUMBER</code></td><td>Sevkiyat numarası</td><td>NUMBER</td></tr>
+<tr><td><code>SOURCE_CODE</code></td><td>Kaynak kodu</td><td>VARCHAR2</td></tr>
+<tr><td><code>PARENT_TRANSACTION_ID</code></td><td>Üst hareket</td><td>NUMBER</td></tr>
+<tr><td><code>PROJECT_ID</code></td><td>Proje</td><td>NUMBER</td></tr>
+<tr><td><code>TASK_ID</code></td><td>Görev</td><td>NUMBER</td></tr>
+<tr><td><code>COST_GROUP_ID</code></td><td>Maliyet grubu kimliği</td><td>NUMBER</td></tr>
+<tr><td><code>LOCATOR_ID</code></td><td>Konum</td><td>NUMBER</td></tr>
+<tr><td><code>COST_UPDATE_ID</code></td><td>Maliyet güncellemesi</td><td>NUMBER</td></tr>
+<tr><td><code>DISTRIBUTION_ACCOUNT_ID</code></td><td>Dağıtım hesabı</td><td>NUMBER</td></tr>
+<tr><td><code>NEW_COST</code></td><td>Yeni maliyet</td><td>NUMBER</td></tr>
+<tr><td><code>SOURCE_LINE_ID</code></td><td>Kaynak satır</td><td>NUMBER</td></tr>
+<tr><td><code>SOURCE_PROJECT_ID</code></td><td>Kaynak proje</td><td>NUMBER</td></tr>
+<tr><td><code>CURRENCY_CONVERSION_RATE</code></td><td>Döviz kuru değeri</td><td>NUMBER</td></tr>
+<tr><td><code>ERROR_CODE</code></td><td>Hata kodu</td><td>VARCHAR2</td></tr>
+<tr><td><code>PM_COST_COLLECTED</code></td><td>Proje maliyetine aktarıldı mı?</td><td>VARCHAR2</td></tr>
+<tr><td><code>REVISION</code></td><td>Revizyon</td><td>VARCHAR2</td></tr>
+<tr><td><code>SOURCE_TASK_ID</code></td><td>Kaynak görev</td><td>NUMBER</td></tr>
+<tr><td><code>TRANSFER_COST_GROUP_ID</code></td><td>Karşı maliyet grubu</td><td>NUMBER</td></tr>
+<tr><td><code>CURRENCY_CODE</code></td><td>Para birimi</td><td>VARCHAR2</td></tr>
+<tr><td><code>ERROR_EXPLANATION</code></td><td>Hata açıklaması</td><td>VARCHAR2</td></tr>
+<tr><td><code>LOGICAL_TRANSACTION</code></td><td>Mantıksal hareket mi?</td><td>NUMBER</td></tr>
+<tr><td><code>OWNING_ORGANIZATION_ID</code></td><td>Sahip organizasyon</td><td>NUMBER</td></tr>
+<tr><td><code>PICKING_LINE_ID</code></td><td>Toplama satırı</td><td>NUMBER</td></tr>
+<tr><td><code>PRIOR_COST</code></td><td>Önceki maliyet</td><td>NUMBER</td></tr>
+<tr><td><code>TRANSACTION_SET_ID</code></td><td>Hareket kümesi</td><td>NUMBER</td></tr>
+<tr><td><code>LPN_ID</code></td><td>Taşıma birimi (LPN)</td><td>NUMBER</td></tr>
+<tr><td><code>MOVE_ORDER_LINE_ID</code></td><td>Taşıma emri satırı</td><td>NUMBER</td></tr>
+<tr><td><code>MOVE_TRANSACTION_ID</code></td><td>İlerletme hareketi</td><td>NUMBER</td></tr>
+<tr><td><code>REQUEST_ID</code></td><td>Eşzamanlı istek</td><td>NUMBER</td></tr>
+<tr><td><code>SECONDARY_TRANSACTION_QUANTITY</code></td><td>Hareket miktarı (ikinci birim)</td><td>NUMBER</td></tr>
+<tr><td><code>CREATED_BY</code></td><td>Oluşturan kullanıcı</td><td>NUMBER</td></tr>
+<tr><td><code>CREATION_DATE</code></td><td>Oluşturulma tarihi</td><td>DATE</td></tr>
+<tr><td><code>LAST_UPDATE_DATE</code></td><td>Son değişiklik tarihi</td><td>DATE</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>INVENTORY_ITEM_ID</code></td><td><a href="MTL_SYSTEM_ITEMS_B.html"><code>MTL_SYSTEM_ITEMS_B</code></a></td><td>INVENTORY_ITEM_ID ile eşleşir</td></tr>
+<tr><td><code>TRANSACTION_TYPE_ID</code></td><td><a href="MTL_TRANSACTION_TYPES.html"><code>MTL_TRANSACTION_TYPES</code></a></td><td>TRANSACTION_TYPE_ID ile eşleşir</td></tr>
+<tr><td><code>TRANSACTION_SOURCE_TYPE_ID</code></td><td><a href="MTL_TXN_SOURCE_TYPES.html"><code>MTL_TXN_SOURCE_TYPES</code></a></td><td>TRANSACTION_SOURCE_TYPE_ID ile eşleşir</td></tr>
+<tr><td><code>RCV_TRANSACTION_ID</code></td><td><a href="RCV_TRANSACTIONS.html"><code>RCV_TRANSACTIONS</code></a></td><td>TRANSACTION_ID ile eşleşir</td></tr>
+<tr><td><code>TRX_SOURCE_LINE_ID</code></td><td><a href="OE_ORDER_LINES_ALL.html"><code>OE_ORDER_LINES_ALL</code></a></td><td>LINE_ID ile eşleşir</td></tr>
+<tr><td><code>TRANSFER_ORGANIZATION_ID</code></td><td><a href="MTL_PARAMETERS.html"><code>MTL_PARAMETERS</code></a></td><td>ORGANIZATION_ID ile eşleşir</td></tr>
+<tr><td><code>REASON_ID</code></td><td><a href="MTL_TRANSACTION_REASONS.html"><code>MTL_TRANSACTION_REASONS</code></a></td><td>REASON_ID ile eşleşir</td></tr>
+<tr><td><code>PROJECT_ID</code></td><td><a href="PA_PROJECTS_ALL.html"><code>PA_PROJECTS_ALL</code></a></td><td>PROJECT_ID ile eşleşir</td></tr>
+<tr><td><code>TASK_ID</code></td><td><a href="PA_TASKS.html"><code>PA_TASKS</code></a></td><td>TASK_ID ile eşleşir</td></tr>
+<tr><td><code>COST_GROUP_ID</code></td><td><a href="CST_COST_GROUPS.html"><code>CST_COST_GROUPS</code></a></td><td>COST_GROUP_ID ile eşleşir</td></tr>
+<tr><td><code>LOCATOR_ID</code></td><td><a href="MTL_ITEM_LOCATIONS.html"><code>MTL_ITEM_LOCATIONS</code></a></td><td>INVENTORY_LOCATION_ID ile eşleşir</td></tr>
+<tr><td><code>COST_UPDATE_ID</code></td><td><a href="CST_COST_UPDATES.html"><code>CST_COST_UPDATES</code></a></td><td>COST_UPDATE_ID ile eşleşir</td></tr>
+<tr><td><code>DISTRIBUTION_ACCOUNT_ID</code></td><td><a href="GL_CODE_COMBINATIONS.html"><code>GL_CODE_COMBINATIONS</code></a></td><td>CODE_COMBINATION_ID ile eşleşir</td></tr>
+<tr><td><code>CURRENCY_CODE</code></td><td><a href="FND_CURRENCIES.html"><code>FND_CURRENCIES</code></a></td><td>CURRENCY_CODE ile eşleşir</td></tr>
+<tr><td><code>LPN_ID</code></td><td><a href="WMS_LICENSE_PLATE_NUMBERS.html"><code>WMS_LICENSE_PLATE_NUMBERS</code></a></td><td>LPN_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="MTL_TRANSACTION_ACCOUNTS.html"><code>MTL_TRANSACTION_ACCOUNTS</code></a>, <a href="MTL_TRANSACTION_LOT_NUMBERS.html"><code>MTL_TRANSACTION_LOT_NUMBERS</code></a>, <a href="MTL_UNIT_TRANSACTIONS.html"><code>MTL_UNIT_TRANSACTIONS</code></a>, <a href="MTL_CST_ACTUAL_COST_DETAILS.html"><code>MTL_CST_ACTUAL_COST_DETAILS</code></a></p>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/moduller/14-stok-hareket.md#mtl_material_transactions">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo ve alan adları herkese açık EBS sorgularından derlendi, açıklamalar bu rehber için yazıldı. Tipler tahminidir, alan listeleri eksiksiz değildir. Oracle'ın resmî dokümanı değildir. Oracle ve E-Business Suite, Oracle'ın markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/MTL_MATERIAL_TRANSACTIONS.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>XLE_ENTITY_PROFILES tablosu: Tüzel kişiler | Oracle EBS</title>
+<meta name="description" content="Oracle EBS XLE_ENTITY_PROFILES tablosu: Tüzel kişiler. 5 alanın Türkçe açıklaması ve tipi: LEGAL_ENTITY_ID, NAME, LEGAL_ENTITY_IDENTIFIER, PARTY_ID, TRANSACTING_ENTITY_FLAG.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/XLE_ENTITY_PROFILES.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/XLE_ENTITY_PROFILES.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/XLE_ENTITY_PROFILES.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Tablo Rehberi", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "XLE_ENTITY_PROFILES", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/XLE_ENTITY_PROFILES.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Tablo Rehberi</a> / <a href="../tablolar.html#m20">Kuruluş ve Şirket Yapısı</a></nav>
+<h1><code>XLE_ENTITY_PROFILES</code> tablosu</h1>
+<p>Tüzel kişiler. Oracle EBS veritabanında, Kuruluş ve Şirket Yapısı modülünde yer alır.</p>
+<p>Birincil anahtar: <code>LEGAL_ENTITY_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>LEGAL_ENTITY_ID</code></td><td>Tüzel kişi</td><td>NUMBER</td></tr>
+<tr><td><code>NAME</code></td><td>Ad</td><td>VARCHAR2</td></tr>
+<tr><td><code>LEGAL_ENTITY_IDENTIFIER</code></td><td>Tüzel kişi numarası</td><td>VARCHAR2</td></tr>
+<tr><td><code>PARTY_ID</code></td><td>Taraf</td><td>NUMBER</td></tr>
+<tr><td><code>TRANSACTING_ENTITY_FLAG</code></td><td>İşlem yapan tüzel kişi mi?</td><td>VARCHAR2</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>PARTY_ID</code></td><td><a href="HZ_PARTIES.html"><code>HZ_PARTIES</code></a></td><td>PARTY_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="RA_CUSTOMER_TRX_ALL.html"><code>RA_CUSTOMER_TRX_ALL</code></a>, <a href="AR_CASH_RECEIPTS_ALL.html"><code>AR_CASH_RECEIPTS_ALL</code></a>, <a href="CE_BANK_ACCT_USES_ALL.html"><code>CE_BANK_ACCT_USES_ALL</code></a>, <a href="GMF_PERIOD_STATUSES.html"><code>GMF_PERIOD_STATUSES</code></a></p>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/moduller/21-kurulus.md#xle_entity_profiles">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo ve alan adları herkese açık EBS sorgularından derlendi, açıklamalar bu rehber için yazıldı. Tipler tahminidir, alan listeleri eksiksiz değildir. Oracle'ın resmî dokümanı değildir. Oracle ve E-Business Suite, Oracle'ın markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/XLE_ENTITY_PROFILES.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

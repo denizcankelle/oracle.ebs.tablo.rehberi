@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AR_PAYMENT_SCHEDULES_ALL tablosu: Alacak taksitleri, vadeler ve kalan tutar | Oracle EBS</title>
+<meta name="description" content="Oracle EBS AR_PAYMENT_SCHEDULES_ALL tablosu: Alacak taksitleri, vadeler ve kalan tutar. 29 alanın Türkçe açıklaması ve tipi: PAYMENT_SCHEDULE_ID, CUSTOMER_TRX_ID, AMOUNT_DUE_ORIGINAL, GL_DATE, DUE_DATE, AMOUNT_DUE_REMAINING.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/AR_PAYMENT_SCHEDULES_ALL.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/AR_PAYMENT_SCHEDULES_ALL.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/AR_PAYMENT_SCHEDULES_ALL.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Tablo Rehberi", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "AR_PAYMENT_SCHEDULES_ALL", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/AR_PAYMENT_SCHEDULES_ALL.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Tablo Rehberi</a> / <a href="../tablolar.html#m4">Alacaklar (AR)</a></nav>
+<h1><code>AR_PAYMENT_SCHEDULES_ALL</code> tablosu</h1>
+<p>Alacak taksitleri, vadeler ve kalan tutar. Oracle EBS veritabanında, Alacaklar (AR) modülünde yer alır.</p>
+<p class="not">Bütün faaliyet birimlerini birlikte tutar: <code>ORG_ID</code> süzgeci yazın.</p>
+<p class="not">Sorgularda görülen, açıklaması yazılmayan alanlar: <code>IN_COLLECTION</code></p>
+<p>Birincil anahtar: <code>PAYMENT_SCHEDULE_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>PAYMENT_SCHEDULE_ID</code></td><td>Taksit kaydı</td><td>NUMBER</td></tr>
+<tr><td><code>CUSTOMER_TRX_ID</code></td><td>Fatura (işlem) kimliği</td><td>NUMBER</td></tr>
+<tr><td><code>AMOUNT_DUE_ORIGINAL</code></td><td>İlk tutar</td><td>NUMBER</td></tr>
+<tr><td><code>GL_DATE</code></td><td>Muhasebe (GL) tarihi</td><td>DATE</td></tr>
+<tr><td><code>DUE_DATE</code></td><td>Vade tarihi</td><td>DATE</td></tr>
+<tr><td><code>AMOUNT_DUE_REMAINING</code></td><td>Kalan tutar</td><td>NUMBER</td></tr>
+<tr><td><code>INVOICE_CURRENCY_CODE</code></td><td>Fatura para birimi</td><td>VARCHAR2</td></tr>
+<tr><td><code>CASH_RECEIPT_ID</code></td><td>Tahsilat (sınıf PMT ise)</td><td>NUMBER</td></tr>
+<tr><td><code>TRX_NUMBER</code></td><td>Belge numarası</td><td>VARCHAR2</td></tr>
+<tr><td><code>CLASS</code></td><td>Belge sınıfı (INV fatura, CM alacak dekontu, DM borç dekontu, PMT tahsilat, CB ters ibraz)</td><td>VARCHAR2</td></tr>
+<tr><td><code>CUSTOMER_ID</code></td><td>Müşteri kimliği</td><td>NUMBER</td></tr>
+<tr><td><code>ORG_ID</code></td><td>Faaliyet birimi (org_id)</td><td>NUMBER</td></tr>
+<tr><td><code>STATUS</code></td><td>Durum (OP açık, CL kapalı)</td><td>VARCHAR2</td></tr>
+<tr><td><code>CUSTOMER_SITE_USE_ID</code></td><td>Müşteri adresi kullanımı</td><td>NUMBER</td></tr>
+<tr><td><code>TERMS_SEQUENCE_NUMBER</code></td><td>Taksit sırası</td><td>NUMBER</td></tr>
+<tr><td><code>AMOUNT_APPLIED</code></td><td>Uygulanan tutar</td><td>NUMBER</td></tr>
+<tr><td><code>AMOUNT_CREDITED</code></td><td>Alacak dekontuyla düşülen tutar</td><td>NUMBER</td></tr>
+<tr><td><code>AMOUNT_IN_DISPUTE</code></td><td>İtiraz edilen tutar</td><td>NUMBER</td></tr>
+<tr><td><code>GL_DATE_CLOSED</code></td><td>Muhasebede kapanış tarihi</td><td>DATE</td></tr>
+<tr><td><code>TRX_DATE</code></td><td>Fatura (işlem) tarihi</td><td>DATE</td></tr>
+<tr><td><code>ACCTD_AMOUNT_DUE_REMAINING</code></td><td>Kalan tutar (defter para birimi)</td><td>NUMBER</td></tr>
+<tr><td><code>ACTUAL_DATE_CLOSED</code></td><td>Fiilî kapanış tarihi</td><td>DATE</td></tr>
+<tr><td><code>EXCHANGE_RATE</code></td><td>Kur değeri</td><td>NUMBER</td></tr>
+<tr><td><code>TERM_ID</code></td><td>Ödeme koşulu kimliği</td><td>NUMBER</td></tr>
+<tr><td><code>AMOUNT_ADJUSTED</code></td><td>Düzeltilen tutar</td><td>NUMBER</td></tr>
+<tr><td><code>CONS_INV_ID</code></td><td>Birleştirilmiş fatura</td><td>NUMBER</td></tr>
+<tr><td><code>TAX_ORIGINAL</code></td><td>İlk vergi tutarı</td><td>NUMBER</td></tr>
+<tr><td><code>CUST_TRX_TYPE_ID</code></td><td>Fatura (işlem) türü</td><td>NUMBER</td></tr>
+<tr><td><code>PROGRAM_APPLICATION_ID</code></td><td>Programın uygulaması *</td><td>NUMBER</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>CUSTOMER_TRX_ID</code></td><td><a href="RA_CUSTOMER_TRX_ALL.html"><code>RA_CUSTOMER_TRX_ALL</code></a></td><td>CUSTOMER_TRX_ID ile eşleşir</td></tr>
+<tr><td><code>INVOICE_CURRENCY_CODE</code></td><td><a href="FND_CURRENCIES.html"><code>FND_CURRENCIES</code></a></td><td>CURRENCY_CODE ile eşleşir</td></tr>
+<tr><td><code>CASH_RECEIPT_ID</code></td><td><a href="AR_CASH_RECEIPTS_ALL.html"><code>AR_CASH_RECEIPTS_ALL</code></a></td><td>CASH_RECEIPT_ID ile eşleşir</td></tr>
+<tr><td><code>CUSTOMER_ID</code></td><td><a href="HZ_CUST_ACCOUNTS.html"><code>HZ_CUST_ACCOUNTS</code></a></td><td>CUST_ACCOUNT_ID ile eşleşir</td></tr>
+<tr><td><code>ORG_ID</code></td><td><a href="HR_OPERATING_UNITS.html"><code>HR_OPERATING_UNITS</code></a></td><td>ORGANIZATION_ID ile eşleşir</td></tr>
+<tr><td><code>CUSTOMER_SITE_USE_ID</code></td><td><a href="HZ_CUST_SITE_USES_ALL.html"><code>HZ_CUST_SITE_USES_ALL</code></a></td><td>SITE_USE_ID ile eşleşir</td></tr>
+<tr><td><code>TERM_ID</code></td><td><a href="RA_TERMS_B.html"><code>RA_TERMS_B</code></a></td><td>TERM_ID ile eşleşir</td></tr>
+<tr><td><code>CUST_TRX_TYPE_ID</code></td><td><a href="RA_CUST_TRX_TYPES_ALL.html"><code>RA_CUST_TRX_TYPES_ALL</code></a></td><td>CUST_TRX_TYPE_ID ile eşleşir</td></tr>
+<tr><td><code>PROGRAM_APPLICATION_ID</code></td><td><a href="FND_APPLICATION.html"><code>FND_APPLICATION</code></a></td><td>APPLICATION_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="AR_RECEIVABLE_APPLICATIONS_ALL.html"><code>AR_RECEIVABLE_APPLICATIONS_ALL</code></a>, <a href="AR_ADJUSTMENTS_ALL.html"><code>AR_ADJUSTMENTS_ALL</code></a></p>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/moduller/05-alacaklar.md#ar_payment_schedules_all">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo ve alan adları herkese açık EBS sorgularından derlendi, açıklamalar bu rehber için yazıldı. Tipler tahminidir, alan listeleri eksiksiz değildir. Oracle'ın resmî dokümanı değildir. Oracle ve E-Business Suite, Oracle'ın markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/AR_PAYMENT_SCHEDULES_ALL.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

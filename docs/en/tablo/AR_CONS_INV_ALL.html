@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AR_CONS_INV_ALL table: Consolidated billing invoices | Oracle EBS</title>
+<meta name="description" content="Oracle EBS table AR_CONS_INV_ALL: Consolidated billing invoices. Descriptions and types of its 12 fields: CONS_BILLING_NUMBER, CONS_INV_ID, CUSTOMER_ID, SITE_USE_ID, CUT_OFF_DATE, DUE_DATE.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/AR_CONS_INV_ALL.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/AR_CONS_INV_ALL.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/AR_CONS_INV_ALL.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Table Guide", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "AR_CONS_INV_ALL", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/AR_CONS_INV_ALL.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Table Guide</a> / <a href="../tablolar.html#m4">Receivables (AR)</a></nav>
+<h1><code>AR_CONS_INV_ALL</code> table</h1>
+<p>Consolidated billing invoices. Part of the Receivables (AR) module in the Oracle EBS database.</p>
+<p class="not">Holds all operating units together: filter on <code>ORG_ID</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>CONS_BILLING_NUMBER</code></td><td>Consolidated billing number</td><td>VARCHAR2</td></tr>
+<tr><td><code>CONS_INV_ID</code></td><td>Consolidated invoice *</td><td>NUMBER</td></tr>
+<tr><td><code>CUSTOMER_ID</code></td><td>Customer *</td><td>NUMBER</td></tr>
+<tr><td><code>SITE_USE_ID</code></td><td>Site use *</td><td>NUMBER</td></tr>
+<tr><td><code>CUT_OFF_DATE</code></td><td>Cut off date *</td><td>DATE</td></tr>
+<tr><td><code>DUE_DATE</code></td><td>Due date *</td><td>DATE</td></tr>
+<tr><td><code>BILLING_DATE</code></td><td>Billing date *</td><td>DATE</td></tr>
+<tr><td><code>CURRENCY_CODE</code></td><td>Currency *</td><td>VARCHAR2</td></tr>
+<tr><td><code>BEGINNING_BALANCE</code></td><td>Beginning balance *</td><td>NUMBER</td></tr>
+<tr><td><code>ENDING_BALANCE</code></td><td>Ending balance *</td><td>NUMBER</td></tr>
+<tr><td><code>STATUS</code></td><td>Status *</td><td>VARCHAR2</td></tr>
+<tr><td><code>ORG_ID</code></td><td>Operating unit (org_id) *</td><td>NUMBER</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>CUSTOMER_ID</code></td><td><a href="HZ_CUST_ACCOUNTS.html"><code>HZ_CUST_ACCOUNTS</code></a></td><td>matches CUST_ACCOUNT_ID</td></tr>
+<tr><td><code>SITE_USE_ID</code></td><td><a href="HZ_CUST_SITE_USES_ALL.html"><code>HZ_CUST_SITE_USES_ALL</code></a></td><td>matches SITE_USE_ID</td></tr>
+<tr><td><code>CURRENCY_CODE</code></td><td><a href="FND_CURRENCIES.html"><code>FND_CURRENCIES</code></a></td><td>matches CURRENCY_CODE</td></tr>
+<tr><td><code>ORG_ID</code></td><td><a href="HR_OPERATING_UNITS.html"><code>HR_OPERATING_UNITS</code></a></td><td>matches ORGANIZATION_ID</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/en/modules/05-alacaklar.md#ar_cons_inv_all">Open on GitHub</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Table and field names were collected from public EBS queries; the descriptions were written for this guide. Types are estimates and field lists are not complete. Not official Oracle documentation. Oracle and E-Business Suite are trademarks of Oracle.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/AR_CONS_INV_ALL.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

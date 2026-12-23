@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CSI_ITEM_INSTANCES table: Item instances (installed base) | Oracle EBS</title>
+<meta name="description" content="Oracle EBS table CSI_ITEM_INSTANCES: Item instances (installed base). Descriptions and types of its 13 fields: INSTANCE_ID, INSTANCE_NUMBER, INVENTORY_ITEM_ID, LAST_VLD_ORGANIZATION_ID, SERIAL_NUMBER, ACTIVE_END_DATE.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/CSI_ITEM_INSTANCES.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/CSI_ITEM_INSTANCES.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/CSI_ITEM_INSTANCES.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Table Guide", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "CSI_ITEM_INSTANCES", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/CSI_ITEM_INSTANCES.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Table Guide</a> / <a href="../tablolar.html#m13">Inventory Transactions (INV)</a></nav>
+<h1><code>CSI_ITEM_INSTANCES</code> table</h1>
+<p>Item instances (installed base). Part of the Inventory Transactions (INV) module in the Oracle EBS database.</p>
+<p class="not">Fields seen in queries, without a description: <code>INSTALL_LOCATION_ID</code>, <code>INV_MASTER_ORGANIZATION_ID</code>, <code>INV_ORGANIZATION_ID</code>, <code>INV_SUBINVENTORY_NAME</code></p>
+<p>Primary key: <code>INSTANCE_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>INSTANCE_ID</code></td><td>Instance</td><td>NUMBER</td></tr>
+<tr><td><code>INSTANCE_NUMBER</code></td><td>Instance number</td><td>VARCHAR2</td></tr>
+<tr><td><code>INVENTORY_ITEM_ID</code></td><td>Inventory item ID</td><td>NUMBER</td></tr>
+<tr><td><code>LAST_VLD_ORGANIZATION_ID</code></td><td>Last validating organization</td><td>NUMBER</td></tr>
+<tr><td><code>SERIAL_NUMBER</code></td><td>Serial number</td><td>VARCHAR2</td></tr>
+<tr><td><code>ACTIVE_END_DATE</code></td><td>Active end date</td><td>DATE</td></tr>
+<tr><td><code>ACTIVE_START_DATE</code></td><td>Active start date</td><td>DATE</td></tr>
+<tr><td><code>INSTANCE_DESCRIPTION</code></td><td>Instance description</td><td>VARCHAR2</td></tr>
+<tr><td><code>INSTANCE_STATUS_ID</code></td><td>Instance status</td><td>NUMBER</td></tr>
+<tr><td><code>LOCATION_TYPE_CODE</code></td><td>Location type</td><td>VARCHAR2</td></tr>
+<tr><td><code>OWNER_PARTY_ID</code></td><td>Owner party</td><td>NUMBER</td></tr>
+<tr><td><code>CATEGORY_ID</code></td><td>Category</td><td>NUMBER</td></tr>
+<tr><td><code>LOCATION_ID</code></td><td>Location</td><td>NUMBER</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>INVENTORY_ITEM_ID</code></td><td><a href="MTL_SYSTEM_ITEMS_B.html"><code>MTL_SYSTEM_ITEMS_B</code></a></td><td>matches INVENTORY_ITEM_ID</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/en/modules/14-stok-hareket.md#csi_item_instances">Open on GitHub</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Table and field names were collected from public EBS queries; the descriptions were written for this guide. Types are estimates and field lists are not complete. Not official Oracle documentation. Oracle and E-Business Suite are trademarks of Oracle.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/CSI_ITEM_INSTANCES.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

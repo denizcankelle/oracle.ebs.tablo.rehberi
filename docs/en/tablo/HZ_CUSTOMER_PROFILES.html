@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HZ_CUSTOMER_PROFILES table: Customer profiles (credit, collection) | Oracle EBS</title>
+<meta name="description" content="Oracle EBS table HZ_CUSTOMER_PROFILES: Customer profiles (credit, collection). Descriptions and types of its 14 fields: CUST_ACCOUNT_PROFILE_ID, CUST_ACCOUNT_ID, SITE_USE_ID, PROFILE_CLASS_ID, COLLECTOR_ID, PARTY_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/HZ_CUSTOMER_PROFILES.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/HZ_CUSTOMER_PROFILES.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/HZ_CUSTOMER_PROFILES.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Table Guide", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "HZ_CUSTOMER_PROFILES", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/HZ_CUSTOMER_PROFILES.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Table Guide</a> / <a href="../tablolar.html#m5">Customers and Parties (TCA)</a></nav>
+<h1><code>HZ_CUSTOMER_PROFILES</code> table</h1>
+<p>Customer profiles (credit, collection). Part of the Customers and Parties (TCA) module in the Oracle EBS database.</p>
+<p class="not">Fields seen in queries, without a description: <code>CREDIT_BALANCE_STATEMENTS</code>, <code>DISCOUNT_TERMS</code>, <code>DUNNING_LETTERS</code>, <code>SEND_STATEMENTS</code></p>
+<p>Primary key: <code>CUST_ACCOUNT_PROFILE_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>CUST_ACCOUNT_PROFILE_ID</code></td><td>Customer account profile</td><td>NUMBER</td></tr>
+<tr><td><code>CUST_ACCOUNT_ID</code></td><td>Customer account</td><td>NUMBER</td></tr>
+<tr><td><code>SITE_USE_ID</code></td><td>Site use</td><td>NUMBER</td></tr>
+<tr><td><code>PROFILE_CLASS_ID</code></td><td>Profile class</td><td>NUMBER</td></tr>
+<tr><td><code>COLLECTOR_ID</code></td><td>Collector</td><td>NUMBER</td></tr>
+<tr><td><code>PARTY_ID</code></td><td>Party</td><td>NUMBER</td></tr>
+<tr><td><code>CREDIT_HOLD</code></td><td>Credit hold</td><td>VARCHAR2</td></tr>
+<tr><td><code>CREDIT_CHECKING</code></td><td>Credit checking</td><td>VARCHAR2</td></tr>
+<tr><td><code>STANDARD_TERMS</code></td><td>Standard terms</td><td>NUMBER</td></tr>
+<tr><td><code>STATEMENT_CYCLE_ID</code></td><td>Statement cycle</td><td>NUMBER</td></tr>
+<tr><td><code>STATUS</code></td><td>Status (A active, I inactive)</td><td>VARCHAR2</td></tr>
+<tr><td><code>CREATED_BY</code></td><td>Created by</td><td>NUMBER</td></tr>
+<tr><td><code>CREATION_DATE</code></td><td>Creation date</td><td>DATE</td></tr>
+<tr><td><code>LAST_UPDATE_DATE</code></td><td>Last update date</td><td>DATE</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>CUST_ACCOUNT_ID</code></td><td><a href="HZ_CUST_ACCOUNTS.html"><code>HZ_CUST_ACCOUNTS</code></a></td><td>matches CUST_ACCOUNT_ID</td></tr>
+<tr><td><code>SITE_USE_ID</code></td><td><a href="HZ_CUST_SITE_USES_ALL.html"><code>HZ_CUST_SITE_USES_ALL</code></a></td><td>matches SITE_USE_ID</td></tr>
+<tr><td><code>PROFILE_CLASS_ID</code></td><td><a href="HZ_CUST_PROFILE_CLASSES.html"><code>HZ_CUST_PROFILE_CLASSES</code></a></td><td>matches PROFILE_CLASS_ID</td></tr>
+<tr><td><code>COLLECTOR_ID</code></td><td><a href="AR_COLLECTORS.html"><code>AR_COLLECTORS</code></a></td><td>matches COLLECTOR_ID</td></tr>
+<tr><td><code>PARTY_ID</code></td><td><a href="HZ_PARTIES.html"><code>HZ_PARTIES</code></a></td><td>matches PARTY_ID</td></tr>
+<tr><td><code>STATEMENT_CYCLE_ID</code></td><td><a href="AR_STATEMENT_CYCLES.html"><code>AR_STATEMENT_CYCLES</code></a></td><td>matches STATEMENT_CYCLE_ID</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="HZ_CUST_PROFILE_AMTS.html"><code>HZ_CUST_PROFILE_AMTS</code></a></p>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/en/modules/06-musteri.md#hz_customer_profiles">Open on GitHub</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Table and field names were collected from public EBS queries; the descriptions were written for this guide. Types are estimates and field lists are not complete. Not official Oracle documentation. Oracle and E-Business Suite are trademarks of Oracle.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/HZ_CUSTOMER_PROFILES.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

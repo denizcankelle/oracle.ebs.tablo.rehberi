@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PO_REQUISITION_HEADERS_ALL table: Requisition headers | Oracle EBS</title>
+<meta name="description" content="Oracle EBS table PO_REQUISITION_HEADERS_ALL: Requisition headers. Descriptions and types of its 20 fields: REQUISITION_HEADER_ID, AUTHORIZATION_STATUS, ORG_ID, PREPARER_ID, DESCRIPTION, TYPE_LOOKUP_CODE.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/PO_REQUISITION_HEADERS_ALL.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/PO_REQUISITION_HEADERS_ALL.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/PO_REQUISITION_HEADERS_ALL.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Table Guide", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PO_REQUISITION_HEADERS_ALL", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/PO_REQUISITION_HEADERS_ALL.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Table Guide</a> / <a href="../tablolar.html#m9">Purchasing (PO)</a></nav>
+<h1><code>PO_REQUISITION_HEADERS_ALL</code> table</h1>
+<p>Requisition headers. Part of the Purchasing (PO) module in the Oracle EBS database.</p>
+<p class="not">Holds all operating units together: filter on <code>ORG_ID</code>.</p>
+<p class="not">Fields seen in queries, without a description: <code>CHANGE_PENDING_FLAG</code>, <code>CONTRACTOR_REQUISITION_FLAG</code>, <code>EMERGENCY_PO_NUM</code></p>
+<p>Primary key: <code>REQUISITION_HEADER_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>REQUISITION_HEADER_ID</code></td><td>Requisition header</td><td>NUMBER</td></tr>
+<tr><td><code>AUTHORIZATION_STATUS</code></td><td>Approval status of the requisition (INCOMPLETE, IN PROCESS, APPROVED, REJECTED, CANCELLED)</td><td>VARCHAR2</td></tr>
+<tr><td><code>ORG_ID</code></td><td>Operating unit (org_id)</td><td>NUMBER</td></tr>
+<tr><td><code>PREPARER_ID</code></td><td>Preparer</td><td>NUMBER</td></tr>
+<tr><td><code>DESCRIPTION</code></td><td>Description</td><td>VARCHAR2</td></tr>
+<tr><td><code>TYPE_LOOKUP_CODE</code></td><td>Requisition type (PURCHASE, INTERNAL)</td><td>VARCHAR2</td></tr>
+<tr><td><code>APPROVED_DATE</code></td><td>Approved date</td><td>DATE</td></tr>
+<tr><td><code>ATTRIBUTE_CATEGORY</code></td><td>Attribute category</td><td>VARCHAR2</td></tr>
+<tr><td><code>CLOSED_CODE</code></td><td>Closure status</td><td>VARCHAR2</td></tr>
+<tr><td><code>INTERFACE_SOURCE_CODE</code></td><td>Interface source code</td><td>VARCHAR2</td></tr>
+<tr><td><code>NOTE_TO_AUTHORIZER</code></td><td>Note to authorizer</td><td>VARCHAR2</td></tr>
+<tr><td><code>WF_ITEM_KEY</code></td><td>Key of the workflow item</td><td>VARCHAR2</td></tr>
+<tr><td><code>WF_ITEM_TYPE</code></td><td>Type of the workflow item</td><td>VARCHAR2</td></tr>
+<tr><td><code>CANCEL_FLAG</code></td><td>Cancel flag</td><td>VARCHAR2</td></tr>
+<tr><td><code>REQUEST_ID</code></td><td>Request *</td><td>NUMBER</td></tr>
+<tr><td><code>SEGMENT1</code></td><td>Requisition number</td><td>VARCHAR2</td></tr>
+<tr><td><code>CREATED_BY</code></td><td>Created by</td><td>NUMBER</td></tr>
+<tr><td><code>CREATION_DATE</code></td><td>Creation date</td><td>DATE</td></tr>
+<tr><td><code>LAST_UPDATED_BY</code></td><td>Last updated by</td><td>NUMBER</td></tr>
+<tr><td><code>LAST_UPDATE_DATE</code></td><td>Last update date</td><td>DATE</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>ORG_ID</code></td><td><a href="HR_OPERATING_UNITS.html"><code>HR_OPERATING_UNITS</code></a></td><td>matches ORGANIZATION_ID</td></tr>
+<tr><td><code>PREPARER_ID</code></td><td><a href="PER_ALL_PEOPLE_F.html"><code>PER_ALL_PEOPLE_F</code></a></td><td>matches PERSON_ID</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="PO_REQUISITION_LINES_ALL.html"><code>PO_REQUISITION_LINES_ALL</code></a></p>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/en/modules/10-satinalma.md#po_requisition_headers_all">Open on GitHub</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Table and field names were collected from public EBS queries; the descriptions were written for this guide. Types are estimates and field lists are not complete. Not official Oracle documentation. Oracle and E-Business Suite are trademarks of Oracle.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/PO_REQUISITION_HEADERS_ALL.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AP_INV_APRVL_HIST_ALL tablosu: Fatura onay geçmişi | Oracle EBS</title>
+<meta name="description" content="Oracle EBS AP_INV_APRVL_HIST_ALL tablosu: Fatura onay geçmişi. 11 alanın Türkçe açıklaması ve tipi: APPROVAL_HISTORY_ID, INVOICE_ID, ITERATION, RESPONSE, APPROVER_ID, APPROVER_NAME.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/AP_INV_APRVL_HIST_ALL.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/AP_INV_APRVL_HIST_ALL.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/AP_INV_APRVL_HIST_ALL.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Tablo Rehberi", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "AP_INV_APRVL_HIST_ALL", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/AP_INV_APRVL_HIST_ALL.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Tablo Rehberi</a> / <a href="../tablolar.html#m2">Borçlar (AP)</a></nav>
+<h1><code>AP_INV_APRVL_HIST_ALL</code> tablosu</h1>
+<p>Fatura onay geçmişi. Oracle EBS veritabanında, Borçlar (AP) modülünde yer alır.</p>
+<p class="not">Bütün faaliyet birimlerini birlikte tutar: <code>ORG_ID</code> süzgeci yazın.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>APPROVAL_HISTORY_ID</code></td><td>Onay geçmişi kaydı *</td><td>NUMBER</td></tr>
+<tr><td><code>INVOICE_ID</code></td><td>Fatura *</td><td>NUMBER</td></tr>
+<tr><td><code>ITERATION</code></td><td>Kaçıncı onay turu *</td><td>NUMBER</td></tr>
+<tr><td><code>RESPONSE</code></td><td>Verilen yanıt *</td><td>VARCHAR2</td></tr>
+<tr><td><code>APPROVER_ID</code></td><td>Onaylayan *</td><td>NUMBER</td></tr>
+<tr><td><code>APPROVER_NAME</code></td><td>Onaylayanın adı *</td><td>VARCHAR2</td></tr>
+<tr><td><code>AMOUNT_APPROVED</code></td><td>Onaylanan fatura tutarı *</td><td>NUMBER</td></tr>
+<tr><td><code>LINE_NUMBER</code></td><td>Satır no *</td><td>NUMBER</td></tr>
+<tr><td><code>HISTORY_TYPE</code></td><td>Geçmiş kaydı türü *</td><td>VARCHAR2</td></tr>
+<tr><td><code>APPROVER_COMMENTS</code></td><td>Onaylayanın açıklaması *</td><td>VARCHAR2</td></tr>
+<tr><td><code>ORG_ID</code></td><td>Faaliyet birimi (org_id) *</td><td>NUMBER</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>INVOICE_ID</code></td><td><a href="AP_INVOICES_ALL.html"><code>AP_INVOICES_ALL</code></a></td><td>INVOICE_ID ile eşleşir</td></tr>
+<tr><td><code>ORG_ID</code></td><td><a href="HR_OPERATING_UNITS.html"><code>HR_OPERATING_UNITS</code></a></td><td>ORGANIZATION_ID ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/moduller/03-borclar.md#ap_inv_aprvl_hist_all">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo ve alan adları herkese açık EBS sorgularından derlendi, açıklamalar bu rehber için yazıldı. Tipler tahminidir, alan listeleri eksiksiz değildir. Oracle'ın resmî dokümanı değildir. Oracle ve E-Business Suite, Oracle'ın markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/AP_INV_APRVL_HIST_ALL.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

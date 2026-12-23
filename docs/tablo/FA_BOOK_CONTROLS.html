@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FA_BOOK_CONTROLS tablosu: Varlık defteri tanımları | Oracle EBS</title>
+<meta name="description" content="Oracle EBS FA_BOOK_CONTROLS tablosu: Varlık defteri tanımları. 9 alanın Türkçe açıklaması ve tipi: BOOK_TYPE_CODE, DISTRIBUTION_SOURCE_BOOK, SET_OF_BOOKS_ID, BOOK_CLASS, BOOK_TYPE_NAME, CURRENT_FISCAL_YEAR.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/FA_BOOK_CONTROLS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/FA_BOOK_CONTROLS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/FA_BOOK_CONTROLS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Tablo Rehberi", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "FA_BOOK_CONTROLS", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/FA_BOOK_CONTROLS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Tablo Rehberi</a> / <a href="../tablolar.html#m8">Duran Varlık (FA)</a></nav>
+<h1><code>FA_BOOK_CONTROLS</code> tablosu</h1>
+<p>Varlık defteri tanımları. Oracle EBS veritabanında, Duran Varlık (FA) modülünde yer alır.</p>
+<p>Birincil anahtar: <code>BOOK_TYPE_CODE</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>BOOK_TYPE_CODE</code></td><td>Varlık defteri</td><td>VARCHAR2</td></tr>
+<tr><td><code>DISTRIBUTION_SOURCE_BOOK</code></td><td>Dağıtımın kaynak defteri</td><td>VARCHAR2</td></tr>
+<tr><td><code>SET_OF_BOOKS_ID</code></td><td>Defter kimliği (11i, SOB)</td><td>NUMBER</td></tr>
+<tr><td><code>BOOK_CLASS</code></td><td>Defter sınıfı</td><td>VARCHAR2</td></tr>
+<tr><td><code>BOOK_TYPE_NAME</code></td><td>Varlık defteri adı</td><td>VARCHAR2</td></tr>
+<tr><td><code>CURRENT_FISCAL_YEAR</code></td><td>Geçerli mali yıl</td><td>NUMBER</td></tr>
+<tr><td><code>ACCOUNTING_FLEX_STRUCTURE</code></td><td>Hesap yapısı numarası</td><td>NUMBER</td></tr>
+<tr><td><code>FISCAL_YEAR_NAME</code></td><td>Mali yıl tanımı</td><td>VARCHAR2</td></tr>
+<tr><td><code>INITIAL_PERIOD_COUNTER</code></td><td>İlk dönem sayacı</td><td>NUMBER</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>SET_OF_BOOKS_ID</code></td><td><a href="GL_LEDGERS.html"><code>GL_LEDGERS</code></a></td><td>LEDGER_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="FA_BOOKS.html"><code>FA_BOOKS</code></a>, <a href="FA_CATEGORY_BOOKS.html"><code>FA_CATEGORY_BOOKS</code></a>, <a href="FA_DISTRIBUTION_HISTORY.html"><code>FA_DISTRIBUTION_HISTORY</code></a>, <a href="FA_TRANSACTION_HEADERS.html"><code>FA_TRANSACTION_HEADERS</code></a>, <a href="FA_ADJUSTMENTS.html"><code>FA_ADJUSTMENTS</code></a>, <a href="FA_RETIREMENTS.html"><code>FA_RETIREMENTS</code></a>, <a href="FA_DEPRN_SUMMARY.html"><code>FA_DEPRN_SUMMARY</code></a>, <a href="FA_DEPRN_DETAIL.html"><code>FA_DEPRN_DETAIL</code></a>, <a href="FA_DEPRN_PERIODS.html"><code>FA_DEPRN_PERIODS</code></a>, <a href="FA_MASS_ADDITIONS.html"><code>FA_MASS_ADDITIONS</code></a>, <a href="PA_PROJECT_ASSETS_ALL.html"><code>PA_PROJECT_ASSETS_ALL</code></a></p>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/moduller/09-duran-varlik.md#fa_book_controls">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo ve alan adları herkese açık EBS sorgularından derlendi, açıklamalar bu rehber için yazıldı. Tipler tahminidir, alan listeleri eksiksiz değildir. Oracle'ın resmî dokümanı değildir. Oracle ve E-Business Suite, Oracle'ın markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/FA_BOOK_CONTROLS.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

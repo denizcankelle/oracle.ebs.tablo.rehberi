@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>QP_LIST_LINES tablosu: Fiyat listesi satırları | Oracle EBS</title>
+<meta name="description" content="Oracle EBS QP_LIST_LINES tablosu: Fiyat listesi satırları. 11 alanın Türkçe açıklaması ve tipi: LIST_LINE_ID, LIST_LINE_TYPE_CODE, OPERAND, LIST_HEADER_ID, LIST_LINE_NO, START_DATE_ACTIVE.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/QP_LIST_LINES.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/QP_LIST_LINES.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/QP_LIST_LINES.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Tablo Rehberi", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "QP_LIST_LINES", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/QP_LIST_LINES.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Tablo Rehberi</a> / <a href="../tablolar.html#m10">Sipariş Yönetimi (OM)</a></nav>
+<h1><code>QP_LIST_LINES</code> tablosu</h1>
+<p>Fiyat listesi satırları. Oracle EBS veritabanında, Sipariş Yönetimi (OM) modülünde yer alır.</p>
+<p>Birincil anahtar: <code>LIST_LINE_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>LIST_LINE_ID</code></td><td>Fiyat listesi satırı</td><td>NUMBER</td></tr>
+<tr><td><code>LIST_LINE_TYPE_CODE</code></td><td>Fiyat satırı türü</td><td>VARCHAR2</td></tr>
+<tr><td><code>OPERAND</code></td><td>İndirim veya fiyat değeri</td><td>NUMBER</td></tr>
+<tr><td><code>LIST_HEADER_ID</code></td><td>Fiyat listesi</td><td>NUMBER</td></tr>
+<tr><td><code>LIST_LINE_NO</code></td><td>Fiyat satırı numarası</td><td>VARCHAR2</td></tr>
+<tr><td><code>START_DATE_ACTIVE</code></td><td>Etkinliğin başlangıç tarihi *</td><td>DATE</td></tr>
+<tr><td><code>END_DATE_ACTIVE</code></td><td>Etkinliğin bitiş tarihi *</td><td>DATE</td></tr>
+<tr><td><code>ARITHMETIC_OPERATOR</code></td><td>İşlem türü (yüzde, tutar) *</td><td>VARCHAR2</td></tr>
+<tr><td><code>LIST_PRICE</code></td><td>Listedeki fiyat *</td><td>NUMBER</td></tr>
+<tr><td><code>MODIFIER_LEVEL_CODE</code></td><td>Uygulama düzeyi (sipariş, satır) *</td><td>VARCHAR2</td></tr>
+<tr><td><code>AUTOMATIC_FLAG</code></td><td>Kendiliğinden uygulansın mı? *</td><td>VARCHAR2</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>LIST_HEADER_ID</code></td><td><a href="QP_LIST_HEADERS_B.html"><code>QP_LIST_HEADERS_B</code></a></td><td>LIST_HEADER_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="QP_QUALIFIERS.html"><code>QP_QUALIFIERS</code></a></p>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/moduller/11-siparis.md#qp_list_lines">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo ve alan adları herkese açık EBS sorgularından derlendi, açıklamalar bu rehber için yazıldı. Tipler tahminidir, alan listeleri eksiksiz değildir. Oracle'ın resmî dokümanı değildir. Oracle ve E-Business Suite, Oracle'ın markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/QP_LIST_LINES.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

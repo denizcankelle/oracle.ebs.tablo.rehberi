@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FA_MASS_ADDITIONS tablosu: Toplu varlık ekleme kayıtları | Oracle EBS</title>
+<meta name="description" content="Oracle EBS FA_MASS_ADDITIONS tablosu: Toplu varlık ekleme kayıtları. 27 alanın Türkçe açıklaması ve tipi: ASSET_NUMBER, BOOK_TYPE_CODE, DESCRIPTION, FIXED_ASSETS_COST, MASS_ADDITION_ID, POSTING_STATUS.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/FA_MASS_ADDITIONS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/FA_MASS_ADDITIONS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/FA_MASS_ADDITIONS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Tablo Rehberi", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "FA_MASS_ADDITIONS", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/FA_MASS_ADDITIONS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Tablo Rehberi</a> / <a href="../tablolar.html#m8">Duran Varlık (FA)</a></nav>
+<h1><code>FA_MASS_ADDITIONS</code> tablosu</h1>
+<p>Toplu varlık ekleme kayıtları. Oracle EBS veritabanında, Duran Varlık (FA) modülünde yer alır.</p>
+<p class="not">Sorgularda görülen, açıklaması yazılmayan alanlar: <code>ADD_TO_ASSET_ID</code>, <code>AMORTIZE_FLAG</code>, <code>ATTRIBUTE_CATEGORY_CODE</code>, <code>EXPENSE_CODE_COMBINATION_ID</code>, <code>FEEDER_SYSTEM_NAME</code>, <code>FIXED_ASSETS_UNITS</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>ASSET_NUMBER</code></td><td>Varlık numarası</td><td>VARCHAR2</td></tr>
+<tr><td><code>BOOK_TYPE_CODE</code></td><td>Varlık defteri</td><td>VARCHAR2</td></tr>
+<tr><td><code>DESCRIPTION</code></td><td>Açıklama</td><td>VARCHAR2</td></tr>
+<tr><td><code>FIXED_ASSETS_COST</code></td><td>Varlığın maliyeti</td><td>NUMBER</td></tr>
+<tr><td><code>MASS_ADDITION_ID</code></td><td>Toplu ekleme kaydı</td><td>NUMBER</td></tr>
+<tr><td><code>POSTING_STATUS</code></td><td>Kaydetme durumu</td><td>VARCHAR2</td></tr>
+<tr><td><code>QUEUE_NAME</code></td><td>Kuyruk adı</td><td>VARCHAR2</td></tr>
+<tr><td><code>AP_DISTRIBUTION_LINE_NUMBER</code></td><td>Dağıtım satır numarası (eski)</td><td>NUMBER</td></tr>
+<tr><td><code>ASSET_CATEGORY_ID</code></td><td>Varlık kategorisi</td><td>NUMBER</td></tr>
+<tr><td><code>ASSET_TYPE</code></td><td>Varlık türü</td><td>VARCHAR2</td></tr>
+<tr><td><code>ASSIGNED_TO</code></td><td>Atandığı kişi</td><td>VARCHAR2</td></tr>
+<tr><td><code>DATE_PLACED_IN_SERVICE</code></td><td>Hizmete alınma tarihi</td><td>DATE</td></tr>
+<tr><td><code>DEPRECIATE_FLAG</code></td><td>Amortisman ayrılsın mı?</td><td>VARCHAR2</td></tr>
+<tr><td><code>INVOICE_NUMBER</code></td><td>Fatura no</td><td>VARCHAR2</td></tr>
+<tr><td><code>LOCATION_ID</code></td><td>Varlık yeri</td><td>NUMBER</td></tr>
+<tr><td><code>PO_NUMBER</code></td><td>Satınalma siparişi numarası</td><td>VARCHAR2</td></tr>
+<tr><td><code>PO_VENDOR_ID</code></td><td>Siparişteki tedarikçi</td><td>NUMBER</td></tr>
+<tr><td><code>PROJECT_ID</code></td><td>Proje</td><td>NUMBER</td></tr>
+<tr><td><code>SERIAL_NUMBER</code></td><td>Seri numarası</td><td>VARCHAR2</td></tr>
+<tr><td><code>TAG_NUMBER</code></td><td>Etiket numarası</td><td>VARCHAR2</td></tr>
+<tr><td><code>TASK_ID</code></td><td>Görev</td><td>NUMBER</td></tr>
+<tr><td><code>ASSET_KEY_CCID</code></td><td>Varlık anahtarı *</td><td>NUMBER</td></tr>
+<tr><td><code>INVOICE_DISTRIBUTION_ID</code></td><td>Fatura dağıtımı *</td><td>NUMBER</td></tr>
+<tr><td><code>CREATED_BY</code></td><td>Oluşturan kullanıcı</td><td>NUMBER</td></tr>
+<tr><td><code>CREATION_DATE</code></td><td>Oluşturulma tarihi</td><td>DATE</td></tr>
+<tr><td><code>LAST_UPDATED_BY</code></td><td>Son değiştiren kullanıcı</td><td>NUMBER</td></tr>
+<tr><td><code>LAST_UPDATE_DATE</code></td><td>Son değişiklik tarihi</td><td>DATE</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>BOOK_TYPE_CODE</code></td><td><a href="FA_BOOK_CONTROLS.html"><code>FA_BOOK_CONTROLS</code></a></td><td>BOOK_TYPE_CODE ile eşleşir</td></tr>
+<tr><td><code>ASSET_CATEGORY_ID</code></td><td><a href="FA_CATEGORIES_B.html"><code>FA_CATEGORIES_B</code></a></td><td>CATEGORY_ID ile eşleşir</td></tr>
+<tr><td><code>PROJECT_ID</code></td><td><a href="PA_PROJECTS_ALL.html"><code>PA_PROJECTS_ALL</code></a></td><td>PROJECT_ID ile eşleşir</td></tr>
+<tr><td><code>TASK_ID</code></td><td><a href="PA_TASKS.html"><code>PA_TASKS</code></a></td><td>TASK_ID ile eşleşir</td></tr>
+<tr><td><code>INVOICE_DISTRIBUTION_ID</code></td><td><a href="AP_INVOICE_DISTRIBUTIONS_ALL.html"><code>AP_INVOICE_DISTRIBUTIONS_ALL</code></a></td><td>INVOICE_DISTRIBUTION_ID ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/moduller/09-duran-varlik.md#fa_mass_additions">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo ve alan adları herkese açık EBS sorgularından derlendi, açıklamalar bu rehber için yazıldı. Tipler tahminidir, alan listeleri eksiksiz değildir. Oracle'ın resmî dokümanı değildir. Oracle ve E-Business Suite, Oracle'ın markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/FA_MASS_ADDITIONS.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

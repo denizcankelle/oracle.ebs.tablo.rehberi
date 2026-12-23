@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PER_ABSENCE_ATTENDANCES tablosu: Devamsızlık ve izin kayıtları | Oracle EBS</title>
+<meta name="description" content="Oracle EBS PER_ABSENCE_ATTENDANCES tablosu: Devamsızlık ve izin kayıtları. 17 alanın Türkçe açıklaması ve tipi: ABSENCE_ATTENDANCE_TYPE_ID, ABSENCE_DAYS, ABSENCE_HOURS, ABS_ATTENDANCE_REASON_ID, AUTHORISING_PERSON_ID, DATE_END.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/PER_ABSENCE_ATTENDANCES.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/PER_ABSENCE_ATTENDANCES.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/PER_ABSENCE_ATTENDANCES.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Tablo Rehberi", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PER_ABSENCE_ATTENDANCES", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/PER_ABSENCE_ATTENDANCES.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Tablo Rehberi</a> / <a href="../tablolar.html#m19">İnsan Kaynakları ve Bordro (HR)</a></nav>
+<h1><code>PER_ABSENCE_ATTENDANCES</code> tablosu</h1>
+<p>Devamsızlık ve izin kayıtları. Oracle EBS veritabanında, İnsan Kaynakları ve Bordro (HR) modülünde yer alır.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>ABSENCE_ATTENDANCE_TYPE_ID</code></td><td>Devamsızlık türü</td><td>NUMBER</td></tr>
+<tr><td><code>ABSENCE_DAYS</code></td><td>Devamsızlık günü</td><td>NUMBER</td></tr>
+<tr><td><code>ABSENCE_HOURS</code></td><td>Devamsızlık saati</td><td>NUMBER</td></tr>
+<tr><td><code>ABS_ATTENDANCE_REASON_ID</code></td><td>Devamsızlık nedeni</td><td>NUMBER</td></tr>
+<tr><td><code>AUTHORISING_PERSON_ID</code></td><td>Onaylayan kişi</td><td>NUMBER</td></tr>
+<tr><td><code>DATE_END</code></td><td>Bitiş tarihi (kayıt)</td><td>DATE</td></tr>
+<tr><td><code>DATE_NOTIFICATION</code></td><td>Bildirim tarihi</td><td>DATE</td></tr>
+<tr><td><code>DATE_PROJECTED_END</code></td><td>Öngörülen bitiş</td><td>DATE</td></tr>
+<tr><td><code>DATE_PROJECTED_START</code></td><td>Öngörülen başlangıç</td><td>DATE</td></tr>
+<tr><td><code>DATE_START</code></td><td>Başlangıç tarihi (kayıt)</td><td>DATE</td></tr>
+<tr><td><code>OCCURRENCE</code></td><td>Oluşum numarası</td><td>NUMBER</td></tr>
+<tr><td><code>PERSON_ID</code></td><td>Kişi</td><td>NUMBER</td></tr>
+<tr><td><code>REPLACEMENT_PERSON_ID</code></td><td>Yerine gelen kişi</td><td>NUMBER</td></tr>
+<tr><td><code>TIME_END</code></td><td>Bitiş saati (devamsızlık)</td><td>VARCHAR2</td></tr>
+<tr><td><code>TIME_START</code></td><td>Başlangıç saati (devamsızlık)</td><td>VARCHAR2</td></tr>
+<tr><td><code>CREATED_BY</code></td><td>Oluşturan kullanıcı</td><td>NUMBER</td></tr>
+<tr><td><code>CREATION_DATE</code></td><td>Oluşturulma tarihi</td><td>DATE</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>ABSENCE_ATTENDANCE_TYPE_ID</code></td><td><a href="PER_ABSENCE_ATTENDANCE_TYPES.html"><code>PER_ABSENCE_ATTENDANCE_TYPES</code></a></td><td>ABSENCE_ATTENDANCE_TYPE_ID ile eşleşir</td></tr>
+<tr><td><code>PERSON_ID</code></td><td><a href="PER_ALL_PEOPLE_F.html"><code>PER_ALL_PEOPLE_F</code></a></td><td>PERSON_ID ile eşleşir</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/moduller/20-insan-kaynaklari.md#per_absence_attendances">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo ve alan adları herkese açık EBS sorgularından derlendi, açıklamalar bu rehber için yazıldı. Tipler tahminidir, alan listeleri eksiksiz değildir. Oracle'ın resmî dokümanı değildir. Oracle ve E-Business Suite, Oracle'ın markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/PER_ABSENCE_ATTENDANCES.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

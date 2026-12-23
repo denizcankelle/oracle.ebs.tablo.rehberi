@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WIP_TRANSACTION_ACCOUNTS table: Accounting entries of WIP transactions | Oracle EBS</title>
+<meta name="description" content="Oracle EBS table WIP_TRANSACTION_ACCOUNTS: Accounting entries of WIP transactions. Descriptions and types of its 17 fields: ORGANIZATION_ID, WIP_ENTITY_ID, WIP_SUB_LEDGER_ID, TRANSACTION_ID, ACCOUNTING_LINE_TYPE, BASE_TRANSACTION_VALUE.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/WIP_TRANSACTION_ACCOUNTS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/WIP_TRANSACTION_ACCOUNTS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/WIP_TRANSACTION_ACCOUNTS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Table Guide", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "WIP_TRANSACTION_ACCOUNTS", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/WIP_TRANSACTION_ACCOUNTS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Table Guide</a> / <a href="../tablolar.html#m14">Cost Management (CST)</a></nav>
+<h1><code>WIP_TRANSACTION_ACCOUNTS</code> table</h1>
+<p>Accounting entries of WIP transactions. Part of the Cost Management (CST) module in the Oracle EBS database.</p>
+<p class="not">Fields seen in queries, without a description: <code>BASIS_RESOURCE_ID</code>, <code>OVERHEAD_BASIS_FACTOR</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>ORGANIZATION_ID</code></td><td>Organization</td><td>NUMBER</td></tr>
+<tr><td><code>WIP_ENTITY_ID</code></td><td>Job (work order)</td><td>NUMBER</td></tr>
+<tr><td><code>WIP_SUB_LEDGER_ID</code></td><td>WIP sub ledger</td><td>NUMBER</td></tr>
+<tr><td><code>TRANSACTION_ID</code></td><td>Transaction</td><td>NUMBER</td></tr>
+<tr><td><code>ACCOUNTING_LINE_TYPE</code></td><td>Accounting line type</td><td>VARCHAR2</td></tr>
+<tr><td><code>BASE_TRANSACTION_VALUE</code></td><td>Transaction value (ledger currency)</td><td>NUMBER</td></tr>
+<tr><td><code>REFERENCE_ACCOUNT</code></td><td>Offset account</td><td>NUMBER</td></tr>
+<tr><td><code>TRANSACTION_DATE</code></td><td>Transaction date</td><td>DATE</td></tr>
+<tr><td><code>RATE_OR_AMOUNT</code></td><td>Rate or amount</td><td>VARCHAR2</td></tr>
+<tr><td><code>RESOURCE_ID</code></td><td>Resource (person, machine or labour)</td><td>NUMBER</td></tr>
+<tr><td><code>BASIS_TYPE</code></td><td>Basis type (item, lot)</td><td>VARCHAR2</td></tr>
+<tr><td><code>CURRENCY_CODE</code></td><td>Currency</td><td>VARCHAR2</td></tr>
+<tr><td><code>CURRENCY_CONVERSION_RATE</code></td><td>Currency conversion rate</td><td>NUMBER</td></tr>
+<tr><td><code>PRIMARY_QUANTITY</code></td><td>Quantity (primary unit)</td><td>NUMBER</td></tr>
+<tr><td><code>CURRENCY_CONVERSION_DATE</code></td><td>Currency conversion date</td><td>DATE</td></tr>
+<tr><td><code>ACTIVITY_ID</code></td><td>Activity</td><td>NUMBER</td></tr>
+<tr><td><code>COST_ELEMENT_ID</code></td><td>Cost element</td><td>NUMBER</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>WIP_ENTITY_ID</code></td><td><a href="WIP_ENTITIES.html"><code>WIP_ENTITIES</code></a></td><td>matches WIP_ENTITY_ID</td></tr>
+<tr><td><code>TRANSACTION_ID</code></td><td><a href="WIP_TRANSACTIONS.html"><code>WIP_TRANSACTIONS</code></a></td><td>matches TRANSACTION_ID</td></tr>
+<tr><td><code>REFERENCE_ACCOUNT</code></td><td><a href="GL_CODE_COMBINATIONS.html"><code>GL_CODE_COMBINATIONS</code></a></td><td>matches CODE_COMBINATION_ID</td></tr>
+<tr><td><code>CURRENCY_CODE</code></td><td><a href="FND_CURRENCIES.html"><code>FND_CURRENCIES</code></a></td><td>matches CURRENCY_CODE</td></tr>
+<tr><td><code>COST_ELEMENT_ID</code></td><td><a href="CST_COST_ELEMENTS.html"><code>CST_COST_ELEMENTS</code></a></td><td>matches COST_ELEMENT_ID</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/en/modules/15-maliyet.md#wip_transaction_accounts">Open on GitHub</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Table and field names were collected from public EBS queries; the descriptions were written for this guide. Types are estimates and field lists are not complete. Not official Oracle documentation. Oracle and E-Business Suite are trademarks of Oracle.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/WIP_TRANSACTION_ACCOUNTS.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

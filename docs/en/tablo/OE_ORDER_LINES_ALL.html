@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OE_ORDER_LINES_ALL table: Sales order lines | Oracle EBS</title>
+<meta name="description" content="Oracle EBS table OE_ORDER_LINES_ALL: Sales order lines. Descriptions and types of its 52 fields: LINE_ID, HEADER_ID, LINE_NUMBER, SHIPMENT_NUMBER, OPTION_NUMBER, UNIT_SELLING_PRICE.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/OE_ORDER_LINES_ALL.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/OE_ORDER_LINES_ALL.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/OE_ORDER_LINES_ALL.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Table Guide", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "OE_ORDER_LINES_ALL", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/OE_ORDER_LINES_ALL.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Table Guide</a> / <a href="../tablolar.html#m10">Order Management (OM)</a></nav>
+<h1><code>OE_ORDER_LINES_ALL</code> table</h1>
+<p>Sales order lines. Part of the Order Management (OM) module in the Oracle EBS database.</p>
+<p class="not">Holds all operating units together: filter on <code>ORG_ID</code>.</p>
+<p class="not">Fields seen in queries, without a description: <code>BLANKET_LINE_NUMBER</code>, <code>BLANKET_NUMBER</code>, <code>CALCULATE_PRICE_FLAG</code>, <code>EXTENDED_PRICE</code>, <code>INTMED_SHIP_TO_ORG_ID</code>, <code>ITEM_IDENTIFIER_TYPE</code>, <code>LINE_CHARGES</code>, <code>ORDERED_ITEM_ID</code>, <code>OVERRIDE_ATP_DATE_CODE</code>, <code>RETURN_REASON_CODE</code>, <code>SHIPPABLE_FLAG</code></p>
+<p>Primary key: <code>LINE_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LINE_ID</code></td><td>Order line ID</td><td>NUMBER</td></tr>
+<tr><td><code>HEADER_ID</code></td><td>Order ID</td><td>NUMBER</td></tr>
+<tr><td><code>LINE_NUMBER</code></td><td>Line no.</td><td>NUMBER</td></tr>
+<tr><td><code>SHIPMENT_NUMBER</code></td><td>Shipment number</td><td>NUMBER</td></tr>
+<tr><td><code>OPTION_NUMBER</code></td><td>Option number</td><td>NUMBER</td></tr>
+<tr><td><code>UNIT_SELLING_PRICE</code></td><td>Unit selling price</td><td>NUMBER</td></tr>
+<tr><td><code>COMPONENT_NUMBER</code></td><td>Component number</td><td>NUMBER</td></tr>
+<tr><td><code>SERVICE_NUMBER</code></td><td>Service number</td><td>NUMBER</td></tr>
+<tr><td><code>ORDERED_QUANTITY</code></td><td>Ordered quantity</td><td>NUMBER</td></tr>
+<tr><td><code>SHIP_FROM_ORG_ID</code></td><td>Ship-from organization</td><td>NUMBER</td></tr>
+<tr><td><code>INVENTORY_ITEM_ID</code></td><td>Inventory item ID</td><td>NUMBER</td></tr>
+<tr><td><code>FLOW_STATUS_CODE</code></td><td>Status of the order line (ENTERED, BOOKED, AWAITING_SHIPPING, SHIPPED, CLOSED, CANCELLED)</td><td>VARCHAR2</td></tr>
+<tr><td><code>ORDER_QUANTITY_UOM</code></td><td>Order quantity unit</td><td>VARCHAR2</td></tr>
+<tr><td><code>ORG_ID</code></td><td>Operating unit (org_id)</td><td>NUMBER</td></tr>
+<tr><td><code>SCHEDULE_SHIP_DATE</code></td><td>Schedule ship date</td><td>DATE</td></tr>
+<tr><td><code>LINE_CATEGORY_CODE</code></td><td>Line category (ORDER, RETURN)</td><td>VARCHAR2</td></tr>
+<tr><td><code>PROMISE_DATE</code></td><td>Promised date</td><td>DATE</td></tr>
+<tr><td><code>SHIPPED_QUANTITY</code></td><td>Shipped quantity</td><td>NUMBER</td></tr>
+<tr><td><code>ORDERED_ITEM</code></td><td>Ordered item</td><td>VARCHAR2</td></tr>
+<tr><td><code>SOLD_TO_ORG_ID</code></td><td>Sold-to customer account</td><td>NUMBER</td></tr>
+<tr><td><code>SOURCE_DOCUMENT_LINE_ID</code></td><td>Source document line</td><td>NUMBER</td></tr>
+<tr><td><code>ORDER_SOURCE_ID</code></td><td>Order source</td><td>NUMBER</td></tr>
+<tr><td><code>REQUEST_DATE</code></td><td>Request date</td><td>DATE</td></tr>
+<tr><td><code>SHIP_TO_ORG_ID</code></td><td>Ship-to site (customer)</td><td>NUMBER</td></tr>
+<tr><td><code>ACTUAL_SHIPMENT_DATE</code></td><td>Actual shipment date</td><td>DATE</td></tr>
+<tr><td><code>CANCELLED_FLAG</code></td><td>Canceled flag</td><td>VARCHAR2</td></tr>
+<tr><td><code>LINE_TYPE_ID</code></td><td>Line type</td><td>NUMBER</td></tr>
+<tr><td><code>UNIT_LIST_PRICE</code></td><td>Unit list price</td><td>NUMBER</td></tr>
+<tr><td><code>CUST_PO_NUMBER</code></td><td>Customer purchase order number</td><td>VARCHAR2</td></tr>
+<tr><td><code>ITEM_TYPE_CODE</code></td><td>Line type (standard, kit)</td><td>VARCHAR2</td></tr>
+<tr><td><code>OPEN_FLAG</code></td><td>Open flag</td><td>VARCHAR2</td></tr>
+<tr><td><code>SALESREP_ID</code></td><td>Salesrep</td><td>NUMBER</td></tr>
+<tr><td><code>SCHEDULE_ARRIVAL_DATE</code></td><td>Schedule arrival date</td><td>DATE</td></tr>
+<tr><td><code>SHIP_SET_ID</code></td><td>Ship set</td><td>NUMBER</td></tr>
+<tr><td><code>TAX_VALUE</code></td><td>Taxable value</td><td>NUMBER</td></tr>
+<tr><td><code>CANCELLED_QUANTITY</code></td><td>Canceled quantity</td><td>NUMBER</td></tr>
+<tr><td><code>FREIGHT_TERMS_CODE</code></td><td>Freight terms code</td><td>VARCHAR2</td></tr>
+<tr><td><code>ORIG_SYS_LINE_REF</code></td><td>Original system line reference</td><td>VARCHAR2</td></tr>
+<tr><td><code>PROJECT_ID</code></td><td>Project</td><td>NUMBER</td></tr>
+<tr><td><code>SHIPPING_METHOD_CODE</code></td><td>Shipping method</td><td>VARCHAR2</td></tr>
+<tr><td><code>SPLIT_FROM_LINE_ID</code></td><td>Split from line</td><td>NUMBER</td></tr>
+<tr><td><code>TASK_ID</code></td><td>Task</td><td>NUMBER</td></tr>
+<tr><td><code>TAX_CODE</code></td><td>Tax code</td><td>VARCHAR2</td></tr>
+<tr><td><code>FOB_POINT_CODE</code></td><td>FOB point code</td><td>VARCHAR2</td></tr>
+<tr><td><code>INVOICE_TO_ORG_ID</code></td><td>Bill-to site (customer)</td><td>NUMBER</td></tr>
+<tr><td><code>ORIG_SYS_DOCUMENT_REF</code></td><td>Original system document reference</td><td>VARCHAR2</td></tr>
+<tr><td><code>PAYMENT_TERM_ID</code></td><td>Payment term</td><td>NUMBER</td></tr>
+<tr><td><code>SOURCE_DOCUMENT_ID</code></td><td>Source document</td><td>NUMBER</td></tr>
+<tr><td><code>CREATED_BY</code></td><td>Created by</td><td>NUMBER</td></tr>
+<tr><td><code>CREATION_DATE</code></td><td>Creation date</td><td>DATE</td></tr>
+<tr><td><code>LAST_UPDATED_BY</code></td><td>Last updated by</td><td>NUMBER</td></tr>
+<tr><td><code>LAST_UPDATE_DATE</code></td><td>Last update date</td><td>DATE</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>HEADER_ID</code></td><td><a href="OE_ORDER_HEADERS_ALL.html"><code>OE_ORDER_HEADERS_ALL</code></a></td><td>matches HEADER_ID</td></tr>
+<tr><td><code>SHIP_FROM_ORG_ID</code></td><td><a href="MTL_PARAMETERS.html"><code>MTL_PARAMETERS</code></a></td><td>matches ORGANIZATION_ID</td></tr>
+<tr><td><code>INVENTORY_ITEM_ID</code></td><td><a href="MTL_SYSTEM_ITEMS_B.html"><code>MTL_SYSTEM_ITEMS_B</code></a></td><td>matches INVENTORY_ITEM_ID</td></tr>
+<tr><td><code>ORG_ID</code></td><td><a href="HR_OPERATING_UNITS.html"><code>HR_OPERATING_UNITS</code></a></td><td>matches ORGANIZATION_ID</td></tr>
+<tr><td><code>SOLD_TO_ORG_ID</code></td><td><a href="HZ_CUST_ACCOUNTS.html"><code>HZ_CUST_ACCOUNTS</code></a></td><td>matches CUST_ACCOUNT_ID</td></tr>
+<tr><td><code>ORDER_SOURCE_ID</code></td><td><a href="OE_ORDER_SOURCES.html"><code>OE_ORDER_SOURCES</code></a></td><td>matches ORDER_SOURCE_ID</td></tr>
+<tr><td><code>SHIP_TO_ORG_ID</code></td><td><a href="HZ_CUST_SITE_USES_ALL.html"><code>HZ_CUST_SITE_USES_ALL</code></a></td><td>matches SITE_USE_ID</td></tr>
+<tr><td><code>LINE_TYPE_ID</code></td><td><a href="OE_TRANSACTION_TYPES_ALL.html"><code>OE_TRANSACTION_TYPES_ALL</code></a></td><td>matches TRANSACTION_TYPE_ID</td></tr>
+<tr><td><code>SALESREP_ID</code></td><td><a href="JTF_RS_SALESREPS.html"><code>JTF_RS_SALESREPS</code></a></td><td>matches SALESREP_ID</td></tr>
+<tr><td><code>PROJECT_ID</code></td><td><a href="PA_PROJECTS_ALL.html"><code>PA_PROJECTS_ALL</code></a></td><td>matches PROJECT_ID</td></tr>
+<tr><td><code>TASK_ID</code></td><td><a href="PA_TASKS.html"><code>PA_TASKS</code></a></td><td>matches TASK_ID</td></tr>
+<tr><td><code>INVOICE_TO_ORG_ID</code></td><td><a href="HZ_CUST_SITE_USES_ALL.html"><code>HZ_CUST_SITE_USES_ALL</code></a></td><td>matches SITE_USE_ID</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="OE_ORDER_HOLDS_ALL.html"><code>OE_ORDER_HOLDS_ALL</code></a>, <a href="OE_PRICE_ADJUSTMENTS.html"><code>OE_PRICE_ADJUSTMENTS</code></a>, <a href="WSH_DELIVERY_DETAILS.html"><code>WSH_DELIVERY_DETAILS</code></a>, <a href="MTL_MATERIAL_TRANSACTIONS.html"><code>MTL_MATERIAL_TRANSACTIONS</code></a></p>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/en/modules/11-siparis.md#oe_order_lines_all">Open on GitHub</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Table and field names were collected from public EBS queries; the descriptions were written for this guide. Types are estimates and field lists are not complete. Not official Oracle documentation. Oracle and E-Business Suite are trademarks of Oracle.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/OE_ORDER_LINES_ALL.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

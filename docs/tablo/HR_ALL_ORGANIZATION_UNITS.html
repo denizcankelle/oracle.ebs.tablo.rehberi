@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HR_ALL_ORGANIZATION_UNITS tablosu: Kuruluş birimleri (faaliyet birimi, depo, departman) | Oracle EBS</title>
+<meta name="description" content="Oracle EBS HR_ALL_ORGANIZATION_UNITS tablosu: Kuruluş birimleri (faaliyet birimi, depo, departman). 13 alanın Türkçe açıklaması ve tipi: ORGANIZATION_ID, NAME, DATE_TO, LOCATION_ID, BUSINESS_GROUP_ID, DATE_FROM.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/HR_ALL_ORGANIZATION_UNITS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/HR_ALL_ORGANIZATION_UNITS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/HR_ALL_ORGANIZATION_UNITS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Tablo Rehberi", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "HR_ALL_ORGANIZATION_UNITS", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/HR_ALL_ORGANIZATION_UNITS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Tablo Rehberi</a> / <a href="../tablolar.html#m20">Kuruluş ve Şirket Yapısı</a></nav>
+<h1><code>HR_ALL_ORGANIZATION_UNITS</code> tablosu</h1>
+<p>Kuruluş birimleri (faaliyet birimi, depo, departman). Oracle EBS veritabanında, Kuruluş ve Şirket Yapısı modülünde yer alır.</p>
+<p>Birincil anahtar: <code>ORGANIZATION_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>ORGANIZATION_ID</code></td><td>Kuruluş birimi kimliği</td><td>NUMBER</td></tr>
+<tr><td><code>NAME</code></td><td>Ad</td><td>VARCHAR2</td></tr>
+<tr><td><code>DATE_TO</code></td><td>Geçerlilik bitişi</td><td>DATE</td></tr>
+<tr><td><code>LOCATION_ID</code></td><td>Yer kimliği</td><td>NUMBER</td></tr>
+<tr><td><code>BUSINESS_GROUP_ID</code></td><td>İş grubu</td><td>NUMBER</td></tr>
+<tr><td><code>DATE_FROM</code></td><td>Geçerlilik başlangıcı</td><td>DATE</td></tr>
+<tr><td><code>TYPE</code></td><td>Tür</td><td>VARCHAR2</td></tr>
+<tr><td><code>ATTRIBUTE_CATEGORY</code></td><td>Açıklayıcı alan bağlamı</td><td>VARCHAR2</td></tr>
+<tr><td><code>COST_ALLOCATION_KEYFLEX_ID</code></td><td>Maliyet dağıtım segmentleri</td><td>NUMBER</td></tr>
+<tr><td><code>CREATED_BY</code></td><td>Oluşturan kullanıcı</td><td>NUMBER</td></tr>
+<tr><td><code>CREATION_DATE</code></td><td>Oluşturulma tarihi</td><td>DATE</td></tr>
+<tr><td><code>LAST_UPDATED_BY</code></td><td>Son değiştiren kullanıcı</td><td>NUMBER</td></tr>
+<tr><td><code>LAST_UPDATE_DATE</code></td><td>Son değişiklik tarihi</td><td>DATE</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>LOCATION_ID</code></td><td><a href="HR_LOCATIONS_ALL.html"><code>HR_LOCATIONS_ALL</code></a></td><td>LOCATION_ID ile eşleşir</td></tr>
+<tr><td><code>COST_ALLOCATION_KEYFLEX_ID</code></td><td><a href="PAY_COST_ALLOCATION_KEYFLEX.html"><code>PAY_COST_ALLOCATION_KEYFLEX</code></a></td><td>COST_ALLOCATION_KEYFLEX_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="MTL_PARAMETERS.html"><code>MTL_PARAMETERS</code></a>, <a href="PER_ALL_ASSIGNMENTS_F.html"><code>PER_ALL_ASSIGNMENTS_F</code></a>, <a href="HR_ALL_ORGANIZATION_UNITS_TL.html"><code>HR_ALL_ORGANIZATION_UNITS_TL</code></a>, <a href="HR_ORGANIZATION_INFORMATION.html"><code>HR_ORGANIZATION_INFORMATION</code></a></p>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/moduller/21-kurulus.md#hr_all_organization_units">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo ve alan adları herkese açık EBS sorgularından derlendi, açıklamalar bu rehber için yazıldı. Tipler tahminidir, alan listeleri eksiksiz değildir. Oracle'ın resmî dokümanı değildir. Oracle ve E-Business Suite, Oracle'ın markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/HR_ALL_ORGANIZATION_UNITS.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

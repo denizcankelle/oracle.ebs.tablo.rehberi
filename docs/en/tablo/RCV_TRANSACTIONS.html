@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RCV_TRANSACTIONS table: Receiving transactions (receive, return, deliver) | Oracle EBS</title>
+<meta name="description" content="Oracle EBS table RCV_TRANSACTIONS: Receiving transactions (receive, return, deliver). Descriptions and types of its 35 fields: TRANSACTION_ID, SHIPMENT_HEADER_ID, PO_HEADER_ID, PO_LINE_ID, TRANSACTION_TYPE, TRANSACTION_DATE.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/RCV_TRANSACTIONS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/RCV_TRANSACTIONS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/RCV_TRANSACTIONS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Table Guide", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "RCV_TRANSACTIONS", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/RCV_TRANSACTIONS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Table Guide</a> / <a href="../tablolar.html#m9">Purchasing (PO)</a></nav>
+<h1><code>RCV_TRANSACTIONS</code> table</h1>
+<p>Receiving transactions (receive, return, deliver). Part of the Purchasing (PO) module in the Oracle EBS database.</p>
+<p class="not">Fields seen in queries, without a description: <code>CHILD_TRANSACTION_ID</code>, <code>RMA_REFERENCE</code></p>
+<p>Primary key: <code>TRANSACTION_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>TRANSACTION_ID</code></td><td>Transaction</td><td>NUMBER</td></tr>
+<tr><td><code>SHIPMENT_HEADER_ID</code></td><td>Shipment header</td><td>NUMBER</td></tr>
+<tr><td><code>PO_HEADER_ID</code></td><td>Purchase order header</td><td>NUMBER</td></tr>
+<tr><td><code>PO_LINE_ID</code></td><td>Purchase order line</td><td>NUMBER</td></tr>
+<tr><td><code>TRANSACTION_TYPE</code></td><td>Transaction type (RECEIVE, ACCEPT, REJECT, DELIVER, CORRECT, RETURN TO VENDOR, RETURN TO RECEIVING)</td><td>VARCHAR2</td></tr>
+<tr><td><code>TRANSACTION_DATE</code></td><td>Transaction date</td><td>DATE</td></tr>
+<tr><td><code>ORGANIZATION_ID</code></td><td>Organization</td><td>NUMBER</td></tr>
+<tr><td><code>SHIPMENT_LINE_ID</code></td><td>Shipment line</td><td>NUMBER</td></tr>
+<tr><td><code>PO_LINE_LOCATION_ID</code></td><td>Purchase order line location</td><td>NUMBER</td></tr>
+<tr><td><code>QUANTITY</code></td><td>Quantity</td><td>NUMBER</td></tr>
+<tr><td><code>PRIMARY_QUANTITY</code></td><td>Quantity (primary unit)</td><td>NUMBER</td></tr>
+<tr><td><code>PO_DISTRIBUTION_ID</code></td><td>Purchase order distribution</td><td>NUMBER</td></tr>
+<tr><td><code>VENDOR_ID</code></td><td>Vendor</td><td>NUMBER</td></tr>
+<tr><td><code>PO_RELEASE_ID</code></td><td>Purchase order release</td><td>NUMBER</td></tr>
+<tr><td><code>PARENT_TRANSACTION_ID</code></td><td>Parent transaction</td><td>NUMBER</td></tr>
+<tr><td><code>PO_UNIT_PRICE</code></td><td>Purchase order unit price</td><td>NUMBER</td></tr>
+<tr><td><code>CURRENCY_CONVERSION_RATE</code></td><td>Currency conversion rate</td><td>NUMBER</td></tr>
+<tr><td><code>PRIMARY_UNIT_OF_MEASURE</code></td><td>Primary unit of measure</td><td>VARCHAR2</td></tr>
+<tr><td><code>REQUISITION_LINE_ID</code></td><td>Requisition line</td><td>NUMBER</td></tr>
+<tr><td><code>SOURCE_DOC_QUANTITY</code></td><td>Source document quantity</td><td>NUMBER</td></tr>
+<tr><td><code>SUBINVENTORY</code></td><td>Subinventory</td><td>VARCHAR2</td></tr>
+<tr><td><code>UNIT_OF_MEASURE</code></td><td>Unit of measure</td><td>VARCHAR2</td></tr>
+<tr><td><code>LCM_SHIPMENT_LINE_ID</code></td><td>Landed cost shipment line</td><td>NUMBER</td></tr>
+<tr><td><code>OE_ORDER_HEADER_ID</code></td><td>Sales order (ID)</td><td>NUMBER</td></tr>
+<tr><td><code>OE_ORDER_LINE_ID</code></td><td>Sales order line</td><td>NUMBER</td></tr>
+<tr><td><code>CONSIGNED_FLAG</code></td><td>Is it consigned?</td><td>VARCHAR2</td></tr>
+<tr><td><code>DESTINATION_TYPE_CODE</code></td><td>Destination type (inventory, expense, shop floor)</td><td>VARCHAR2</td></tr>
+<tr><td><code>EMPLOYEE_ID</code></td><td>Employee</td><td>NUMBER</td></tr>
+<tr><td><code>LOCATION_ID</code></td><td>Location</td><td>NUMBER</td></tr>
+<tr><td><code>COMMENTS</code></td><td>Comments</td><td>VARCHAR2</td></tr>
+<tr><td><code>CURRENCY_CODE</code></td><td>Currency</td><td>VARCHAR2</td></tr>
+<tr><td><code>SOURCE_DOCUMENT_CODE</code></td><td>Source document code</td><td>VARCHAR2</td></tr>
+<tr><td><code>VENDOR_SITE_ID</code></td><td>Vendor site</td><td>NUMBER</td></tr>
+<tr><td><code>CREATED_BY</code></td><td>Created by</td><td>NUMBER</td></tr>
+<tr><td><code>CREATION_DATE</code></td><td>Creation date</td><td>DATE</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>SHIPMENT_HEADER_ID</code></td><td><a href="RCV_SHIPMENT_HEADERS.html"><code>RCV_SHIPMENT_HEADERS</code></a></td><td>matches SHIPMENT_HEADER_ID</td></tr>
+<tr><td><code>PO_HEADER_ID</code></td><td><a href="PO_HEADERS_ALL.html"><code>PO_HEADERS_ALL</code></a></td><td>matches PO_HEADER_ID</td></tr>
+<tr><td><code>PO_LINE_ID</code></td><td><a href="PO_LINES_ALL.html"><code>PO_LINES_ALL</code></a></td><td>matches PO_LINE_ID</td></tr>
+<tr><td><code>SHIPMENT_LINE_ID</code></td><td><a href="RCV_SHIPMENT_LINES.html"><code>RCV_SHIPMENT_LINES</code></a></td><td>matches SHIPMENT_LINE_ID</td></tr>
+<tr><td><code>PO_LINE_LOCATION_ID</code></td><td><a href="PO_LINE_LOCATIONS_ALL.html"><code>PO_LINE_LOCATIONS_ALL</code></a></td><td>matches LINE_LOCATION_ID</td></tr>
+<tr><td><code>PO_DISTRIBUTION_ID</code></td><td><a href="PO_DISTRIBUTIONS_ALL.html"><code>PO_DISTRIBUTIONS_ALL</code></a></td><td>matches PO_DISTRIBUTION_ID</td></tr>
+<tr><td><code>VENDOR_ID</code></td><td><a href="AP_SUPPLIERS.html"><code>AP_SUPPLIERS</code></a></td><td>matches VENDOR_ID</td></tr>
+<tr><td><code>PO_RELEASE_ID</code></td><td><a href="PO_RELEASES_ALL.html"><code>PO_RELEASES_ALL</code></a></td><td>matches PO_RELEASE_ID</td></tr>
+<tr><td><code>REQUISITION_LINE_ID</code></td><td><a href="PO_REQUISITION_LINES_ALL.html"><code>PO_REQUISITION_LINES_ALL</code></a></td><td>matches REQUISITION_LINE_ID</td></tr>
+<tr><td><code>EMPLOYEE_ID</code></td><td><a href="PER_ALL_PEOPLE_F.html"><code>PER_ALL_PEOPLE_F</code></a></td><td>matches PERSON_ID</td></tr>
+<tr><td><code>CURRENCY_CODE</code></td><td><a href="FND_CURRENCIES.html"><code>FND_CURRENCIES</code></a></td><td>matches CURRENCY_CODE</td></tr>
+<tr><td><code>VENDOR_SITE_ID</code></td><td><a href="AP_SUPPLIER_SITES_ALL.html"><code>AP_SUPPLIER_SITES_ALL</code></a></td><td>matches VENDOR_SITE_ID</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="AP_INVOICE_DISTRIBUTIONS_ALL.html"><code>AP_INVOICE_DISTRIBUTIONS_ALL</code></a>, <a href="RCV_RECEIVING_SUB_LEDGER.html"><code>RCV_RECEIVING_SUB_LEDGER</code></a>, <a href="MTL_MATERIAL_TRANSACTIONS.html"><code>MTL_MATERIAL_TRANSACTIONS</code></a></p>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/en/modules/10-satinalma.md#rcv_transactions">Open on GitHub</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Table and field names were collected from public EBS queries; the descriptions were written for this guide. Types are estimates and field lists are not complete. Not official Oracle documentation. Oracle and E-Business Suite are trademarks of Oracle.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/RCV_TRANSACTIONS.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

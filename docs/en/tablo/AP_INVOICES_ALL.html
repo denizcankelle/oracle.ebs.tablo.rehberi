@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AP_INVOICES_ALL table: Supplier invoice headers | Oracle EBS</title>
+<meta name="description" content="Oracle EBS table AP_INVOICES_ALL: Supplier invoice headers. Descriptions and types of its 50 fields: INVOICE_ID, INVOICE_NUM, VENDOR_ID, INVOICE_AMOUNT, INVOICE_DATE, DOC_SEQUENCE_VALUE.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/AP_INVOICES_ALL.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/AP_INVOICES_ALL.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/AP_INVOICES_ALL.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Table Guide", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "AP_INVOICES_ALL", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/AP_INVOICES_ALL.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Table Guide</a> / <a href="../tablolar.html#m2">Payables (AP)</a></nav>
+<h1><code>AP_INVOICES_ALL</code> table</h1>
+<p>Supplier invoice headers. Part of the Payables (AP) module in the Oracle EBS database.</p>
+<p class="not">Holds all operating units together: filter on <code>ORG_ID</code>.</p>
+<p class="not">Fields seen in queries, without a description: <code>DISCOUNT_AMOUNT_TAKEN</code>, <code>DISPUTE_REASON</code>, <code>INVOICE_RECEIVED_DATE</code>, <code>ORIGINAL_INVOICE_AMOUNT</code>, <code>PAYMENT_CROSS_RATE_TYPE</code>, <code>PAY_CURR_INVOICE_AMOUNT</code>, <code>RECURRING_PAYMENT_ID</code>, <code>TEMP_CANCELLED_AMOUNT</code>, <code>VALIDATED_TAX_AMOUNT</code></p>
+<p>Primary key: <code>INVOICE_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>INVOICE_ID</code></td><td>Invoice</td><td>NUMBER</td></tr>
+<tr><td><code>INVOICE_NUM</code></td><td>Invoice number</td><td>VARCHAR2</td></tr>
+<tr><td><code>VENDOR_ID</code></td><td>Vendor</td><td>NUMBER</td></tr>
+<tr><td><code>INVOICE_AMOUNT</code></td><td>Invoice amount</td><td>NUMBER</td></tr>
+<tr><td><code>INVOICE_DATE</code></td><td>Invoice date</td><td>DATE</td></tr>
+<tr><td><code>DOC_SEQUENCE_VALUE</code></td><td>Document sequence number</td><td>NUMBER</td></tr>
+<tr><td><code>GL_DATE</code></td><td>Accounting (GL) date</td><td>DATE</td></tr>
+<tr><td><code>INVOICE_CURRENCY_CODE</code></td><td>Invoice currency</td><td>VARCHAR2</td></tr>
+<tr><td><code>INVOICE_TYPE_LOOKUP_CODE</code></td><td>Invoice type (STANDARD, CREDIT, DEBIT, PREPAYMENT, EXPENSE REPORT, MIXED)</td><td>VARCHAR2</td></tr>
+<tr><td><code>PAYMENT_STATUS_FLAG</code></td><td>Payment status (Y paid, P partially, N not paid)</td><td>VARCHAR2</td></tr>
+<tr><td><code>CANCELLED_DATE</code></td><td>Cancellation date</td><td>DATE</td></tr>
+<tr><td><code>ORG_ID</code></td><td>Operating unit (org_id)</td><td>NUMBER</td></tr>
+<tr><td><code>EXCHANGE_RATE</code></td><td>Exchange rate</td><td>NUMBER</td></tr>
+<tr><td><code>VENDOR_SITE_ID</code></td><td>Vendor site</td><td>NUMBER</td></tr>
+<tr><td><code>DESCRIPTION</code></td><td>Description</td><td>VARCHAR2</td></tr>
+<tr><td><code>AMOUNT_PAID</code></td><td>Amount paid</td><td>NUMBER</td></tr>
+<tr><td><code>PAYMENT_CURRENCY_CODE</code></td><td>Payment currency</td><td>VARCHAR2</td></tr>
+<tr><td><code>ACCTS_PAY_CODE_COMBINATION_ID</code></td><td>Payables liability account</td><td>NUMBER</td></tr>
+<tr><td><code>TERMS_ID</code></td><td>Terms</td><td>NUMBER</td></tr>
+<tr><td><code>WFAPPROVAL_STATUS</code></td><td>Wfapproval status</td><td>VARCHAR2</td></tr>
+<tr><td><code>SOURCE</code></td><td>Source</td><td>VARCHAR2</td></tr>
+<tr><td><code>TERMS_DATE</code></td><td>Terms date (start of the due date)</td><td>DATE</td></tr>
+<tr><td><code>VALIDATION_REQUEST_ID</code></td><td>Validation request</td><td>NUMBER</td></tr>
+<tr><td><code>CANCELLED_AMOUNT</code></td><td>Canceled amount</td><td>NUMBER</td></tr>
+<tr><td><code>SET_OF_BOOKS_ID</code></td><td>Set of books (11i)</td><td>NUMBER</td></tr>
+<tr><td><code>TOTAL_TAX_AMOUNT</code></td><td>Total tax amount</td><td>NUMBER</td></tr>
+<tr><td><code>EXCHANGE_DATE</code></td><td>Exchange date</td><td>DATE</td></tr>
+<tr><td><code>EXCHANGE_RATE_TYPE</code></td><td>Rate type (document)</td><td>VARCHAR2</td></tr>
+<tr><td><code>BASE_AMOUNT</code></td><td>Amount (ledger currency)</td><td>NUMBER</td></tr>
+<tr><td><code>PARTY_ID</code></td><td>Party</td><td>NUMBER</td></tr>
+<tr><td><code>PAY_GROUP_LOOKUP_CODE</code></td><td>Payment group</td><td>VARCHAR2</td></tr>
+<tr><td><code>QUICK_PO_HEADER_ID</code></td><td>Quick purchase order header</td><td>NUMBER</td></tr>
+<tr><td><code>BATCH_ID</code></td><td>Batch</td><td>NUMBER</td></tr>
+<tr><td><code>GOODS_RECEIVED_DATE</code></td><td>Goods received date</td><td>DATE</td></tr>
+<tr><td><code>PAYMENT_CROSS_RATE</code></td><td>Payment cross rate</td><td>NUMBER</td></tr>
+<tr><td><code>PAYMENT_METHOD_CODE</code></td><td>Payment method</td><td>VARCHAR2</td></tr>
+<tr><td><code>AMOUNT_APPLICABLE_TO_DISCOUNT</code></td><td>Amount applicable to discount</td><td>NUMBER</td></tr>
+<tr><td><code>EXCLUSIVE_PAYMENT_FLAG</code></td><td>Exclusive payment flag</td><td>VARCHAR2</td></tr>
+<tr><td><code>VOUCHER_NUM</code></td><td>Voucher number</td><td>VARCHAR2</td></tr>
+<tr><td><code>APPROVED_AMOUNT</code></td><td>Approved amount</td><td>NUMBER</td></tr>
+<tr><td><code>CANCELLED_BY</code></td><td>Canceled by</td><td>NUMBER</td></tr>
+<tr><td><code>DOC_CATEGORY_CODE</code></td><td>Document category</td><td>VARCHAR2</td></tr>
+<tr><td><code>PAYMENT_CROSS_RATE_DATE</code></td><td>Payment cross rate date</td><td>DATE</td></tr>
+<tr><td><code>EXPENDITURE_ORGANIZATION_ID</code></td><td>Expenditure organization</td><td>NUMBER</td></tr>
+<tr><td><code>PARTY_SITE_ID</code></td><td>Party site</td><td>NUMBER</td></tr>
+<tr><td><code>TAX_AMOUNT</code></td><td>Tax amount</td><td>NUMBER</td></tr>
+<tr><td><code>CREATED_BY</code></td><td>Created by</td><td>NUMBER</td></tr>
+<tr><td><code>CREATION_DATE</code></td><td>Creation date</td><td>DATE</td></tr>
+<tr><td><code>LAST_UPDATED_BY</code></td><td>Last updated by</td><td>NUMBER</td></tr>
+<tr><td><code>LAST_UPDATE_DATE</code></td><td>Last update date</td><td>DATE</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>VENDOR_ID</code></td><td><a href="AP_SUPPLIERS.html"><code>AP_SUPPLIERS</code></a></td><td>matches VENDOR_ID</td></tr>
+<tr><td><code>INVOICE_CURRENCY_CODE</code></td><td><a href="FND_CURRENCIES.html"><code>FND_CURRENCIES</code></a></td><td>matches CURRENCY_CODE</td></tr>
+<tr><td><code>ORG_ID</code></td><td><a href="HR_OPERATING_UNITS.html"><code>HR_OPERATING_UNITS</code></a></td><td>matches ORGANIZATION_ID</td></tr>
+<tr><td><code>VENDOR_SITE_ID</code></td><td><a href="AP_SUPPLIER_SITES_ALL.html"><code>AP_SUPPLIER_SITES_ALL</code></a></td><td>matches VENDOR_SITE_ID</td></tr>
+<tr><td><code>PAYMENT_CURRENCY_CODE</code></td><td><a href="FND_CURRENCIES.html"><code>FND_CURRENCIES</code></a></td><td>matches CURRENCY_CODE</td></tr>
+<tr><td><code>ACCTS_PAY_CODE_COMBINATION_ID</code></td><td><a href="GL_CODE_COMBINATIONS.html"><code>GL_CODE_COMBINATIONS</code></a></td><td>matches CODE_COMBINATION_ID</td></tr>
+<tr><td><code>TERMS_ID</code></td><td><a href="AP_TERMS_TL.html"><code>AP_TERMS_TL</code></a></td><td>matches TERM_ID</td></tr>
+<tr><td><code>SET_OF_BOOKS_ID</code></td><td><a href="GL_LEDGERS.html"><code>GL_LEDGERS</code></a></td><td>matches LEDGER_ID</td></tr>
+<tr><td><code>PARTY_ID</code></td><td><a href="HZ_PARTIES.html"><code>HZ_PARTIES</code></a></td><td>matches PARTY_ID</td></tr>
+<tr><td><code>BATCH_ID</code></td><td><a href="AP_BATCHES_ALL.html"><code>AP_BATCHES_ALL</code></a></td><td>matches BATCH_ID</td></tr>
+<tr><td><code>PARTY_SITE_ID</code></td><td><a href="HZ_PARTY_SITES.html"><code>HZ_PARTY_SITES</code></a></td><td>matches PARTY_SITE_ID</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="AP_INVOICE_LINES_ALL.html"><code>AP_INVOICE_LINES_ALL</code></a>, <a href="AP_INVOICE_DISTRIBUTIONS_ALL.html"><code>AP_INVOICE_DISTRIBUTIONS_ALL</code></a>, <a href="AP_PAYMENT_SCHEDULES_ALL.html"><code>AP_PAYMENT_SCHEDULES_ALL</code></a>, <a href="AP_INVOICE_PAYMENTS_ALL.html"><code>AP_INVOICE_PAYMENTS_ALL</code></a>, <a href="AP_HOLDS_ALL.html"><code>AP_HOLDS_ALL</code></a>, <a href="AP_PREPAY_HISTORY_ALL.html"><code>AP_PREPAY_HISTORY_ALL</code></a>, <a href="AP_INV_APRVL_HIST_ALL.html"><code>AP_INV_APRVL_HIST_ALL</code></a>, <a href="AP_SELECTED_INVOICES_ALL.html"><code>AP_SELECTED_INVOICES_ALL</code></a></p>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/en/modules/03-borclar.md#ap_invoices_all">Open on GitHub</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Table and field names were collected from public EBS queries; the descriptions were written for this guide. Types are estimates and field lists are not complete. Not official Oracle documentation. Oracle and E-Business Suite are trademarks of Oracle.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/AP_INVOICES_ALL.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

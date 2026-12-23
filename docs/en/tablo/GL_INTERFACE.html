@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GL_INTERFACE table: Journal import interface | Oracle EBS</title>
+<meta name="description" content="Oracle EBS table GL_INTERFACE: Journal import interface. Descriptions and types of its 20 fields: USER_JE_SOURCE_NAME, ACCOUNTING_DATE, STATUS, ACCOUNTED_CR, ACCOUNTED_DR, ENTERED_CR.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/GL_INTERFACE.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/GL_INTERFACE.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/GL_INTERFACE.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Table Guide", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "GL_INTERFACE", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/GL_INTERFACE.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Table Guide</a> / <a href="../tablolar.html#m0">General Ledger (GL)</a></nav>
+<h1><code>GL_INTERFACE</code> table</h1>
+<p>Journal import interface. Part of the General Ledger (GL) module in the Oracle EBS database.</p>
+<p class="not">Fields seen in queries, without a description: <code>REFERENCE1</code>, <code>REFERENCE4</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>USER_JE_SOURCE_NAME</code></td><td>User journal entry source name</td><td>VARCHAR2</td></tr>
+<tr><td><code>ACCOUNTING_DATE</code></td><td>Accounting date</td><td>DATE</td></tr>
+<tr><td><code>STATUS</code></td><td>Status</td><td>VARCHAR2</td></tr>
+<tr><td><code>ACCOUNTED_CR</code></td><td>Credit (ledger currency)</td><td>NUMBER</td></tr>
+<tr><td><code>ACCOUNTED_DR</code></td><td>Debit (ledger currency)</td><td>NUMBER</td></tr>
+<tr><td><code>ENTERED_CR</code></td><td>Credit (transaction currency)</td><td>NUMBER</td></tr>
+<tr><td><code>ENTERED_DR</code></td><td>Debit (transaction currency)</td><td>NUMBER</td></tr>
+<tr><td><code>LEDGER_ID</code></td><td>Ledger</td><td>NUMBER</td></tr>
+<tr><td><code>SET_OF_BOOKS_ID</code></td><td>Set of books (11i)</td><td>NUMBER</td></tr>
+<tr><td><code>ACTUAL_FLAG</code></td><td>Entry type: actual, budget or encumbrance</td><td>VARCHAR2</td></tr>
+<tr><td><code>CODE_COMBINATION_ID</code></td><td>Account combination ID</td><td>NUMBER</td></tr>
+<tr><td><code>CURRENCY_CODE</code></td><td>Currency</td><td>VARCHAR2</td></tr>
+<tr><td><code>DATE_CREATED</code></td><td>Date created</td><td>DATE</td></tr>
+<tr><td><code>GROUP_ID</code></td><td>Group</td><td>NUMBER</td></tr>
+<tr><td><code>REQUEST_ID</code></td><td>Request</td><td>NUMBER</td></tr>
+<tr><td><code>TRANSACTION_DATE</code></td><td>Transaction date</td><td>DATE</td></tr>
+<tr><td><code>USER_JE_CATEGORY_NAME</code></td><td>User journal entry category name</td><td>VARCHAR2</td></tr>
+<tr><td><code>ENCUMBRANCE_TYPE_ID</code></td><td>Encumbrance type *</td><td>NUMBER</td></tr>
+<tr><td><code>PERIOD_NAME</code></td><td>Period name *</td><td>VARCHAR2</td></tr>
+<tr><td><code>CREATED_BY</code></td><td>Created by</td><td>NUMBER</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>LEDGER_ID</code></td><td><a href="GL_LEDGERS.html"><code>GL_LEDGERS</code></a></td><td>matches LEDGER_ID</td></tr>
+<tr><td><code>SET_OF_BOOKS_ID</code></td><td><a href="GL_LEDGERS.html"><code>GL_LEDGERS</code></a></td><td>matches LEDGER_ID</td></tr>
+<tr><td><code>CODE_COMBINATION_ID</code></td><td><a href="GL_CODE_COMBINATIONS.html"><code>GL_CODE_COMBINATIONS</code></a></td><td>matches CODE_COMBINATION_ID</td></tr>
+<tr><td><code>CURRENCY_CODE</code></td><td><a href="FND_CURRENCIES.html"><code>FND_CURRENCIES</code></a></td><td>matches CURRENCY_CODE</td></tr>
+<tr><td><code>ENCUMBRANCE_TYPE_ID</code></td><td><a href="GL_ENCUMBRANCE_TYPES.html"><code>GL_ENCUMBRANCE_TYPES</code></a></td><td>matches ENCUMBRANCE_TYPE_ID</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/en/modules/01-genel-muhasebe.md#gl_interface">Open on GitHub</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Table and field names were collected from public EBS queries; the descriptions were written for this guide. Types are estimates and field lists are not complete. Not official Oracle documentation. Oracle and E-Business Suite are trademarks of Oracle.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/GL_INTERFACE.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PA_PROJECT_CUSTOMERS table: Customers of a project | Oracle EBS</title>
+<meta name="description" content="Oracle EBS table PA_PROJECT_CUSTOMERS: Customers of a project. Descriptions and types of its 9 fields: CUSTOMER_ID, PROJECT_ID, PROJECT_RELATIONSHIP_CODE, BILL_TO_ADDRESS_ID, CUSTOMER_BILL_SPLIT, RECEIVER_TASK_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/PA_PROJECT_CUSTOMERS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/PA_PROJECT_CUSTOMERS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/PA_PROJECT_CUSTOMERS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Table Guide", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PA_PROJECT_CUSTOMERS", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/PA_PROJECT_CUSTOMERS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Table Guide</a> / <a href="../tablolar.html#m18">Projects (PA)</a></nav>
+<h1><code>PA_PROJECT_CUSTOMERS</code> table</h1>
+<p>Customers of a project. Part of the Projects (PA) module in the Oracle EBS database.</p>
+<p class="not">Fields seen in queries, without a description: <code>DEFAULT_TOP_TASK_CUST_FLAG</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>CUSTOMER_ID</code></td><td>Customer</td><td>NUMBER</td></tr>
+<tr><td><code>PROJECT_ID</code></td><td>Project</td><td>NUMBER</td></tr>
+<tr><td><code>PROJECT_RELATIONSHIP_CODE</code></td><td>Relationship of the customer to the project</td><td>VARCHAR2</td></tr>
+<tr><td><code>BILL_TO_ADDRESS_ID</code></td><td>Bill to address *</td><td>NUMBER</td></tr>
+<tr><td><code>CUSTOMER_BILL_SPLIT</code></td><td>Customer billing share (percent) *</td><td>NUMBER</td></tr>
+<tr><td><code>RECEIVER_TASK_ID</code></td><td>Receiver task *</td><td>NUMBER</td></tr>
+<tr><td><code>CREATION_DATE</code></td><td>Creation date</td><td>DATE</td></tr>
+<tr><td><code>LAST_UPDATED_BY</code></td><td>Last updated by</td><td>NUMBER</td></tr>
+<tr><td><code>LAST_UPDATE_DATE</code></td><td>Last update date</td><td>DATE</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>CUSTOMER_ID</code></td><td><a href="HZ_CUST_ACCOUNTS.html"><code>HZ_CUST_ACCOUNTS</code></a></td><td>matches CUST_ACCOUNT_ID</td></tr>
+<tr><td><code>PROJECT_ID</code></td><td><a href="PA_PROJECTS_ALL.html"><code>PA_PROJECTS_ALL</code></a></td><td>matches PROJECT_ID</td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/en/modules/19-proje.md#pa_project_customers">Open on GitHub</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Table and field names were collected from public EBS queries; the descriptions were written for this guide. Types are estimates and field lists are not complete. Not official Oracle documentation. Oracle and E-Business Suite are trademarks of Oracle.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/PA_PROJECT_CUSTOMERS.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

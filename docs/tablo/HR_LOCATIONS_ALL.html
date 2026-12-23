@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HR_LOCATIONS_ALL tablosu: İş yerleri ve adresleri | Oracle EBS</title>
+<meta name="description" content="Oracle EBS HR_LOCATIONS_ALL tablosu: İş yerleri ve adresleri. 17 alanın Türkçe açıklaması ve tipi: LOCATION_ID, LOCATION_CODE, COUNTRY, ADDRESS_LINE_2, ADDRESS_LINE_3, DESCRIPTION.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/HR_LOCATIONS_ALL.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/HR_LOCATIONS_ALL.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/HR_LOCATIONS_ALL.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Tablo Rehberi", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "HR_LOCATIONS_ALL", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/HR_LOCATIONS_ALL.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Tablo Rehberi</a> / <a href="../tablolar.html#m20">Kuruluş ve Şirket Yapısı</a></nav>
+<h1><code>HR_LOCATIONS_ALL</code> tablosu</h1>
+<p>İş yerleri ve adresleri. Oracle EBS veritabanında, Kuruluş ve Şirket Yapısı modülünde yer alır.</p>
+<p class="not">Sorgularda görülen, açıklaması yazılmayan alanlar: <code>BILL_TO_SITE_FLAG</code>, <code>IN_ORGANIZATION_FLAG</code>, <code>OFFICE_SITE_FLAG</code>, <code>RECEIVING_SITE_FLAG</code>, <code>REGION_3</code>, <code>SHIP_TO_SITE_FLAG</code></p>
+<p>Birincil anahtar: <code>LOCATION_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>LOCATION_ID</code></td><td>Yer kimliği</td><td>NUMBER</td></tr>
+<tr><td><code>LOCATION_CODE</code></td><td>Yer kodu</td><td>VARCHAR2</td></tr>
+<tr><td><code>COUNTRY</code></td><td>Ülke</td><td>VARCHAR2</td></tr>
+<tr><td><code>ADDRESS_LINE_2</code></td><td>Adresin ikinci satırı</td><td>VARCHAR2</td></tr>
+<tr><td><code>ADDRESS_LINE_3</code></td><td>Adresin üçüncü satırı</td><td>VARCHAR2</td></tr>
+<tr><td><code>DESCRIPTION</code></td><td>Açıklama</td><td>VARCHAR2</td></tr>
+<tr><td><code>POSTAL_CODE</code></td><td>Posta kodu</td><td>VARCHAR2</td></tr>
+<tr><td><code>TOWN_OR_CITY</code></td><td>Şehir veya ilçe</td><td>VARCHAR2</td></tr>
+<tr><td><code>REGION_2</code></td><td>İl veya eyalet</td><td>VARCHAR2</td></tr>
+<tr><td><code>INACTIVE_DATE</code></td><td>Pasif olma tarihi</td><td>DATE</td></tr>
+<tr><td><code>INVENTORY_ORGANIZATION_ID</code></td><td>Depo organizasyonu</td><td>NUMBER</td></tr>
+<tr><td><code>BUSINESS_GROUP_ID</code></td><td>İş grubu</td><td>NUMBER</td></tr>
+<tr><td><code>SHIP_TO_LOCATION_ID</code></td><td>Teslim edilecek yer</td><td>NUMBER</td></tr>
+<tr><td><code>CREATED_BY</code></td><td>Oluşturan kullanıcı</td><td>NUMBER</td></tr>
+<tr><td><code>CREATION_DATE</code></td><td>Oluşturulma tarihi</td><td>DATE</td></tr>
+<tr><td><code>LAST_UPDATED_BY</code></td><td>Son değiştiren kullanıcı</td><td>NUMBER</td></tr>
+<tr><td><code>LAST_UPDATE_DATE</code></td><td>Son değişiklik tarihi</td><td>DATE</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>INVENTORY_ORGANIZATION_ID</code></td><td><a href="MTL_PARAMETERS.html"><code>MTL_PARAMETERS</code></a></td><td>ORGANIZATION_ID ile eşleşir</td></tr>
+<tr><td><code>SHIP_TO_LOCATION_ID</code></td><td><a href="HR_LOCATIONS_ALL.html"><code>HR_LOCATIONS_ALL</code></a></td><td>LOCATION_ID ile eşleşir (aynı tablo)</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="AP_INVOICE_LINES_ALL.html"><code>AP_INVOICE_LINES_ALL</code></a>, <a href="AP_SUPPLIER_SITES_ALL.html"><code>AP_SUPPLIER_SITES_ALL</code></a>, <a href="PO_REQUISITION_LINES_ALL.html"><code>PO_REQUISITION_LINES_ALL</code></a>, <a href="PO_HEADERS_ALL.html"><code>PO_HEADERS_ALL</code></a>, <a href="PO_LINE_LOCATIONS_ALL.html"><code>PO_LINE_LOCATIONS_ALL</code></a>, <a href="PO_DISTRIBUTIONS_ALL.html"><code>PO_DISTRIBUTIONS_ALL</code></a>, <a href="PO_HEADERS_INTERFACE.html"><code>PO_HEADERS_INTERFACE</code></a>, <a href="PO_LINES_INTERFACE.html"><code>PO_LINES_INTERFACE</code></a>, <a href="PO_REQUISITIONS_INTERFACE_ALL.html"><code>PO_REQUISITIONS_INTERFACE_ALL</code></a>, <a href="WSH_DELIVERY_DETAILS.html"><code>WSH_DELIVERY_DETAILS</code></a>, <a href="PER_ALL_ASSIGNMENTS_F.html"><code>PER_ALL_ASSIGNMENTS_F</code></a>, <a href="HR_ALL_ORGANIZATION_UNITS.html"><code>HR_ALL_ORGANIZATION_UNITS</code></a></p>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/moduller/21-kurulus.md#hr_locations_all">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo ve alan adları herkese açık EBS sorgularından derlendi, açıklamalar bu rehber için yazıldı. Tipler tahminidir, alan listeleri eksiksiz değildir. Oracle'ın resmî dokümanı değildir. Oracle ve E-Business Suite, Oracle'ın markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/HR_LOCATIONS_ALL.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

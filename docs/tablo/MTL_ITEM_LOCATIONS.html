@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MTL_ITEM_LOCATIONS tablosu: Stok konumları (raf) | Oracle EBS</title>
+<meta name="description" content="Oracle EBS MTL_ITEM_LOCATIONS tablosu: Stok konumları (raf). 9 alanın Türkçe açıklaması ve tipi: INVENTORY_LOCATION_ID, ORGANIZATION_ID, SUBINVENTORY_CODE, DESCRIPTION, PROJECT_ID, STATUS_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/MTL_ITEM_LOCATIONS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/MTL_ITEM_LOCATIONS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/MTL_ITEM_LOCATIONS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Tablo Rehberi", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "MTL_ITEM_LOCATIONS", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/MTL_ITEM_LOCATIONS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Tablo Rehberi</a> / <a href="../tablolar.html#m12">Stok Kartı ve Tanımlar (INV)</a></nav>
+<h1><code>MTL_ITEM_LOCATIONS</code> tablosu</h1>
+<p>Stok konumları (raf). Oracle EBS veritabanında, Stok Kartı ve Tanımlar (INV) modülünde yer alır.</p>
+<p>Birincil anahtar: <code>INVENTORY_LOCATION_ID, ORGANIZATION_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>INVENTORY_LOCATION_ID</code></td><td>Stok konumu</td><td>NUMBER</td></tr>
+<tr><td><code>ORGANIZATION_ID</code></td><td>Organizasyon</td><td>NUMBER</td></tr>
+<tr><td><code>SUBINVENTORY_CODE</code></td><td>Alt depo kodu</td><td>VARCHAR2</td></tr>
+<tr><td><code>DESCRIPTION</code></td><td>Açıklama</td><td>VARCHAR2</td></tr>
+<tr><td><code>PROJECT_ID</code></td><td>Proje</td><td>NUMBER</td></tr>
+<tr><td><code>STATUS_ID</code></td><td>Durum kimliği</td><td>NUMBER</td></tr>
+<tr><td><code>SEGMENT1</code></td><td>Birinci segment</td><td>VARCHAR2</td></tr>
+<tr><td><code>SEGMENT2</code></td><td>İkinci segment *</td><td>VARCHAR2</td></tr>
+<tr><td><code>SEGMENT3</code></td><td>Üçüncü segment *</td><td>VARCHAR2</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>PROJECT_ID</code></td><td><a href="PA_PROJECTS_ALL.html"><code>PA_PROJECTS_ALL</code></a></td><td>PROJECT_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="MTL_MATERIAL_TRANSACTIONS.html"><code>MTL_MATERIAL_TRANSACTIONS</code></a>, <a href="MTL_UNIT_TRANSACTIONS.html"><code>MTL_UNIT_TRANSACTIONS</code></a>, <a href="MTL_ONHAND_QUANTITIES_DETAIL.html"><code>MTL_ONHAND_QUANTITIES_DETAIL</code></a>, <a href="MTL_ONHAND_QUANTITIES.html"><code>MTL_ONHAND_QUANTITIES</code></a>, <a href="MTL_RESERVATIONS.html"><code>MTL_RESERVATIONS</code></a>, <a href="MTL_CYCLE_COUNT_ENTRIES.html"><code>MTL_CYCLE_COUNT_ENTRIES</code></a>, <a href="MTL_PHYSICAL_INVENTORY_TAGS.html"><code>MTL_PHYSICAL_INVENTORY_TAGS</code></a>, <a href="WMS_LICENSE_PLATE_NUMBERS.html"><code>WMS_LICENSE_PLATE_NUMBERS</code></a>, <a href="WIP_DISCRETE_JOBS.html"><code>WIP_DISCRETE_JOBS</code></a>, <a href="BOM_OPERATIONAL_ROUTINGS.html"><code>BOM_OPERATIONAL_ROUTINGS</code></a></p>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/moduller/13-stok-tanim.md#mtl_item_locations">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo ve alan adları herkese açık EBS sorgularından derlendi, açıklamalar bu rehber için yazıldı. Tipler tahminidir, alan listeleri eksiksiz değildir. Oracle'ın resmî dokümanı değildir. Oracle ve E-Business Suite, Oracle'ın markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/MTL_ITEM_LOCATIONS.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>

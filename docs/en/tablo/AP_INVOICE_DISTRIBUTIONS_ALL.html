@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AP_INVOICE_DISTRIBUTIONS_ALL table: Invoice accounting distributions | Oracle EBS</title>
+<meta name="description" content="Oracle EBS table AP_INVOICE_DISTRIBUTIONS_ALL: Invoice accounting distributions. Descriptions and types of its 36 fields: INVOICE_DISTRIBUTION_ID, INVOICE_ID, INVOICE_LINE_NUMBER, AMOUNT, PO_DISTRIBUTION_ID, DIST_CODE_COMBINATION_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/AP_INVOICE_DISTRIBUTIONS_ALL.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/AP_INVOICE_DISTRIBUTIONS_ALL.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/AP_INVOICE_DISTRIBUTIONS_ALL.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Table Guide", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "AP_INVOICE_DISTRIBUTIONS_ALL", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/AP_INVOICE_DISTRIBUTIONS_ALL.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Table Guide</a> / <a href="../tablolar.html#m2">Payables (AP)</a></nav>
+<h1><code>AP_INVOICE_DISTRIBUTIONS_ALL</code> table</h1>
+<p>Invoice accounting distributions. Part of the Payables (AP) module in the Oracle EBS database.</p>
+<p class="not">Holds all operating units together: filter on <code>ORG_ID</code>.</p>
+<p class="not">Fields seen in queries, without a description: <code>ACCRUAL_POSTED_FLAG</code>, <code>CANCELLATION_FLAG</code>, <code>DIST_MATCH_TYPE</code>, <code>PARENT_REVERSAL_ID</code>, <code>PA_QUANTITY</code>, <code>SUMMARY_TAX_LINE_ID</code>, <code>TAX_RECOVERY_OVERRIDE_FLAG</code>, <code>TAX_RECOVERY_RATE</code>, <code>TOTAL_DIST_AMOUNT</code>, <code>WITHHOLDING_TAX_CODE_ID</code></p>
+<p>Primary key: <code>INVOICE_DISTRIBUTION_ID</code></p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>INVOICE_DISTRIBUTION_ID</code></td><td>Invoice distribution</td><td>NUMBER</td></tr>
+<tr><td><code>INVOICE_ID</code></td><td>Invoice</td><td>NUMBER</td></tr>
+<tr><td><code>INVOICE_LINE_NUMBER</code></td><td>Invoice line number</td><td>NUMBER</td></tr>
+<tr><td><code>AMOUNT</code></td><td>Amount</td><td>NUMBER</td></tr>
+<tr><td><code>PO_DISTRIBUTION_ID</code></td><td>Purchase order distribution</td><td>NUMBER</td></tr>
+<tr><td><code>DIST_CODE_COMBINATION_ID</code></td><td>Distribution account</td><td>NUMBER</td></tr>
+<tr><td><code>DISTRIBUTION_LINE_NUMBER</code></td><td>Distribution line number</td><td>NUMBER</td></tr>
+<tr><td><code>ACCOUNTING_DATE</code></td><td>Accounting date</td><td>DATE</td></tr>
+<tr><td><code>LINE_TYPE_LOOKUP_CODE</code></td><td>Line type (ITEM, TAX, FREIGHT)</td><td>VARCHAR2</td></tr>
+<tr><td><code>DESCRIPTION</code></td><td>Description</td><td>VARCHAR2</td></tr>
+<tr><td><code>PERIOD_NAME</code></td><td>Period name</td><td>VARCHAR2</td></tr>
+<tr><td><code>PROJECT_ID</code></td><td>Project</td><td>NUMBER</td></tr>
+<tr><td><code>QUANTITY_INVOICED</code></td><td>Quantity invoiced</td><td>NUMBER</td></tr>
+<tr><td><code>BASE_AMOUNT</code></td><td>Amount (ledger currency)</td><td>NUMBER</td></tr>
+<tr><td><code>TASK_ID</code></td><td>Task</td><td>NUMBER</td></tr>
+<tr><td><code>RCV_TRANSACTION_ID</code></td><td>Receiving transaction</td><td>NUMBER</td></tr>
+<tr><td><code>RECOVERY_RATE_NAME</code></td><td>Recovery rate name</td><td>VARCHAR2</td></tr>
+<tr><td><code>ACCOUNTING_EVENT_ID</code></td><td>Accounting event</td><td>NUMBER</td></tr>
+<tr><td><code>MATCH_STATUS_FLAG</code></td><td>Validation status (A approved, T tested, N or null not validated)</td><td>VARCHAR2</td></tr>
+<tr><td><code>RECOVERY_RATE_ID</code></td><td>Recovery rate</td><td>NUMBER</td></tr>
+<tr><td><code>EXPENDITURE_ITEM_DATE</code></td><td>Expenditure item date</td><td>DATE</td></tr>
+<tr><td><code>PA_ADDITION_FLAG</code></td><td>Projects addition flag</td><td>VARCHAR2</td></tr>
+<tr><td><code>POSTED_FLAG</code></td><td>Posted flag</td><td>VARCHAR2</td></tr>
+<tr><td><code>TAX_CODE_ID</code></td><td>Tax code</td><td>NUMBER</td></tr>
+<tr><td><code>UNIT_PRICE</code></td><td>Unit price</td><td>NUMBER</td></tr>
+<tr><td><code>EXPENDITURE_TYPE</code></td><td>Expenditure type</td><td>VARCHAR2</td></tr>
+<tr><td><code>ORG_ID</code></td><td>Operating unit (org_id)</td><td>NUMBER</td></tr>
+<tr><td><code>REFERENCE_2</code></td><td>Reference 2 (subledger)</td><td>VARCHAR2</td></tr>
+<tr><td><code>REVERSAL_FLAG</code></td><td>Reversal flag</td><td>VARCHAR2</td></tr>
+<tr><td><code>VAT_CODE</code></td><td>Tax code (11i)</td><td>VARCHAR2</td></tr>
+<tr><td><code>ENCUMBERED_FLAG</code></td><td>Encumbered flag *</td><td>VARCHAR2</td></tr>
+<tr><td><code>TAX_RECOVERABLE_FLAG</code></td><td>Tax recoverable flag *</td><td>VARCHAR2</td></tr>
+<tr><td><code>CREATED_BY</code></td><td>Created by</td><td>NUMBER</td></tr>
+<tr><td><code>CREATION_DATE</code></td><td>Creation date</td><td>DATE</td></tr>
+<tr><td><code>LAST_UPDATED_BY</code></td><td>Last updated by</td><td>NUMBER</td></tr>
+<tr><td><code>LAST_UPDATE_DATE</code></td><td>Last update date</td><td>DATE</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>INVOICE_ID</code></td><td><a href="AP_INVOICES_ALL.html"><code>AP_INVOICES_ALL</code></a></td><td>matches INVOICE_ID</td></tr>
+<tr><td><code>PO_DISTRIBUTION_ID</code></td><td><a href="PO_DISTRIBUTIONS_ALL.html"><code>PO_DISTRIBUTIONS_ALL</code></a></td><td>matches PO_DISTRIBUTION_ID</td></tr>
+<tr><td><code>DIST_CODE_COMBINATION_ID</code></td><td><a href="GL_CODE_COMBINATIONS.html"><code>GL_CODE_COMBINATIONS</code></a></td><td>matches CODE_COMBINATION_ID</td></tr>
+<tr><td><code>PROJECT_ID</code></td><td><a href="PA_PROJECTS_ALL.html"><code>PA_PROJECTS_ALL</code></a></td><td>matches PROJECT_ID</td></tr>
+<tr><td><code>TASK_ID</code></td><td><a href="PA_TASKS.html"><code>PA_TASKS</code></a></td><td>matches TASK_ID</td></tr>
+<tr><td><code>RCV_TRANSACTION_ID</code></td><td><a href="RCV_TRANSACTIONS.html"><code>RCV_TRANSACTIONS</code></a></td><td>matches TRANSACTION_ID</td></tr>
+<tr><td><code>EXPENDITURE_TYPE</code></td><td><a href="PA_EXPENDITURE_TYPES.html"><code>PA_EXPENDITURE_TYPES</code></a></td><td>matches EXPENDITURE_TYPE</td></tr>
+<tr><td><code>ORG_ID</code></td><td><a href="HR_OPERATING_UNITS.html"><code>HR_OPERATING_UNITS</code></a></td><td>matches ORGANIZATION_ID</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="AP_PREPAY_APP_DISTS.html"><code>AP_PREPAY_APP_DISTS</code></a>, <a href="FA_MASS_ADDITIONS.html"><code>FA_MASS_ADDITIONS</code></a></p>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/en/modules/03-borclar.md#ap_invoice_distributions_all">Open on GitHub</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>Table and field names were collected from public EBS queries; the descriptions were written for this guide. Types are estimates and field lists are not complete. Not official Oracle documentation. Oracle and E-Business Suite are trademarks of Oracle.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/AP_INVOICE_DISTRIBUTIONS_ALL.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

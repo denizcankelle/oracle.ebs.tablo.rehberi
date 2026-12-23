@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PA_EXPENDITURE_ITEMS_ALL tablosu: Harcama kalemleri | Oracle EBS</title>
+<meta name="description" content="Oracle EBS PA_EXPENDITURE_ITEMS_ALL tablosu: Harcama kalemleri. 26 alanın Türkçe açıklaması ve tipi: EXPENDITURE_ITEM_ID, PROJECT_ID, EXPENDITURE_TYPE, TASK_ID, QUANTITY, EXPENDITURE_ID.">
+<link rel="canonical" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/PA_EXPENDITURE_ITEMS_ALL.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/PA_EXPENDITURE_ITEMS_ALL.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablo/PA_EXPENDITURE_ITEMS_ALL.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Oracle E-Business Suite Tablo Rehberi", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "PA_EXPENDITURE_ITEMS_ALL", "item": "https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablo/PA_EXPENDITURE_ITEMS_ALL.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Oracle E-Business Suite Tablo Rehberi</a> / <a href="../tablolar.html#m18">Projeler (PA)</a></nav>
+<h1><code>PA_EXPENDITURE_ITEMS_ALL</code> tablosu</h1>
+<p>Harcama kalemleri. Oracle EBS veritabanında, Projeler (PA) modülünde yer alır.</p>
+<p class="not">Bütün faaliyet birimlerini birlikte tutar: <code>ORG_ID</code> süzgeci yazın.</p>
+<p class="not">Sorgularda görülen, açıklaması yazılmayan alanlar: <code>ACCT_CURRENCY_CODE</code>, <code>ADJUSTED_EXPENDITURE_ITEM_ID</code>, <code>BILL_RATE</code>, <code>CAPITAL_EVENT_ID</code>, <code>COST_DISTRIBUTED_FLAG</code>, <code>COST_DIST_REJECTION_CODE</code>, <code>DENOM_CURRENCY_CODE</code>, <code>DENOM_RAW_COST</code>, <code>NET_ZERO_ADJUSTMENT_FLAG</code>, <code>OVERRIDE_TO_ORGANIZATION_ID</code>, <code>PROJECT_RAW_COST</code>, <code>RAW_COST_RATE</code>, <code>REVENUE_HOLD_FLAG</code>, <code>TRANSFERRED_FROM_EXP_ITEM_ID</code></p>
+<p>Birincil anahtar: <code>EXPENDITURE_ITEM_ID</code></p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>EXPENDITURE_ITEM_ID</code></td><td>Harcama kalemi</td><td>NUMBER</td></tr>
+<tr><td><code>PROJECT_ID</code></td><td>Proje</td><td>NUMBER</td></tr>
+<tr><td><code>EXPENDITURE_TYPE</code></td><td>Harcama türü</td><td>VARCHAR2</td></tr>
+<tr><td><code>TASK_ID</code></td><td>Görev</td><td>NUMBER</td></tr>
+<tr><td><code>QUANTITY</code></td><td>Miktar</td><td>NUMBER</td></tr>
+<tr><td><code>EXPENDITURE_ID</code></td><td>Harcama</td><td>NUMBER</td></tr>
+<tr><td><code>EXPENDITURE_ITEM_DATE</code></td><td>Harcama tarihi</td><td>DATE</td></tr>
+<tr><td><code>TRANSACTION_SOURCE</code></td><td>Hareketin kaynağı</td><td>VARCHAR2</td></tr>
+<tr><td><code>SYSTEM_LINKAGE_FUNCTION</code></td><td>Harcama işlevi</td><td>VARCHAR2</td></tr>
+<tr><td><code>RAW_COST</code></td><td>Ham maliyet</td><td>NUMBER</td></tr>
+<tr><td><code>ORG_ID</code></td><td>Faaliyet birimi (org_id)</td><td>NUMBER</td></tr>
+<tr><td><code>ORIG_TRANSACTION_REFERENCE</code></td><td>Kaynak hareket referansı</td><td>VARCHAR2</td></tr>
+<tr><td><code>DOCUMENT_HEADER_ID</code></td><td>Belge başlığı</td><td>NUMBER</td></tr>
+<tr><td><code>BILLABLE_FLAG</code></td><td>Faturalanabilir mi?</td><td>VARCHAR2</td></tr>
+<tr><td><code>BURDEN_COST</code></td><td>Genel gider yükü</td><td>NUMBER</td></tr>
+<tr><td><code>DOCUMENT_DISTRIBUTION_ID</code></td><td>Belge dağıtımı</td><td>NUMBER</td></tr>
+<tr><td><code>ORGANIZATION_ID</code></td><td>Organizasyon</td><td>NUMBER</td></tr>
+<tr><td><code>REQUEST_ID</code></td><td>Eşzamanlı istek</td><td>NUMBER</td></tr>
+<tr><td><code>UNIT_OF_MEASURE</code></td><td>Ölçü birimi</td><td>VARCHAR2</td></tr>
+<tr><td><code>ATTRIBUTE_CATEGORY</code></td><td>Açıklayıcı alan bağlamı *</td><td>VARCHAR2</td></tr>
+<tr><td><code>BILL_HOLD_FLAG</code></td><td>Fatura engeli var mı? *</td><td>VARCHAR2</td></tr>
+<tr><td><code>INVENTORY_ITEM_ID</code></td><td>Stok kimliği *</td><td>NUMBER</td></tr>
+<tr><td><code>CREATED_BY</code></td><td>Oluşturan kullanıcı</td><td>NUMBER</td></tr>
+<tr><td><code>CREATION_DATE</code></td><td>Oluşturulma tarihi</td><td>DATE</td></tr>
+<tr><td><code>LAST_UPDATED_BY</code></td><td>Son değiştiren kullanıcı</td><td>NUMBER</td></tr>
+<tr><td><code>LAST_UPDATE_DATE</code></td><td>Son değişiklik tarihi</td><td>DATE</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>PROJECT_ID</code></td><td><a href="PA_PROJECTS_ALL.html"><code>PA_PROJECTS_ALL</code></a></td><td>PROJECT_ID ile eşleşir</td></tr>
+<tr><td><code>EXPENDITURE_TYPE</code></td><td><a href="PA_EXPENDITURE_TYPES.html"><code>PA_EXPENDITURE_TYPES</code></a></td><td>EXPENDITURE_TYPE ile eşleşir</td></tr>
+<tr><td><code>TASK_ID</code></td><td><a href="PA_TASKS.html"><code>PA_TASKS</code></a></td><td>TASK_ID ile eşleşir</td></tr>
+<tr><td><code>EXPENDITURE_ID</code></td><td><a href="PA_EXPENDITURES_ALL.html"><code>PA_EXPENDITURES_ALL</code></a></td><td>EXPENDITURE_ID ile eşleşir</td></tr>
+<tr><td><code>ORG_ID</code></td><td><a href="HR_OPERATING_UNITS.html"><code>HR_OPERATING_UNITS</code></a></td><td>ORGANIZATION_ID ile eşleşir</td></tr>
+<tr><td><code>INVENTORY_ITEM_ID</code></td><td><a href="MTL_SYSTEM_ITEMS_B.html"><code>MTL_SYSTEM_ITEMS_B</code></a></td><td>INVENTORY_ITEM_ID ile eşleşir</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="PA_COST_DISTRIBUTION_LINES_ALL.html"><code>PA_COST_DISTRIBUTION_LINES_ALL</code></a>, <a href="PA_CUST_REV_DIST_LINES_ALL.html"><code>PA_CUST_REV_DIST_LINES_ALL</code></a></p>
+<p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/moduller/19-proje.md#pa_expenditure_items_all">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>Tablo ve alan adları herkese açık EBS sorgularından derlendi, açıklamalar bu rehber için yazıldı. Tipler tahminidir, alan listeleri eksiksiz değildir. Oracle'ın resmî dokümanı değildir. Oracle ve E-Business Suite, Oracle'ın markalarıdır.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi">GitHub deposu</a>, <a href="../en/tablo/PA_EXPENDITURE_ITEMS_ALL.html" hreflang="en" lang="en">English</a></p>
+</footer>
+</main>
+</body>
+</html>
