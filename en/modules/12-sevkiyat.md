@@ -81,8 +81,8 @@ Assignment of lines to deliveries
 |---|---|---|---|
 | `DELIVERY_ID` | NUMBER |  | Delivery |
 | `DELIVERY_DETAIL_ID` | NUMBER |  | Delivery detail |
-| `DELIVERY_ASSIGNMENT_ID` | NUMBER |  | Delivery assignment * |
-| `PARENT_DELIVERY_DETAIL_ID` | NUMBER |  | Container line that holds it * |
+| `DELIVERY_ASSIGNMENT_ID` | NUMBER |  | Delivery assignment |
+| `PARENT_DELIVERY_DETAIL_ID` | NUMBER |  | Container line that holds it |
 
 **Related tables**
 

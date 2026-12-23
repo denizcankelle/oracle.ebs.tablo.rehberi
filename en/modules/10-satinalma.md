@@ -253,7 +253,7 @@ Purchase order and agreement headers
 | `NOTE_TO_VENDOR` | VARCHAR2 |  | Note to vendor |
 | `PAY_ON_CODE` | VARCHAR2 |  | Automatic invoicing condition |
 | `RATE_TYPE` | VARCHAR2 |  | Rate type |
-| `WF_ITEM_TYPE` | VARCHAR2 |  | Type of the workflow item * |
+| `WF_ITEM_TYPE` | VARCHAR2 |  | Type of the workflow item |
 | `SEGMENT1` | VARCHAR2 |  | Order or agreement number |
 | `CREATED_BY` | NUMBER |  | Created by |
 | `CREATION_DATE` | DATE |  | Creation date |
@@ -312,7 +312,7 @@ Purchase order lines
 | `ORDER_TYPE_LOOKUP_CODE` | VARCHAR2 |  | Document type (order or requisition) |
 | `CANCELLED_BY` | NUMBER |  | Canceled by * |
 | `CANCEL_DATE` | DATE |  | Cancel date * |
-| `EXPIRATION_DATE` | DATE |  | Expiration date * |
+| `EXPIRATION_DATE` | DATE |  | Expiration date |
 | `START_DATE` | DATE |  | Start date * |
 | `CREATION_DATE` | DATE |  | Creation date |
 | `LAST_UPDATED_BY` | NUMBER |  | Last updated by |
@@ -598,7 +598,7 @@ Purchasing document types
 | `DOCUMENT_TYPE_CODE` | VARCHAR2 |  | Document type (PO, PA, REQUISITION) |
 | `LANGUAGE` | VARCHAR2 |  | Language |
 | `ORG_ID` | NUMBER |  | Operating unit (org_id) |
-| `TYPE_NAME` | VARCHAR2 |  | Type name * |
+| `TYPE_NAME` | VARCHAR2 |  | Type name |
 
 **Related tables**
 
@@ -872,8 +872,8 @@ Purchasing import errors
 |---|---|---|---|
 | `ERROR_MESSAGE` | VARCHAR2 |  | Error message |
 | `INTERFACE_LINE_ID` | NUMBER |  | Interface line * |
-| `INTERFACE_TRANSACTION_ID` | NUMBER |  | Interface transaction * |
-| `INTERFACE_TYPE` | VARCHAR2 |  | Interface type * |
+| `INTERFACE_TRANSACTION_ID` | NUMBER |  | Interface transaction |
+| `INTERFACE_TYPE` | VARCHAR2 |  | Interface type |
 | `INTERFACE_HEADER_ID` | NUMBER |  | Interface header * |
 | `COLUMN_NAME` | VARCHAR2 |  | Column name * |
 | `ERROR_MESSAGE_NAME` | VARCHAR2 |  | Error message code * |
@@ -896,7 +896,7 @@ Purchasing options
 | `ACCRUED_CODE_COMBINATION_ID` | NUMBER |  | Accrued payables account * |
 | `MANUAL_PO_NUM_TYPE` | VARCHAR2 |  | Type of manual order numbers * |
 | `MANUAL_REQ_NUM_TYPE` | VARCHAR2 |  | Type of manual requisition numbers * |
-| `ORDER_SOURCE_ID` | NUMBER |  | Order source * |
+| `ORDER_SOURCE_ID` | NUMBER |  | Order source |
 
 **Related tables**
 
@@ -1069,7 +1069,7 @@ Receiving import lines
 | `TRANSACTION_STATUS_CODE` | VARCHAR2 |  | Transaction status |
 | `TRANSACTION_TYPE` | VARCHAR2 |  | Transaction type |
 | `WIP_ENTITY_ID` | NUMBER |  | Job (work order) |
-| `INTERFACE_TRANSACTION_ID` | NUMBER |  | Interface transaction * |
+| `INTERFACE_TRANSACTION_ID` | NUMBER |  | Interface transaction |
 | `CREATION_DATE` | DATE |  | Creation date |
 
 **Related tables**

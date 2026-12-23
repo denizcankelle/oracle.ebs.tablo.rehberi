@@ -229,7 +229,7 @@ Invoice accounting distributions
 | `REFERENCE_2` | VARCHAR2 |  | Reference 2 (subledger) |
 | `REVERSAL_FLAG` | VARCHAR2 |  | Reversal flag |
 | `VAT_CODE` | VARCHAR2 |  | Tax code (11i) |
-| `ENCUMBERED_FLAG` | VARCHAR2 |  | Encumbered flag * |
+| `ENCUMBERED_FLAG` | VARCHAR2 |  | Encumbered flag |
 | `TAX_RECOVERABLE_FLAG` | VARCHAR2 |  | Tax recoverable flag * |
 | `CREATED_BY` | NUMBER |  | Created by |
 | `CREATION_DATE` | DATE |  | Creation date |
@@ -323,7 +323,7 @@ Payments applied to invoices
 | `JE_BATCH_ID` | NUMBER |  | Journal batch |
 | `PERIOD_NAME` | VARCHAR2 |  | Period name |
 | `REVERSAL_FLAG` | VARCHAR2 |  | Reversal flag |
-| `POSTED_FLAG` | VARCHAR2 |  | Posted flag * |
+| `POSTED_FLAG` | VARCHAR2 |  | Posted flag |
 | `CREATED_BY` | NUMBER |  | Created by |
 | `CREATION_DATE` | DATE |  | Creation date |
 | `LAST_UPDATED_BY` | NUMBER |  | Last updated by |
@@ -418,8 +418,8 @@ Invoice holds
 | `HELD_BY` | NUMBER |  | Held by |
 | `HOLD_REASON` | VARCHAR2 |  | Hold reason |
 | `LINE_LOCATION_ID` | NUMBER |  | Shipment schedule line |
-| `RELEASE_REASON` | VARCHAR2 |  | Reason for the release * |
-| `STATUS_FLAG` | VARCHAR2 |  | Status flag * |
+| `RELEASE_REASON` | VARCHAR2 |  | Reason for the release |
+| `STATUS_FLAG` | VARCHAR2 |  | Status flag |
 | `CREATION_DATE` | DATE |  | Creation date |
 | `LAST_UPDATE_DATE` | DATE |  | Last update date |
 
@@ -441,7 +441,7 @@ Invoice hold codes
 |---|---|---|---|
 | `HOLD_LOOKUP_CODE` | VARCHAR2 |  | Hold |
 | `POSTABLE_FLAG` | VARCHAR2 |  | Can it be accounted? |
-| `DESCRIPTION` | VARCHAR2 |  | Description * |
+| `DESCRIPTION` | VARCHAR2 |  | Description |
 | `HOLD_TYPE` | VARCHAR2 |  | Hold type * |
 | `INACTIVE_DATE` | DATE |  | Inactive date * |
 | `USER_RELEASEABLE_FLAG` | VARCHAR2 |  | Can a user release it? * |
@@ -584,10 +584,10 @@ Invoice import headers
 | `INVOICE_DATE` | DATE |  | Invoice date |
 | `REQUEST_ID` | NUMBER |  | Request |
 | `VENDOR_ID` | NUMBER |  | Vendor |
-| `DESCRIPTION` | VARCHAR2 |  | Description * |
-| `INVOICE_AMOUNT` | NUMBER |  | Invoice amount * |
-| `INVOICE_CURRENCY_CODE` | VARCHAR2 |  | Invoice currency * |
-| `INVOICE_NUM` | VARCHAR2 |  | Invoice number * |
+| `DESCRIPTION` | VARCHAR2 |  | Description |
+| `INVOICE_AMOUNT` | NUMBER |  | Invoice amount |
+| `INVOICE_CURRENCY_CODE` | VARCHAR2 |  | Invoice currency |
+| `INVOICE_NUM` | VARCHAR2 |  | Invoice number |
 | `CREATION_DATE` | DATE |  | Creation date |
 
 **Related tables**
@@ -607,11 +607,11 @@ Invoice import lines
 |---|---|---|---|
 | `INVOICE_ID` | NUMBER |  | Invoice |
 | `INVOICE_LINE_ID` | NUMBER |  | Invoice line record in the interface |
-| `AMOUNT` | NUMBER |  | Amount * |
+| `AMOUNT` | NUMBER |  | Amount |
 | `DIST_CODE_CONCATENATED` | VARCHAR2 |  | Distribution account as text * |
-| `LINE_NUMBER` | NUMBER |  | Line no. * |
-| `LINE_TYPE_LOOKUP_CODE` | VARCHAR2 |  | Line type (ITEM, TAX, FREIGHT) * |
-| `ORG_ID` | NUMBER |  | Operating unit (org_id) * |
+| `LINE_NUMBER` | NUMBER |  | Line no. |
+| `LINE_TYPE_LOOKUP_CODE` | VARCHAR2 |  | Line type (ITEM, TAX, FREIGHT) |
+| `ORG_ID` | NUMBER |  | Operating unit (org_id) |
 | `TAX_CODE` | VARCHAR2 |  | Tax code * |
 | `CREATION_DATE` | DATE |  | Creation date |
 
@@ -646,15 +646,15 @@ Prepayment application history
 
 | Field | Type | Length | Description |
 |---|---|---|---|
-| `PREPAY_HISTORY_ID` | NUMBER |  | Prepayment history record * |
-| `PREPAY_INVOICE_ID` | NUMBER |  | Prepayment invoice * |
+| `PREPAY_HISTORY_ID` | NUMBER |  | Prepayment history record |
+| `PREPAY_INVOICE_ID` | NUMBER |  | Prepayment invoice |
 | `PREPAY_LINE_NUM` | NUMBER |  | Prepayment invoice line * |
-| `INVOICE_ID` | NUMBER |  | Invoice * |
+| `INVOICE_ID` | NUMBER |  | Invoice |
 | `INVOICE_LINE_NUMBER` | NUMBER |  | Invoice line number * |
-| `ACCOUNTING_EVENT_ID` | NUMBER |  | Accounting event * |
-| `POSTED_FLAG` | VARCHAR2 |  | Posted flag * |
-| `TRANSACTION_TYPE` | VARCHAR2 |  | Transaction type * |
-| `ACCOUNTING_DATE` | DATE |  | Accounting date * |
+| `ACCOUNTING_EVENT_ID` | NUMBER |  | Accounting event |
+| `POSTED_FLAG` | VARCHAR2 |  | Posted flag |
+| `TRANSACTION_TYPE` | VARCHAR2 |  | Transaction type |
+| `ACCOUNTING_DATE` | DATE |  | Accounting date |
 | `ORG_ID` | NUMBER |  | Operating unit (org_id) * |
 
 **Related tables**
@@ -674,11 +674,11 @@ Prepayment application distributions
 |---|---|---|---|
 | `PREPAY_APP_DISTRIBUTION_ID` | NUMBER |  | Prepay application distribution |
 | `PREPAY_APP_DIST_ID` | NUMBER |  | Prepay application distribution |
-| `PREPAY_HISTORY_ID` | NUMBER |  | Prepayment history record * |
-| `INVOICE_DISTRIBUTION_ID` | NUMBER |  | Invoice distribution * |
-| `ACCOUNTING_EVENT_ID` | NUMBER |  | Accounting event * |
-| `AMOUNT` | NUMBER |  | Amount * |
-| `BASE_AMOUNT` | NUMBER |  | Amount (ledger currency) * |
+| `PREPAY_HISTORY_ID` | NUMBER |  | Prepayment history record |
+| `INVOICE_DISTRIBUTION_ID` | NUMBER |  | Invoice distribution |
+| `ACCOUNTING_EVENT_ID` | NUMBER |  | Accounting event |
+| `AMOUNT` | NUMBER |  | Amount |
+| `BASE_AMOUNT` | NUMBER |  | Amount (ledger currency) |
 
 **Related tables**
 
@@ -700,11 +700,11 @@ Payment history
 | `TRANSACTION_TYPE` | VARCHAR2 |  | Transaction type |
 | `ACCOUNTING_DATE` | DATE |  | Accounting date |
 | `POSTED_FLAG` | VARCHAR2 |  | Posted flag |
-| `PAYMENT_HISTORY_ID` | NUMBER |  | Payment history record * |
-| `ACCOUNTING_EVENT_ID` | NUMBER |  | Accounting event * |
-| `TRX_PMT_AMOUNT` | NUMBER |  | Transaction amount in payment currency * |
+| `PAYMENT_HISTORY_ID` | NUMBER |  | Payment history record |
+| `ACCOUNTING_EVENT_ID` | NUMBER |  | Accounting event |
+| `TRX_PMT_AMOUNT` | NUMBER |  | Transaction amount in payment currency |
 | `TRX_BASE_AMOUNT` | NUMBER |  | Transaction amount in ledger currency * |
-| `ORG_ID` | NUMBER |  | Operating unit (org_id) * |
+| `ORG_ID` | NUMBER |  | Operating unit (org_id) |
 
 **Related tables**
 
@@ -724,14 +724,14 @@ Invoice approval history
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `APPROVAL_HISTORY_ID` | NUMBER |  | Approval history record * |
-| `INVOICE_ID` | NUMBER |  | Invoice * |
+| `INVOICE_ID` | NUMBER |  | Invoice |
 | `ITERATION` | NUMBER |  | Approval round * |
-| `RESPONSE` | VARCHAR2 |  | Response * |
-| `APPROVER_ID` | NUMBER |  | Approver * |
+| `RESPONSE` | VARCHAR2 |  | Response |
+| `APPROVER_ID` | NUMBER |  | Approver |
 | `APPROVER_NAME` | VARCHAR2 |  | Approver name * |
 | `AMOUNT_APPROVED` | NUMBER |  | Approved invoice amount * |
 | `LINE_NUMBER` | NUMBER |  | Line no. * |
-| `HISTORY_TYPE` | VARCHAR2 |  | Type of history record * |
+| `HISTORY_TYPE` | VARCHAR2 |  | Type of history record |
 | `APPROVER_COMMENTS` | VARCHAR2 |  | Approver comments * |
 | `ORG_ID` | NUMBER |  | Operating unit (org_id) * |
 
@@ -784,17 +784,17 @@ Invoices selected for payment
 
 | Field | Type | Length | Description |
 |---|---|---|---|
-| `CHECKRUN_ID` | NUMBER |  | Payment batch * |
-| `CHECKRUN_NAME` | VARCHAR2 |  | Payment batch name * |
-| `INVOICE_ID` | NUMBER |  | Invoice * |
+| `CHECKRUN_ID` | NUMBER |  | Payment batch |
+| `CHECKRUN_NAME` | VARCHAR2 |  | Payment batch name |
+| `INVOICE_ID` | NUMBER |  | Invoice |
 | `INVOICE_NUM` | VARCHAR2 |  | Invoice number * |
-| `PAYMENT_NUM` | NUMBER |  | Installment number * |
+| `PAYMENT_NUM` | NUMBER |  | Installment number |
 | `VENDOR_ID` | NUMBER |  | Vendor * |
 | `VENDOR_SITE_ID` | NUMBER |  | Vendor site * |
-| `PAYMENT_AMOUNT` | NUMBER |  | Payment amount * |
+| `PAYMENT_AMOUNT` | NUMBER |  | Payment amount |
 | `DISCOUNT_AMOUNT` | NUMBER |  | Discount amount * |
 | `OK_TO_PAY_FLAG` | VARCHAR2 |  | Can it be paid? * |
-| `ORG_ID` | NUMBER |  | Operating unit (org_id) * |
+| `ORG_ID` | NUMBER |  | Operating unit (org_id) |
 
 **Related tables**
 
@@ -888,8 +888,8 @@ Payables system options
 |---|---|---|---|
 | `SET_OF_BOOKS_ID` | NUMBER |  | Set of books (11i) |
 | `ORG_ID` | NUMBER |  | Operating unit (org_id) |
-| `BASE_CURRENCY_CODE` | VARCHAR2 |  | Ledger currency * |
-| `WHEN_TO_ACCOUNT_PMT` | VARCHAR2 |  | When payments are accounted * |
+| `BASE_CURRENCY_CODE` | VARCHAR2 |  | Ledger currency |
+| `WHEN_TO_ACCOUNT_PMT` | VARCHAR2 |  | When payments are accounted |
 | `DEFAULT_EXCHANGE_RATE_TYPE` | VARCHAR2 |  | Default exchange rate type * |
 
 **Related tables**
@@ -917,8 +917,8 @@ Financials system options
 | `BUSINESS_GROUP_ID` | NUMBER |  | Business group * |
 | `VAT_REGISTRATION_NUM` | VARCHAR2 |  | VAT registration number * |
 | `VAT_COUNTRY_CODE` | VARCHAR2 |  | VAT country * |
-| `PURCH_ENCUMBRANCE_FLAG` | VARCHAR2 |  | Record encumbrances for purchase orders? * |
-| `REQ_ENCUMBRANCE_FLAG` | VARCHAR2 |  | Record encumbrances for requisitions? * |
+| `PURCH_ENCUMBRANCE_FLAG` | VARCHAR2 |  | Record encumbrances for purchase orders? |
+| `REQ_ENCUMBRANCE_FLAG` | VARCHAR2 |  | Record encumbrances for requisitions? |
 
 **Related tables**
 
@@ -1015,6 +1015,6 @@ Payables lookup codes
 | `DISPLAYED_FIELD` | VARCHAR2 |  | Displayed value |
 | `LOOKUP_CODE` | VARCHAR2 |  | Lookup code |
 | `LOOKUP_TYPE` | VARCHAR2 |  | Lookup type |
-| `DESCRIPTION` | VARCHAR2 |  | Description * |
+| `DESCRIPTION` | VARCHAR2 |  | Description |
 | `ENABLED_FLAG` | VARCHAR2 |  | Enabled flag * |
 | `INACTIVE_DATE` | DATE |  | Inactive date * |

@@ -229,7 +229,7 @@ Fatura muhasebe dağıtımları
 | `REFERENCE_2` | VARCHAR2 |  | Referans 2 (alt defter) |
 | `REVERSAL_FLAG` | VARCHAR2 |  | Ters kayıt mı? |
 | `VAT_CODE` | VARCHAR2 |  | Vergi kodu (11i) |
-| `ENCUMBERED_FLAG` | VARCHAR2 |  | Taahhüt edildi mi? * |
+| `ENCUMBERED_FLAG` | VARCHAR2 |  | Taahhüt edildi mi? |
 | `TAX_RECOVERABLE_FLAG` | VARCHAR2 |  | Vergi indirilebilir mi? * |
 | `CREATED_BY` | NUMBER |  | Oluşturan kullanıcı |
 | `CREATION_DATE` | DATE |  | Oluşturulma tarihi |
@@ -323,7 +323,7 @@ Fatura ile ödeme eşleşmesi
 | `JE_BATCH_ID` | NUMBER |  | Yevmiye toplu işi |
 | `PERIOD_NAME` | VARCHAR2 |  | Dönem adı |
 | `REVERSAL_FLAG` | VARCHAR2 |  | Ters kayıt mı? |
-| `POSTED_FLAG` | VARCHAR2 |  | Kaydedildi mi? * |
+| `POSTED_FLAG` | VARCHAR2 |  | Kaydedildi mi? |
 | `CREATED_BY` | NUMBER |  | Oluşturan kullanıcı |
 | `CREATION_DATE` | DATE |  | Oluşturulma tarihi |
 | `LAST_UPDATED_BY` | NUMBER |  | Son değiştiren kullanıcı |
@@ -418,8 +418,8 @@ Fatura engelleri (hold)
 | `HELD_BY` | NUMBER |  | Engeli koyan |
 | `HOLD_REASON` | VARCHAR2 |  | Engel nedeni |
 | `LINE_LOCATION_ID` | NUMBER |  | Teslimat planı satırı |
-| `RELEASE_REASON` | VARCHAR2 |  | Engelin kaldırılma nedeni * |
-| `STATUS_FLAG` | VARCHAR2 |  | Durum işareti * |
+| `RELEASE_REASON` | VARCHAR2 |  | Engelin kaldırılma nedeni |
+| `STATUS_FLAG` | VARCHAR2 |  | Durum işareti |
 | `CREATION_DATE` | DATE |  | Oluşturulma tarihi |
 | `LAST_UPDATE_DATE` | DATE |  | Son değişiklik tarihi |
 
@@ -441,7 +441,7 @@ Fatura engeli kodları
 |---|---|---|---|
 | `HOLD_LOOKUP_CODE` | VARCHAR2 |  | Engel kodu |
 | `POSTABLE_FLAG` | VARCHAR2 |  | Muhasebeleşebilir mi? |
-| `DESCRIPTION` | VARCHAR2 |  | Açıklama * |
+| `DESCRIPTION` | VARCHAR2 |  | Açıklama |
 | `HOLD_TYPE` | VARCHAR2 |  | Engel türü * |
 | `INACTIVE_DATE` | DATE |  | Pasif olma tarihi * |
 | `USER_RELEASEABLE_FLAG` | VARCHAR2 |  | Kullanıcı kaldırabilir mi? * |
@@ -584,10 +584,10 @@ Fatura aktarım başlıkları
 | `INVOICE_DATE` | DATE |  | Fatura tarihi |
 | `REQUEST_ID` | NUMBER |  | Eşzamanlı istek |
 | `VENDOR_ID` | NUMBER |  | Tedarikçi |
-| `DESCRIPTION` | VARCHAR2 |  | Açıklama * |
-| `INVOICE_AMOUNT` | NUMBER |  | Fatura tutarı * |
-| `INVOICE_CURRENCY_CODE` | VARCHAR2 |  | Fatura para birimi * |
-| `INVOICE_NUM` | VARCHAR2 |  | Fatura numarası * |
+| `DESCRIPTION` | VARCHAR2 |  | Açıklama |
+| `INVOICE_AMOUNT` | NUMBER |  | Fatura tutarı |
+| `INVOICE_CURRENCY_CODE` | VARCHAR2 |  | Fatura para birimi |
+| `INVOICE_NUM` | VARCHAR2 |  | Fatura numarası |
 | `CREATION_DATE` | DATE |  | Oluşturulma tarihi |
 
 **İlişkiler**
@@ -607,11 +607,11 @@ Fatura aktarım satırları
 |---|---|---|---|
 | `INVOICE_ID` | NUMBER |  | Fatura |
 | `INVOICE_LINE_ID` | NUMBER |  | Aktarım satırı kaydı (fatura) |
-| `AMOUNT` | NUMBER |  | Tutar * |
+| `AMOUNT` | NUMBER |  | Tutar |
 | `DIST_CODE_CONCATENATED` | VARCHAR2 |  | Yazılı dağıtım hesabı * |
-| `LINE_NUMBER` | NUMBER |  | Satır no * |
-| `LINE_TYPE_LOOKUP_CODE` | VARCHAR2 |  | Satır türü (ITEM, TAX, FREIGHT) * |
-| `ORG_ID` | NUMBER |  | Faaliyet birimi (org_id) * |
+| `LINE_NUMBER` | NUMBER |  | Satır no |
+| `LINE_TYPE_LOOKUP_CODE` | VARCHAR2 |  | Satır türü (ITEM, TAX, FREIGHT) |
+| `ORG_ID` | NUMBER |  | Faaliyet birimi (org_id) |
 | `TAX_CODE` | VARCHAR2 |  | Vergi kodu * |
 | `CREATION_DATE` | DATE |  | Oluşturulma tarihi |
 
@@ -646,15 +646,15 @@ Avans uygulama geçmişi
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
-| `PREPAY_HISTORY_ID` | NUMBER |  | Avans geçmişi kaydı * |
-| `PREPAY_INVOICE_ID` | NUMBER |  | Avans faturası * |
+| `PREPAY_HISTORY_ID` | NUMBER |  | Avans geçmişi kaydı |
+| `PREPAY_INVOICE_ID` | NUMBER |  | Avans faturası |
 | `PREPAY_LINE_NUM` | NUMBER |  | Avans faturası satırı * |
-| `INVOICE_ID` | NUMBER |  | Fatura * |
+| `INVOICE_ID` | NUMBER |  | Fatura |
 | `INVOICE_LINE_NUMBER` | NUMBER |  | Fatura satır numarası * |
-| `ACCOUNTING_EVENT_ID` | NUMBER |  | Muhasebe olayı * |
-| `POSTED_FLAG` | VARCHAR2 |  | Kaydedildi mi? * |
-| `TRANSACTION_TYPE` | VARCHAR2 |  | Hareket türü * |
-| `ACCOUNTING_DATE` | DATE |  | Muhasebe tarihi * |
+| `ACCOUNTING_EVENT_ID` | NUMBER |  | Muhasebe olayı |
+| `POSTED_FLAG` | VARCHAR2 |  | Kaydedildi mi? |
+| `TRANSACTION_TYPE` | VARCHAR2 |  | Hareket türü |
+| `ACCOUNTING_DATE` | DATE |  | Muhasebe tarihi |
 | `ORG_ID` | NUMBER |  | Faaliyet birimi (org_id) * |
 
 **İlişkiler**
@@ -674,11 +674,11 @@ Avans uygulama dağıtımları
 |---|---|---|---|
 | `PREPAY_APP_DISTRIBUTION_ID` | NUMBER |  | Avans uygulama dağıtımı |
 | `PREPAY_APP_DIST_ID` | NUMBER |  | Avans uygulama kaydı |
-| `PREPAY_HISTORY_ID` | NUMBER |  | Avans geçmişi kaydı * |
-| `INVOICE_DISTRIBUTION_ID` | NUMBER |  | Fatura dağıtımı * |
-| `ACCOUNTING_EVENT_ID` | NUMBER |  | Muhasebe olayı * |
-| `AMOUNT` | NUMBER |  | Tutar * |
-| `BASE_AMOUNT` | NUMBER |  | Tutar (şirket para birimi) * |
+| `PREPAY_HISTORY_ID` | NUMBER |  | Avans geçmişi kaydı |
+| `INVOICE_DISTRIBUTION_ID` | NUMBER |  | Fatura dağıtımı |
+| `ACCOUNTING_EVENT_ID` | NUMBER |  | Muhasebe olayı |
+| `AMOUNT` | NUMBER |  | Tutar |
+| `BASE_AMOUNT` | NUMBER |  | Tutar (şirket para birimi) |
 
 **İlişkiler**
 
@@ -700,11 +700,11 @@ Avans uygulama dağıtımları
 | `TRANSACTION_TYPE` | VARCHAR2 |  | Hareket türü |
 | `ACCOUNTING_DATE` | DATE |  | Muhasebe tarihi |
 | `POSTED_FLAG` | VARCHAR2 |  | Kaydedildi mi? |
-| `PAYMENT_HISTORY_ID` | NUMBER |  | Ödeme geçmişi kaydı * |
-| `ACCOUNTING_EVENT_ID` | NUMBER |  | Muhasebe olayı * |
-| `TRX_PMT_AMOUNT` | NUMBER |  | Hareketin ödeme tutarı * |
+| `PAYMENT_HISTORY_ID` | NUMBER |  | Ödeme geçmişi kaydı |
+| `ACCOUNTING_EVENT_ID` | NUMBER |  | Muhasebe olayı |
+| `TRX_PMT_AMOUNT` | NUMBER |  | Hareketin ödeme tutarı |
 | `TRX_BASE_AMOUNT` | NUMBER |  | Hareketin tutarı (defter para birimi) * |
-| `ORG_ID` | NUMBER |  | Faaliyet birimi (org_id) * |
+| `ORG_ID` | NUMBER |  | Faaliyet birimi (org_id) |
 
 **İlişkiler**
 
@@ -724,14 +724,14 @@ Fatura onay geçmişi
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `APPROVAL_HISTORY_ID` | NUMBER |  | Onay geçmişi kaydı * |
-| `INVOICE_ID` | NUMBER |  | Fatura * |
+| `INVOICE_ID` | NUMBER |  | Fatura |
 | `ITERATION` | NUMBER |  | Kaçıncı onay turu * |
-| `RESPONSE` | VARCHAR2 |  | Verilen yanıt * |
-| `APPROVER_ID` | NUMBER |  | Onaylayan * |
+| `RESPONSE` | VARCHAR2 |  | Verilen yanıt |
+| `APPROVER_ID` | NUMBER |  | Onaylayan |
 | `APPROVER_NAME` | VARCHAR2 |  | Onaylayanın adı * |
 | `AMOUNT_APPROVED` | NUMBER |  | Onaylanan fatura tutarı * |
 | `LINE_NUMBER` | NUMBER |  | Satır no * |
-| `HISTORY_TYPE` | VARCHAR2 |  | Geçmiş kaydı türü * |
+| `HISTORY_TYPE` | VARCHAR2 |  | Geçmiş kaydı türü |
 | `APPROVER_COMMENTS` | VARCHAR2 |  | Onaylayanın açıklaması * |
 | `ORG_ID` | NUMBER |  | Faaliyet birimi (org_id) * |
 
@@ -784,17 +784,17 @@ Toplu ödemeye seçilen faturalar
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
-| `CHECKRUN_ID` | NUMBER |  | Ödeme toplu işi * |
-| `CHECKRUN_NAME` | VARCHAR2 |  | Ödeme toplu işi adı * |
-| `INVOICE_ID` | NUMBER |  | Fatura * |
+| `CHECKRUN_ID` | NUMBER |  | Ödeme toplu işi |
+| `CHECKRUN_NAME` | VARCHAR2 |  | Ödeme toplu işi adı |
+| `INVOICE_ID` | NUMBER |  | Fatura |
 | `INVOICE_NUM` | VARCHAR2 |  | Fatura numarası * |
-| `PAYMENT_NUM` | NUMBER |  | Taksit numarası * |
+| `PAYMENT_NUM` | NUMBER |  | Taksit numarası |
 | `VENDOR_ID` | NUMBER |  | Tedarikçi * |
 | `VENDOR_SITE_ID` | NUMBER |  | Tedarikçi adresi * |
-| `PAYMENT_AMOUNT` | NUMBER |  | Ödeme tutarı * |
+| `PAYMENT_AMOUNT` | NUMBER |  | Ödeme tutarı |
 | `DISCOUNT_AMOUNT` | NUMBER |  | İndirim tutarı * |
 | `OK_TO_PAY_FLAG` | VARCHAR2 |  | Ödenebilir mi? * |
-| `ORG_ID` | NUMBER |  | Faaliyet birimi (org_id) * |
+| `ORG_ID` | NUMBER |  | Faaliyet birimi (org_id) |
 
 **İlişkiler**
 
@@ -888,8 +888,8 @@ Borçlar sistem ayarları
 |---|---|---|---|
 | `SET_OF_BOOKS_ID` | NUMBER |  | Defter kimliği (11i, SOB) |
 | `ORG_ID` | NUMBER |  | Faaliyet birimi (org_id) |
-| `BASE_CURRENCY_CODE` | VARCHAR2 |  | Defter para birimi * |
-| `WHEN_TO_ACCOUNT_PMT` | VARCHAR2 |  | Ödemenin muhasebeleşme anı * |
+| `BASE_CURRENCY_CODE` | VARCHAR2 |  | Defter para birimi |
+| `WHEN_TO_ACCOUNT_PMT` | VARCHAR2 |  | Ödemenin muhasebeleşme anı |
 | `DEFAULT_EXCHANGE_RATE_TYPE` | VARCHAR2 |  | Varsayılan kur türü * |
 
 **İlişkiler**
@@ -917,8 +917,8 @@ Finans sistem ayarları
 | `BUSINESS_GROUP_ID` | NUMBER |  | İş grubu * |
 | `VAT_REGISTRATION_NUM` | VARCHAR2 |  | Vergi kimlik numarası * |
 | `VAT_COUNTRY_CODE` | VARCHAR2 |  | KDV ülkesi * |
-| `PURCH_ENCUMBRANCE_FLAG` | VARCHAR2 |  | Siparişte taahhüt kaydı yapılsın mı? * |
-| `REQ_ENCUMBRANCE_FLAG` | VARCHAR2 |  | Talepte taahhüt kaydı yapılsın mı? * |
+| `PURCH_ENCUMBRANCE_FLAG` | VARCHAR2 |  | Siparişte taahhüt kaydı yapılsın mı? |
+| `REQ_ENCUMBRANCE_FLAG` | VARCHAR2 |  | Talepte taahhüt kaydı yapılsın mı? |
 
 **İlişkiler**
 
@@ -1015,6 +1015,6 @@ Borçlar kod listeleri
 | `DISPLAYED_FIELD` | VARCHAR2 |  | Görünen değer |
 | `LOOKUP_CODE` | VARCHAR2 |  | Kod |
 | `LOOKUP_TYPE` | VARCHAR2 |  | Kod listesi türü |
-| `DESCRIPTION` | VARCHAR2 |  | Açıklama * |
+| `DESCRIPTION` | VARCHAR2 |  | Açıklama |
 | `ENABLED_FLAG` | VARCHAR2 |  | Etkin işareti * |
 | `INACTIVE_DATE` | DATE |  | Pasif olma tarihi * |

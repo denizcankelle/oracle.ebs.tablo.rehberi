@@ -419,8 +419,8 @@ Customer profile classes
 |---|---|---|---|
 | `PROFILE_CLASS_ID` | NUMBER |  | Profile class |
 | `NAME` | VARCHAR2 |  | Name |
-| `DESCRIPTION` | VARCHAR2 |  | Description * |
-| `STATUS` | VARCHAR2 |  | Status (A active, I inactive) * |
+| `DESCRIPTION` | VARCHAR2 |  | Description |
+| `STATUS` | VARCHAR2 |  | Status (A active, I inactive) |
 | `CREDIT_CHECKING` | VARCHAR2 |  | Credit checking * |
 | `COLLECTOR_ID` | NUMBER |  | Collector * |
 | `STANDARD_TERMS` | NUMBER |  | Standard terms * |
@@ -486,14 +486,14 @@ Person profiles
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `PERSON_PROFILE_ID` | NUMBER |  | Person profile * |
-| `PARTY_ID` | NUMBER |  | Party * |
-| `PERSON_NAME` | VARCHAR2 |  | Full name of the person * |
+| `PARTY_ID` | NUMBER |  | Party |
+| `PERSON_NAME` | VARCHAR2 |  | Full name of the person |
 | `PERSON_FIRST_NAME` | VARCHAR2 |  | Person first name * |
 | `PERSON_LAST_NAME` | VARCHAR2 |  | Person last name * |
 | `MARITAL_STATUS` | VARCHAR2 |  | Marital status * |
 | `DATE_OF_BIRTH` | DATE |  | Date of birth * |
 | `EFFECTIVE_START_DATE` | DATE |  | Effective start date * |
-| `EFFECTIVE_END_DATE` | DATE |  | Effective end date * |
+| `EFFECTIVE_END_DATE` | DATE |  | Effective end date |
 
 **Related tables**
 

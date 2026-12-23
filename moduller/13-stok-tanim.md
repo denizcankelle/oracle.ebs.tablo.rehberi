@@ -58,7 +58,7 @@ Stok kartları (depo organizasyonu bazında)
 | `INVENTORY_ASSET_FLAG` | VARCHAR2 |  | Stok değeri izlenir mi? |
 | `PLANNER_CODE` | VARCHAR2 |  | Planlamacı kodu |
 | `SOURCE_ORGANIZATION_ID` | NUMBER |  | Kaynak organizasyon |
-| `EXPENSE_ACCOUNT` | NUMBER |  | Gider hesabı * |
+| `EXPENSE_ACCOUNT` | NUMBER |  | Gider hesabı |
 | `SEGMENT1` | VARCHAR2 |  | Stok kodu (kurulumda tek segmentse) |
 | `CREATED_BY` | NUMBER |  | Oluşturan kullanıcı |
 | `CREATION_DATE` | DATE |  | Oluşturulma tarihi |
@@ -197,8 +197,8 @@ Stok konumları (raf)
 | `PROJECT_ID` | NUMBER |  | Proje |
 | `STATUS_ID` | NUMBER |  | Durum kimliği |
 | `SEGMENT1` | VARCHAR2 |  | Birinci segment |
-| `SEGMENT2` | VARCHAR2 |  | İkinci segment * |
-| `SEGMENT3` | VARCHAR2 |  | Üçüncü segment * |
+| `SEGMENT2` | VARCHAR2 |  | İkinci segment |
+| `SEGMENT3` | VARCHAR2 |  | Üçüncü segment |
 
 **İlişkiler**
 
@@ -239,7 +239,7 @@ Kategoriler
 |---|---|---|---|
 | `CATEGORY_ID` | NUMBER |  | Kategori |
 | `STRUCTURE_ID` | NUMBER |  | Yapı |
-| `DISABLE_DATE` | DATE |  | Devre dışı kalma tarihi * |
+| `DISABLE_DATE` | DATE |  | Devre dışı kalma tarihi |
 | `ENABLED_FLAG` | VARCHAR2 |  | Etkin işareti * |
 | `SEGMENT1` | VARCHAR2 |  | Birinci segment |
 | `SEGMENT2` | VARCHAR2 |  | İkinci segment |
@@ -278,10 +278,10 @@ Kategori kümeleri
 |---|---|---|---|
 | `CATEGORY_SET_ID` | NUMBER |  | Kategori kümesi |
 | `STRUCTURE_ID` | NUMBER |  | Yapı |
-| `DEFAULT_CATEGORY_ID` | NUMBER |  | Varsayılan kategori * |
-| `VALIDATE_FLAG` | VARCHAR2 |  | Kategori listesi zorunlu mu? * |
+| `DEFAULT_CATEGORY_ID` | NUMBER |  | Varsayılan kategori |
+| `VALIDATE_FLAG` | VARCHAR2 |  | Kategori listesi zorunlu mu? |
 | `CONTROL_LEVEL` | NUMBER |  | Denetim düzeyi (1 ana, 2 organizasyon) * |
-| `MULT_ITEM_CAT_ASSIGN_FLAG` | VARCHAR2 |  | Stok birden çok kategoriye girebilir mi? * |
+| `MULT_ITEM_CAT_ASSIGN_FLAG` | VARCHAR2 |  | Stok birden çok kategoriye girebilir mi? |
 
 ## MTL_CATEGORY_SETS_TL
 
@@ -295,7 +295,7 @@ Kategori kümesi adları
 |---|---|---|---|
 | `CATEGORY_SET_ID` | NUMBER |  | Kategori kümesi |
 | `CATEGORY_SET_NAME` | VARCHAR2 |  | Kategori kümesi adı |
-| `DESCRIPTION` | VARCHAR2 |  | Açıklama * |
+| `DESCRIPTION` | VARCHAR2 |  | Açıklama |
 | `LANGUAGE` | VARCHAR2 |  | Dil * |
 
 **İlişkiler**
@@ -331,8 +331,8 @@ Stok durum kodları
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
-| `INVENTORY_ITEM_STATUS_CODE` | VARCHAR2 |  | Stok durumu * |
-| `INVENTORY_ITEM_STATUS_CODE_TL` | VARCHAR2 |  | Stok durumunun adı * |
+| `INVENTORY_ITEM_STATUS_CODE` | VARCHAR2 |  | Stok durumu |
+| `INVENTORY_ITEM_STATUS_CODE_TL` | VARCHAR2 |  | Stok durumunun adı |
 | `DESCRIPTION` | VARCHAR2 |  | Açıklama * |
 | `LANGUAGE` | VARCHAR2 |  | Dil * |
 
@@ -481,8 +481,8 @@ Müşteri stok kodunun kendi stokumuzla eşleşmesi
 | `UOM_CODE` | VARCHAR2 |  | Birim kodu |
 | `UNIT_OF_MEASURE` | VARCHAR2 |  | Ölçü birimi |
 | `LANGUAGE` | VARCHAR2 |  | Dil |
-| `BASE_UOM_FLAG` | VARCHAR2 |  | Sınıfın ana birimi mi? * |
-| `DESCRIPTION` | VARCHAR2 |  | Açıklama * |
+| `BASE_UOM_FLAG` | VARCHAR2 |  | Sınıfın ana birimi mi? |
+| `DESCRIPTION` | VARCHAR2 |  | Açıklama |
 | `CREATED_BY` | NUMBER |  | Oluşturan kullanıcı |
 | `CREATION_DATE` | DATE |  | Oluşturulma tarihi |
 
@@ -517,7 +517,7 @@ Birim sınıfları
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
-| `UOM_CLASS` | VARCHAR2 |  | Birim sınıfı * |
+| `UOM_CLASS` | VARCHAR2 |  | Birim sınıfı |
 | `UOM_CLASS_TL` | VARCHAR2 |  | Birim sınıfının adı * |
 | `DESCRIPTION` | VARCHAR2 |  | Açıklama * |
 | `DISABLE_DATE` | DATE |  | Devre dışı kalma tarihi * |
@@ -552,9 +552,9 @@ Stokun alt depo ayarları (en az, en çok)
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
-| `INVENTORY_ITEM_ID` | NUMBER |  | Stok kimliği * |
+| `INVENTORY_ITEM_ID` | NUMBER |  | Stok kimliği |
 | `ORGANIZATION_ID` | NUMBER |  | Organizasyon * |
-| `SECONDARY_INVENTORY` | VARCHAR2 |  | Alt depo (ayar) * |
+| `SECONDARY_INVENTORY` | VARCHAR2 |  | Alt depo (ayar) |
 | `MIN_MINMAX_QUANTITY` | NUMBER |  | En az stok miktarı * |
 | `MAX_MINMAX_QUANTITY` | NUMBER |  | En çok stok miktarı * |
 | `MINIMUM_ORDER_QUANTITY` | NUMBER |  | En az sipariş miktarı * |

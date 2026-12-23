@@ -237,7 +237,7 @@ Uygulama adları
 | `APPLICATION_ID` | NUMBER |  | Uygulama kimliği |
 | `APPLICATION_NAME` | VARCHAR2 |  | Uygulama adı |
 | `LANGUAGE` | VARCHAR2 |  | Dil |
-| `DESCRIPTION` | VARCHAR2 |  | Açıklama * |
+| `DESCRIPTION` | VARCHAR2 |  | Açıklama |
 | `CREATION_DATE` | DATE |  | Oluşturulma tarihi |
 
 **İlişkiler**
@@ -395,10 +395,10 @@ Eşzamanlı işlem yöneticileri
 | `CONCURRENT_QUEUE_ID` | NUMBER |  | İşlem yöneticisi |
 | `APPLICATION_ID` | NUMBER |  | Uygulama kimliği |
 | `CONCURRENT_QUEUE_NAME` | VARCHAR2 |  | İşlem yöneticisi adı |
-| `MAX_PROCESSES` | NUMBER |  | En çok süreç sayısı * |
-| `RUNNING_PROCESSES` | NUMBER |  | Çalışan süreç sayısı * |
+| `MAX_PROCESSES` | NUMBER |  | En çok süreç sayısı |
+| `RUNNING_PROCESSES` | NUMBER |  | Çalışan süreç sayısı |
 | `ENABLED_FLAG` | VARCHAR2 |  | Etkin işareti * |
-| `CONTROL_CODE` | VARCHAR2 |  | Denetim kodu * |
+| `CONTROL_CODE` | VARCHAR2 |  | Denetim kodu |
 | `NODE_NAME` | VARCHAR2 |  | Sunucu adı * |
 
 **İlişkiler**
@@ -546,7 +546,7 @@ Profil seçeneği adları
 | `PROFILE_OPTION_NAME` | VARCHAR2 |  | Profil seçeneğinin sistem adı |
 | `USER_PROFILE_OPTION_NAME` | VARCHAR2 |  | Profil seçeneği adı |
 | `LANGUAGE` | VARCHAR2 |  | Dil |
-| `DESCRIPTION` | VARCHAR2 |  | Açıklama * |
+| `DESCRIPTION` | VARCHAR2 |  | Açıklama |
 
 ## FND_PROFILE_OPTION_VALUES
 
@@ -609,7 +609,7 @@ Kod listesi türleri
 |---|---|---|---|
 | `APPLICATION_ID` | NUMBER |  | Uygulama kimliği |
 | `LOOKUP_TYPE` | VARCHAR2 |  | Kod listesi türü |
-| `VIEW_APPLICATION_ID` | NUMBER |  | Listenin uygulaması * |
+| `VIEW_APPLICATION_ID` | NUMBER |  | Listenin uygulaması |
 
 **İlişkiler**
 
@@ -775,7 +775,7 @@ Anahtar esnek alan yapıları
 | `APPLICATION_ID` | NUMBER |  | Uygulama kimliği |
 | `CONCATENATED_SEGMENT_DELIMITER` | VARCHAR2 |  | Segment ayırıcısı |
 | `ID_FLEX_CODE` | VARCHAR2 |  | Anahtar esnek alan kodu |
-| `ID_FLEX_STRUCTURE_CODE` | VARCHAR2 |  | Esnek alan yapısı kodu * |
+| `ID_FLEX_STRUCTURE_CODE` | VARCHAR2 |  | Esnek alan yapısı kodu |
 
 **İlişkiler**
 
@@ -845,7 +845,7 @@ Açıklayıcı esnek alanlar
 | `APPLICATION_TABLE_NAME` | VARCHAR2 |  | Uygulama tablosu |
 | `CONTEXT_COLUMN_NAME` | VARCHAR2 |  | Bağlam sütunu |
 | `DESCRIPTIVE_FLEXFIELD_NAME` | VARCHAR2 |  | Açıklayıcı esnek alan adı |
-| `CONTEXT_REQUIRED_FLAG` | VARCHAR2 |  | Bağlam zorunlu mu? * |
+| `CONTEXT_REQUIRED_FLAG` | VARCHAR2 |  | Bağlam zorunlu mu? |
 | `PROTECTED_FLAG` | VARCHAR2 |  | Korumalı mı? * |
 
 **İlişkiler**
@@ -869,9 +869,9 @@ Açıklayıcı esnek alan segmentleri
 | `APPLICATION_ID` | NUMBER |  | Uygulama kimliği |
 | `DESCRIPTIVE_FLEX_CONTEXT_CODE` | VARCHAR2 |  | Esnek alan bağlamı |
 | `FLEX_VALUE_SET_ID` | NUMBER |  | Değer kümesi |
-| `COLUMN_SEQ_NUM` | NUMBER |  | Sütun sırası * |
-| `REQUIRED_FLAG` | VARCHAR2 |  | Zorunlu mu? * |
-| `SRW_PARAM` | VARCHAR2 |  | Rapor parametresi adı * |
+| `COLUMN_SEQ_NUM` | NUMBER |  | Sütun sırası |
+| `REQUIRED_FLAG` | VARCHAR2 |  | Zorunlu mu? |
+| `SRW_PARAM` | VARCHAR2 |  | Rapor parametresi adı |
 
 **İlişkiler**
 
@@ -911,7 +911,7 @@ Menüler
 |---|---|---|---|
 | `MENU_ID` | NUMBER |  | Menü |
 | `MENU_NAME` | VARCHAR2 |  | Menü adı |
-| `TYPE` | VARCHAR2 |  | Tür * |
+| `TYPE` | VARCHAR2 |  | Tür |
 
 ## FND_MENU_ENTRIES
 
@@ -924,8 +924,8 @@ Menü öğeleri
 | `MENU_ID` | NUMBER |  | Menü |
 | `FUNCTION_ID` | NUMBER |  | İşlev |
 | `SUB_MENU_ID` | NUMBER |  | Alt menü |
-| `ENTRY_SEQUENCE` | NUMBER |  | Menü sırası * |
-| `GRANT_FLAG` | VARCHAR2 |  | Yetki verilsin mi? * |
+| `ENTRY_SEQUENCE` | NUMBER |  | Menü sırası |
+| `GRANT_FLAG` | VARCHAR2 |  | Yetki verilsin mi? |
 
 **İlişkiler**
 
@@ -949,7 +949,7 @@ Form işlevleri
 | `FUNCTION_ID` | NUMBER |  | İşlev |
 | `FUNCTION_NAME` | VARCHAR2 |  | İşlev adı |
 | `FORM_ID` | NUMBER |  | Form |
-| `TYPE` | VARCHAR2 |  | Tür * |
+| `TYPE` | VARCHAR2 |  | Tür |
 | `CREATED_BY` | NUMBER |  | Oluşturan kullanıcı |
 | `CREATION_DATE` | DATE |  | Oluşturulma tarihi |
 | `LAST_UPDATED_BY` | NUMBER |  | Son değiştiren kullanıcı |
@@ -1125,8 +1125,8 @@ Oturum açma kayıtları
 | `END_TIME` | DATE |  | Bitiş saati |
 | `LOGIN_ID` | NUMBER |  | Oturum açma kaydı |
 | `LOGIN_TYPE` | VARCHAR2 |  | Oturum türü |
-| `PID` | VARCHAR2 |  | Süreç numarası (Oracle) * |
-| `SPID` | VARCHAR2 |  | Sunucudaki süreç numarası * |
+| `PID` | VARCHAR2 |  | Süreç numarası (Oracle) |
+| `SPID` | VARCHAR2 |  | Sunucudaki süreç numarası |
 
 **İlişkiler**
 
@@ -1142,8 +1142,8 @@ Sistem günlüğü mesajları
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
-| `LOG_SEQUENCE` | NUMBER |  | Günlük sırası * |
-| `TIMESTAMP` | DATE |  | Zaman * |
+| `LOG_SEQUENCE` | NUMBER |  | Günlük sırası |
+| `TIMESTAMP` | DATE |  | Zaman |
 | `MODULE` | VARCHAR2 |  | Program modülü * |
 | `LOG_LEVEL` | NUMBER |  | Günlük düzeyi * |
 | `MESSAGE_TEXT` | VARCHAR2 |  | Mesaj metni * |
@@ -1253,11 +1253,11 @@ Sunucular
 | `SERVER_ADDRESS` | VARCHAR2 |  | Sunucu adresi |
 | `WEBHOST` | VARCHAR2 |  | Web sunucusunun adı |
 | `NODE_ID` | NUMBER |  | Sunucu kimliği * |
-| `SUPPORT_CP` | VARCHAR2 |  | Eşzamanlı işlem sunucusu mu? * |
-| `SUPPORT_WEB` | VARCHAR2 |  | Web sunucusu mu? * |
-| `SUPPORT_ADMIN` | VARCHAR2 |  | Yönetim sunucusu mu? * |
-| `SUPPORT_DB` | VARCHAR2 |  | Veritabanı sunucusu mu? * |
-| `STATUS` | VARCHAR2 |  | Durum * |
+| `SUPPORT_CP` | VARCHAR2 |  | Eşzamanlı işlem sunucusu mu? |
+| `SUPPORT_WEB` | VARCHAR2 |  | Web sunucusu mu? |
+| `SUPPORT_ADMIN` | VARCHAR2 |  | Yönetim sunucusu mu? |
+| `SUPPORT_DB` | VARCHAR2 |  | Veritabanı sunucusu mu? |
+| `STATUS` | VARCHAR2 |  | Durum |
 
 ## XDO_TEMPLATES_B
 
@@ -1269,11 +1269,11 @@ BI Publisher şablonları
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
-| `APPLICATION_SHORT_NAME` | VARCHAR2 |  | Uygulama kısa adı * |
-| `DATA_SOURCE_CODE` | VARCHAR2 |  | Veri tanımı kodu * |
-| `TEMPLATE_CODE` | VARCHAR2 |  | Şablon kodu * |
-| `TEMPLATE_ID` | NUMBER |  | Şablon * |
-| `TEMPLATE_TYPE_CODE` | VARCHAR2 |  | Şablon türü * |
+| `APPLICATION_SHORT_NAME` | VARCHAR2 |  | Uygulama kısa adı |
+| `DATA_SOURCE_CODE` | VARCHAR2 |  | Veri tanımı kodu |
+| `TEMPLATE_CODE` | VARCHAR2 |  | Şablon kodu |
+| `TEMPLATE_ID` | NUMBER |  | Şablon |
+| `TEMPLATE_TYPE_CODE` | VARCHAR2 |  | Şablon türü |
 | `CREATED_BY` | NUMBER |  | Oluşturan kullanıcı |
 | `CREATION_DATE` | DATE |  | Oluşturulma tarihi |
 | `LAST_UPDATE_DATE` | DATE |  | Son değişiklik tarihi |
@@ -1399,7 +1399,7 @@ Uygulanan yamalar
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `BUG_ID` | NUMBER |  | Yama kaydı |
-| `BUG_NUMBER` | VARCHAR2 |  | Yama (bug) numarası * |
+| `BUG_NUMBER` | VARCHAR2 |  | Yama (bug) numarası |
 | `APPLICATION_SHORT_NAME` | VARCHAR2 |  | Uygulama kısa adı * |
 | `LANGUAGE` | VARCHAR2 |  | Dil * |
 | `CREATION_DATE` | DATE |  | Oluşturulma tarihi |

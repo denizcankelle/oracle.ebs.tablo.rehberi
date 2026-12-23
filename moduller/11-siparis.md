@@ -392,19 +392,19 @@ Sipariş aktarım başlıkları (OM)
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
-| `ORDER_SOURCE_ID` | NUMBER |  | Sipariş kaynağı * |
-| `ORIG_SYS_DOCUMENT_REF` | VARCHAR2 |  | Kaynak sistemdeki belge * |
-| `ORG_ID` | NUMBER |  | Faaliyet birimi (org_id) * |
-| `ORDER_TYPE_ID` | NUMBER |  | Sipariş türü kimliği * |
-| `ORDERED_DATE` | DATE |  | Sipariş tarihi * |
-| `SOLD_TO_ORG_ID` | NUMBER |  | Satılan müşteri hesabı * |
+| `ORDER_SOURCE_ID` | NUMBER |  | Sipariş kaynağı |
+| `ORIG_SYS_DOCUMENT_REF` | VARCHAR2 |  | Kaynak sistemdeki belge |
+| `ORG_ID` | NUMBER |  | Faaliyet birimi (org_id) |
+| `ORDER_TYPE_ID` | NUMBER |  | Sipariş türü kimliği |
+| `ORDERED_DATE` | DATE |  | Sipariş tarihi |
+| `SOLD_TO_ORG_ID` | NUMBER |  | Satılan müşteri hesabı |
 | `SHIP_TO_ORG_ID` | NUMBER |  | Teslimat adresi (müşteri) * |
 | `INVOICE_TO_ORG_ID` | NUMBER |  | Fatura adresi (müşteri) * |
 | `CUSTOMER_PO_NUMBER` | VARCHAR2 |  | Müşterinin sipariş numarası (aktarım) * |
 | `PRICE_LIST_ID` | NUMBER |  | Fiyat listesi (sipariş) * |
 | `TRANSACTIONAL_CURR_CODE` | VARCHAR2 |  | İşlem para birimi * |
-| `BOOKED_FLAG` | VARCHAR2 |  | Kesinleşti mi (booked)? * |
-| `OPERATION_CODE` | VARCHAR2 |  | Operasyon kodu * |
+| `BOOKED_FLAG` | VARCHAR2 |  | Kesinleşti mi (booked)? |
+| `OPERATION_CODE` | VARCHAR2 |  | Operasyon kodu |
 | `ERROR_FLAG` | VARCHAR2 |  | Hatalı mı? * |
 | `REQUEST_ID` | NUMBER |  | Eşzamanlı istek * |
 
@@ -431,11 +431,11 @@ Sipariş aktarım satırları (OM)
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
-| `ORDER_SOURCE_ID` | NUMBER |  | Sipariş kaynağı * |
-| `ORIG_SYS_DOCUMENT_REF` | VARCHAR2 |  | Kaynak sistemdeki belge * |
-| `ORIG_SYS_LINE_REF` | VARCHAR2 |  | Kaynak sistemdeki satır * |
-| `INVENTORY_ITEM_ID` | NUMBER |  | Stok kimliği * |
-| `ORDERED_QUANTITY` | NUMBER |  | Sipariş miktarı * |
+| `ORDER_SOURCE_ID` | NUMBER |  | Sipariş kaynağı |
+| `ORIG_SYS_DOCUMENT_REF` | VARCHAR2 |  | Kaynak sistemdeki belge |
+| `ORIG_SYS_LINE_REF` | VARCHAR2 |  | Kaynak sistemdeki satır |
+| `INVENTORY_ITEM_ID` | NUMBER |  | Stok kimliği |
+| `ORDERED_QUANTITY` | NUMBER |  | Sipariş miktarı |
 | `ORDER_QUANTITY_UOM` | VARCHAR2 |  | Sipariş birimi * |
 | `UNIT_LIST_PRICE` | NUMBER |  | Birim liste fiyatı * |
 | `UNIT_SELLING_PRICE` | NUMBER |  | Birim satış fiyatı * |
@@ -443,9 +443,9 @@ Sipariş aktarım satırları (OM)
 | `SCHEDULE_SHIP_DATE` | DATE |  | Planlanan sevk tarihi * |
 | `REQUEST_DATE` | DATE |  | İstek tarihi * |
 | `SHIP_FROM_ORG_ID` | NUMBER |  | Çıkış organizasyonu * |
-| `OPERATION_CODE` | VARCHAR2 |  | Operasyon kodu * |
+| `OPERATION_CODE` | VARCHAR2 |  | Operasyon kodu |
 | `ERROR_FLAG` | VARCHAR2 |  | Hatalı mı? * |
-| `ORG_ID` | NUMBER |  | Faaliyet birimi (org_id) * |
+| `ORG_ID` | NUMBER |  | Faaliyet birimi (org_id) |
 
 **İlişkiler**
 
@@ -487,8 +487,8 @@ Sipariş kod listeleri
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
-| `LOOKUP_CODE` | VARCHAR2 |  | Kod * |
-| `LOOKUP_TYPE` | VARCHAR2 |  | Kod listesi türü * |
+| `LOOKUP_CODE` | VARCHAR2 |  | Kod |
+| `LOOKUP_TYPE` | VARCHAR2 |  | Kod listesi türü |
 | `MEANING` | VARCHAR2 |  | Anlamı * |
 | `DESCRIPTION` | VARCHAR2 |  | Açıklama * |
 | `ENABLED_FLAG` | VARCHAR2 |  | Etkin işareti * |
@@ -537,16 +537,16 @@ Kaynak kişiler (CRM)
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
-| `RESOURCE_ID` | NUMBER |  | Kaynak kişi (CRM) * |
+| `RESOURCE_ID` | NUMBER |  | Kaynak kişi (CRM) |
 | `SOURCE_NAME` | VARCHAR2 |  | Kaynak kişinin adı * |
-| `CATEGORY` | VARCHAR2 |  | Kişi türü (EMPLOYEE, PARTNER gibi) * |
-| `RESOURCE_NUMBER` | VARCHAR2 |  | Kaynak kişi numarası * |
+| `CATEGORY` | VARCHAR2 |  | Kişi türü (EMPLOYEE, PARTNER gibi) |
+| `RESOURCE_NUMBER` | VARCHAR2 |  | Kaynak kişi numarası |
 | `SOURCE_ID` | NUMBER |  | Kaynak kayıt * |
 | `SOURCE_EMAIL` | VARCHAR2 |  | E-posta (kaynak kişi) * |
 | `USER_ID` | NUMBER |  | Kullanıcı kimliği * |
 | `USER_NAME` | VARCHAR2 |  | Kullanıcı adı * |
 | `START_DATE_ACTIVE` | DATE |  | Etkinliğin başlangıç tarihi * |
-| `END_DATE_ACTIVE` | DATE |  | Etkinliğin bitiş tarihi * |
+| `END_DATE_ACTIVE` | DATE |  | Etkinliğin bitiş tarihi |
 
 **İlişkiler**
 
@@ -565,14 +565,14 @@ Fiyat listeleri ve kampanyalar
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LIST_HEADER_ID` | NUMBER |  | Fiyat listesi |
-| `LIST_TYPE_CODE` | VARCHAR2 |  | Liste türü (PRL fiyat listesi, DLT indirim, PRO promosyon) * |
-| `CURRENCY_CODE` | VARCHAR2 |  | Para birimi * |
-| `START_DATE_ACTIVE` | DATE |  | Etkinliğin başlangıç tarihi * |
-| `END_DATE_ACTIVE` | DATE |  | Etkinliğin bitiş tarihi * |
-| `ACTIVE_FLAG` | VARCHAR2 |  | Etkin mi? * |
+| `LIST_TYPE_CODE` | VARCHAR2 |  | Liste türü (PRL fiyat listesi, DLT indirim, PRO promosyon) |
+| `CURRENCY_CODE` | VARCHAR2 |  | Para birimi |
+| `START_DATE_ACTIVE` | DATE |  | Etkinliğin başlangıç tarihi |
+| `END_DATE_ACTIVE` | DATE |  | Etkinliğin bitiş tarihi |
+| `ACTIVE_FLAG` | VARCHAR2 |  | Etkin mi? |
 | `AUTOMATIC_FLAG` | VARCHAR2 |  | Kendiliğinden uygulansın mı? * |
-| `ORIG_ORG_ID` | NUMBER |  | Kaydı oluşturan faaliyet birimi * |
-| `ROUNDING_FACTOR` | NUMBER |  | Yuvarlama basamağı * |
+| `ORIG_ORG_ID` | NUMBER |  | Kaydı oluşturan faaliyet birimi |
+| `ROUNDING_FACTOR` | NUMBER |  | Yuvarlama basamağı |
 
 **İlişkiler**
 
@@ -616,11 +616,11 @@ Fiyat listesi satırları
 | `OPERAND` | NUMBER |  | İndirim veya fiyat değeri |
 | `LIST_HEADER_ID` | NUMBER |  | Fiyat listesi |
 | `LIST_LINE_NO` | VARCHAR2 |  | Fiyat satırı numarası |
-| `START_DATE_ACTIVE` | DATE |  | Etkinliğin başlangıç tarihi * |
-| `END_DATE_ACTIVE` | DATE |  | Etkinliğin bitiş tarihi * |
-| `ARITHMETIC_OPERATOR` | VARCHAR2 |  | İşlem türü (yüzde, tutar) * |
+| `START_DATE_ACTIVE` | DATE |  | Etkinliğin başlangıç tarihi |
+| `END_DATE_ACTIVE` | DATE |  | Etkinliğin bitiş tarihi |
+| `ARITHMETIC_OPERATOR` | VARCHAR2 |  | İşlem türü (yüzde, tutar) |
 | `LIST_PRICE` | NUMBER |  | Listedeki fiyat * |
-| `MODIFIER_LEVEL_CODE` | VARCHAR2 |  | Uygulama düzeyi (sipariş, satır) * |
+| `MODIFIER_LEVEL_CODE` | VARCHAR2 |  | Uygulama düzeyi (sipariş, satır) |
 | `AUTOMATIC_FLAG` | VARCHAR2 |  | Kendiliğinden uygulansın mı? * |
 
 **İlişkiler**
@@ -657,17 +657,17 @@ Fiyat listesinin geçerlilik koşulları
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
-| `QUALIFIER_ID` | NUMBER |  | Koşul kaydı * |
-| `LIST_HEADER_ID` | NUMBER |  | Fiyat listesi * |
-| `LIST_LINE_ID` | NUMBER |  | Fiyat listesi satırı * |
-| `QUALIFIER_CONTEXT` | VARCHAR2 |  | Koşul bağlamı * |
-| `QUALIFIER_ATTRIBUTE` | VARCHAR2 |  | Koşul niteliği * |
-| `QUALIFIER_ATTR_VALUE` | VARCHAR2 |  | Koşul değeri * |
+| `QUALIFIER_ID` | NUMBER |  | Koşul kaydı |
+| `LIST_HEADER_ID` | NUMBER |  | Fiyat listesi |
+| `LIST_LINE_ID` | NUMBER |  | Fiyat listesi satırı |
+| `QUALIFIER_CONTEXT` | VARCHAR2 |  | Koşul bağlamı |
+| `QUALIFIER_ATTRIBUTE` | VARCHAR2 |  | Koşul niteliği |
+| `QUALIFIER_ATTR_VALUE` | VARCHAR2 |  | Koşul değeri |
 | `COMPARISON_OPERATOR_CODE` | VARCHAR2 |  | Karşılaştırma işleci * |
-| `QUALIFIER_GROUPING_NO` | NUMBER |  | Koşul grubu * |
+| `QUALIFIER_GROUPING_NO` | NUMBER |  | Koşul grubu |
 | `EXCLUDER_FLAG` | VARCHAR2 |  | Hariç tutan koşul mu? * |
-| `START_DATE_ACTIVE` | DATE |  | Etkinliğin başlangıç tarihi * |
-| `END_DATE_ACTIVE` | DATE |  | Etkinliğin bitiş tarihi * |
+| `START_DATE_ACTIVE` | DATE |  | Etkinliğin başlangıç tarihi |
+| `END_DATE_ACTIVE` | DATE |  | Etkinliğin bitiş tarihi |
 
 **İlişkiler**
 

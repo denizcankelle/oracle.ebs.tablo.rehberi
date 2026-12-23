@@ -309,7 +309,7 @@ Hareketin gerçek maliyet ayrıntısı
 | `ACTUAL_COST` | NUMBER |  | Gerçek maliyet |
 | `COST_ELEMENT_ID` | NUMBER |  | Maliyet unsuru kimliği |
 | `TRANSACTION_ID` | NUMBER |  | Hareket kimliği |
-| `ORGANIZATION_ID` | NUMBER |  | Organizasyon * |
+| `ORGANIZATION_ID` | NUMBER |  | Organizasyon |
 | `LAYER_ID` | NUMBER |  | Ortalama maliyet katmanı * |
 | `LEVEL_TYPE` | VARCHAR2 |  | Düzey türü * |
 | `TRANSACTION_ACTION_ID` | NUMBER |  | Hareket işlemi türü (1 çıkış, 2 alt depo transferi, 3 organizasyon transferi, 21 yola çıkış, 27 giriş) * |

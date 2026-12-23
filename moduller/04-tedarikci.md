@@ -184,12 +184,12 @@ Tedarikçi ilgili kişileri
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
-| `VENDOR_CONTACT_ID` | NUMBER |  | Tedarikçi ilgili kişisi * |
+| `VENDOR_CONTACT_ID` | NUMBER |  | Tedarikçi ilgili kişisi |
 | `PER_PARTY_ID` | NUMBER |  | İlgili kişinin taraf kimliği |
 | `RELATIONSHIP_ID` | NUMBER |  | İlişki |
-| `VENDOR_SITE_ID` | NUMBER |  | Tedarikçi adresi * |
-| `ORG_PARTY_SITE_ID` | NUMBER |  | Tedarikçinin taraf adresi * |
-| `INACTIVE_DATE` | DATE |  | Pasif olma tarihi * |
+| `VENDOR_SITE_ID` | NUMBER |  | Tedarikçi adresi |
+| `ORG_PARTY_SITE_ID` | NUMBER |  | Tedarikçinin taraf adresi |
+| `INACTIVE_DATE` | DATE |  | Pasif olma tarihi |
 
 **İlişkiler**
 
@@ -443,15 +443,15 @@ Oluşturulan ödemeler (Payments modülü)
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
-| `PAYMENT_ID` | NUMBER |  | Ödeme kaydı * |
+| `PAYMENT_ID` | NUMBER |  | Ödeme kaydı |
 | `PAYMENT_DATE` | DATE |  | Ödemenin tarihi |
 | `PAYMENT_INSTRUCTION_ID` | NUMBER |  | Ödeme talimatı |
-| `PAYMENT_SERVICE_REQUEST_ID` | NUMBER |  | Ödeme işlem isteği * |
-| `PAYMENT_STATUS` | VARCHAR2 |  | Ödeme durumu * |
-| `PAYMENT_AMOUNT` | NUMBER |  | Ödeme tutarı * |
-| `PAYMENT_CURRENCY_CODE` | VARCHAR2 |  | Ödeme para birimi * |
+| `PAYMENT_SERVICE_REQUEST_ID` | NUMBER |  | Ödeme işlem isteği |
+| `PAYMENT_STATUS` | VARCHAR2 |  | Ödeme durumu |
+| `PAYMENT_AMOUNT` | NUMBER |  | Ödeme tutarı |
+| `PAYMENT_CURRENCY_CODE` | VARCHAR2 |  | Ödeme para birimi |
 | `PAPER_DOCUMENT_NUMBER` | VARCHAR2 |  | Basılan çek numarası * |
-| `PAYMENT_REFERENCE_NUMBER` | VARCHAR2 |  | Ödeme referans numarası * |
+| `PAYMENT_REFERENCE_NUMBER` | VARCHAR2 |  | Ödeme referans numarası |
 | `PAYEE_PARTY_NAME` | VARCHAR2 |  | Ödeme alıcısının adı * |
 
 **İlişkiler**
@@ -503,6 +503,6 @@ Oluşturulan ödemeler (Payments modülü)
 | `PAYMENT_SERVICE_REQUEST_ID` | NUMBER |  | Ödeme işlem isteği |
 | `PAYMENT_SERVICE_REQUEST_STATUS` | VARCHAR2 |  | Ödeme işlem isteğinin durumu |
 | `CALL_APP_PAY_SERVICE_REQ_CODE` | VARCHAR2 |  | Ödeme işlem isteği adı |
-| `CALLING_APP_ID` | NUMBER |  | İsteği yapan uygulama * |
-| `PROCESS_TYPE` | VARCHAR2 |  | Süreç türü * |
-| `INTERNAL_BANK_ACCOUNT_ID` | NUMBER |  | Şirketin banka hesabı * |
+| `CALLING_APP_ID` | NUMBER |  | İsteği yapan uygulama |
+| `PROCESS_TYPE` | VARCHAR2 |  | Süreç türü |
+| `INTERNAL_BANK_ACCOUNT_ID` | NUMBER |  | Şirketin banka hesabı |

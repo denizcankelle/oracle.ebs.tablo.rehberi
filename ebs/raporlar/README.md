@@ -22,6 +22,10 @@
 | [Kullanıcı sorumlulukları](16-kullanici-yetkileri.sql) | Etkin kullanıcılar ve geçerli sorumlulukları |
 | [Hatalı ve uyarılı istekler](17-hatali-istekler.sql) | Son günlerde hata, uyarı veya sonlandırma ile biten programlar |
 | [Muhasebe dönemlerinin durumu](18-donem-durumu.sql) | Modüllerde hangi dönemlerin açık olduğu |
+| [Ürün kârlılığı](19-urun-karliligi.sql) | Ürün bazında net satış, maliyet, kâr ve kâr yüzdesi |
+| [Stok devir hızı](20-stok-devir-hizi.sql) | Dönem çıkışının ortalama stoka oranı ve stokta kalma günü |
+| [Satınalma performansı](21-satinalma-performansi.sql) | Satıcı bazında zamanında teslim, gecikme ve karşılama oranı |
+| [KDV kontrolü](22-kdv-kontrolu.sql) | Kayıtlı KDV ile orandan hesaplanan KDV arasındaki farklar |
 
 ## Çalıştırmadan önce
 

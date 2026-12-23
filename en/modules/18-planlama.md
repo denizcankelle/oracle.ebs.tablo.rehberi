@@ -49,7 +49,7 @@ Sourcing rule assignments
 | `ASSIGNMENT_SET_ID` | NUMBER |  | Assignment set |
 | `INVENTORY_ITEM_ID` | NUMBER |  | Inventory item ID |
 | `ASSIGNMENT_ID` | NUMBER |  | Assignment * |
-| `ASSIGNMENT_TYPE` | VARCHAR2 |  | Assignment type * |
+| `ASSIGNMENT_TYPE` | VARCHAR2 |  | Assignment type |
 | `SOURCING_RULE_TYPE` | VARCHAR2 |  | Sourcing rule type * |
 | `CATEGORY_ID` | NUMBER |  | Category * |
 | `CATEGORY_SET_ID` | NUMBER |  | Category set * |
@@ -90,8 +90,8 @@ Receiving organization of a sourcing rule
 | `SR_RECEIPT_ID` | NUMBER |  | Receiving organization record |
 | `SOURCING_RULE_ID` | NUMBER |  | Sourcing rule |
 | `RECEIPT_ORGANIZATION_ID` | NUMBER |  | Receiving organization |
-| `EFFECTIVE_DATE` | DATE |  | Effective date * |
-| `DISABLE_DATE` | DATE |  | Disable date * |
+| `EFFECTIVE_DATE` | DATE |  | Effective date |
+| `DISABLE_DATE` | DATE |  | Disable date |
 
 **Related tables**
 
@@ -111,12 +111,12 @@ Source of a sourcing rule
 | `SR_RECEIPT_ID` | NUMBER |  | Receiving organization record |
 | `SOURCE_ORGANIZATION_ID` | NUMBER |  | Source organization |
 | `SR_SOURCE_ID` | NUMBER |  | Sourcing rule source * |
-| `SOURCE_TYPE` | VARCHAR2 |  | Source type * |
-| `VENDOR_ID` | NUMBER |  | Vendor * |
+| `SOURCE_TYPE` | VARCHAR2 |  | Source type |
+| `VENDOR_ID` | NUMBER |  | Vendor |
 | `VENDOR_SITE_ID` | NUMBER |  | Vendor site * |
-| `ALLOCATION_PERCENT` | NUMBER |  | Allocation percentage * |
-| `RANK` | NUMBER |  | Rank * |
-| `SHIP_METHOD` | VARCHAR2 |  | Ship method * |
+| `ALLOCATION_PERCENT` | NUMBER |  | Allocation percentage |
+| `RANK` | NUMBER |  | Rank |
+| `SHIP_METHOD` | VARCHAR2 |  | Ship method |
 
 **Related tables**
 
@@ -216,11 +216,11 @@ Master schedule entries
 
 | Field | Type | Length | Description |
 |---|---|---|---|
-| `MPS_TRANSACTION_ID` | NUMBER |  | Schedule entry * |
-| `SCHEDULE_DESIGNATOR` | VARCHAR2 |  | Schedule name * |
-| `ORGANIZATION_ID` | NUMBER |  | Organization * |
+| `MPS_TRANSACTION_ID` | NUMBER |  | Schedule entry |
+| `SCHEDULE_DESIGNATOR` | VARCHAR2 |  | Schedule name |
+| `ORGANIZATION_ID` | NUMBER |  | Organization |
 | `INVENTORY_ITEM_ID` | NUMBER |  | Inventory item ID * |
-| `SCHEDULE_LEVEL` | NUMBER |  | Schedule level * |
+| `SCHEDULE_LEVEL` | NUMBER |  | Schedule level |
 | `SCHEDULE_DATE` | DATE |  | Schedule date * |
 | `SCHEDULE_QUANTITY` | NUMBER |  | Schedule quantity * |
 | `ORIGINAL_SCHEDULE_QUANTITY` | NUMBER |  | Original schedule quantity * |

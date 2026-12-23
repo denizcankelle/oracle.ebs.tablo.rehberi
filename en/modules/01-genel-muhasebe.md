@@ -99,8 +99,8 @@ Ledgers assigned to ledger sets
 
 | Field | Type | Length | Description |
 |---|---|---|---|
-| `LEDGER_SET_ID` | NUMBER |  | Ledger set * |
-| `LEDGER_ID` | NUMBER |  | Ledger * |
+| `LEDGER_SET_ID` | NUMBER |  | Ledger set |
+| `LEDGER_ID` | NUMBER |  | Ledger |
 | `STATUS_CODE` | VARCHAR2 |  | Status * |
 
 **Related tables**
@@ -321,9 +321,9 @@ Journal sources (such as Payables, Receivables)
 |---|---|---|---|
 | `JE_SOURCE_NAME` | VARCHAR2 |  | Journal source (code) |
 | `USER_JE_SOURCE_NAME` | VARCHAR2 |  | User journal entry source name |
-| `DESCRIPTION` | VARCHAR2 |  | Description * |
-| `JOURNAL_APPROVAL_FLAG` | VARCHAR2 |  | Is journal approval required? * |
-| `LANGUAGE` | VARCHAR2 |  | Language * |
+| `DESCRIPTION` | VARCHAR2 |  | Description |
+| `JOURNAL_APPROVAL_FLAG` | VARCHAR2 |  | Is journal approval required? |
+| `LANGUAGE` | VARCHAR2 |  | Language |
 | `CREATED_BY` | NUMBER |  | Created by |
 | `CREATION_DATE` | DATE |  | Creation date |
 | `LAST_UPDATED_BY` | NUMBER |  | Last updated by |
@@ -341,9 +341,9 @@ Journal categories
 |---|---|---|---|
 | `JE_CATEGORY_NAME` | VARCHAR2 |  | Journal category (code) |
 | `USER_JE_CATEGORY_NAME` | VARCHAR2 |  | User journal entry category name |
-| `DESCRIPTION` | VARCHAR2 |  | Description * |
-| `JE_CATEGORY_KEY` | VARCHAR2 |  | Category key * |
-| `LANGUAGE` | VARCHAR2 |  | Language * |
+| `DESCRIPTION` | VARCHAR2 |  | Description |
+| `JE_CATEGORY_KEY` | VARCHAR2 |  | Category key |
+| `LANGUAGE` | VARCHAR2 |  | Language |
 | `CREATED_BY` | NUMBER |  | Created by |
 | `CREATION_DATE` | DATE |  | Creation date |
 | `LAST_UPDATED_BY` | NUMBER |  | Last updated by |
@@ -624,7 +624,7 @@ Budgets
 
 | Field | Type | Length | Description |
 |---|---|---|---|
-| `BUDGET_NAME` | VARCHAR2 |  | Budget name * |
+| `BUDGET_NAME` | VARCHAR2 |  | Budget name |
 | `BUDGET_TYPE` | VARCHAR2 |  | Budget type * |
 | `LEDGER_ID` | NUMBER |  | Ledger * |
 | `STATUS` | VARCHAR2 |  | Status * |
@@ -713,7 +713,7 @@ Encumbrance types
 | `ENCUMBRANCE_TYPE_ID` | NUMBER |  | Encumbrance type |
 | `ENCUMBRANCE_TYPE` | VARCHAR2 |  | Encumbrance type |
 | `ENABLED_FLAG` | VARCHAR2 |  | Enabled flag * |
-| `DESCRIPTION` | VARCHAR2 |  | Description * |
+| `DESCRIPTION` | VARCHAR2 |  | Description |
 
 ## GL_BC_PACKETS
 
@@ -777,11 +777,11 @@ Data access sets
 |---|---|---|---|
 | `ACCESS_SET_ID` | NUMBER |  | Access set |
 | `CHART_OF_ACCOUNTS_ID` | NUMBER |  | Chart of accounts |
-| `NAME` | VARCHAR2 |  | Name * |
-| `DESCRIPTION` | VARCHAR2 |  | Description * |
-| `PERIOD_SET_NAME` | VARCHAR2 |  | Period set name * |
+| `NAME` | VARCHAR2 |  | Name |
+| `DESCRIPTION` | VARCHAR2 |  | Description |
+| `PERIOD_SET_NAME` | VARCHAR2 |  | Period set name |
 | `ACCOUNTED_PERIOD_TYPE` | VARCHAR2 |  | Accounted period type * |
-| `SECURITY_SEGMENT_CODE` | VARCHAR2 |  | Segment used for security * |
+| `SECURITY_SEGMENT_CODE` | VARCHAR2 |  | Segment used for security |
 | `DEFAULT_LEDGER_ID` | NUMBER |  | Default ledger * |
 | `ENABLED_FLAG` | VARCHAR2 |  | Enabled flag * |
 | `AUTOMATICALLY_CREATED_FLAG` | VARCHAR2 |  | Created by the system? * |
@@ -798,7 +798,7 @@ Reconciliation of journal lines
 | `JGZZ_RECON_DATE` | DATE |  | Reconciliation date |
 | `JE_HEADER_ID` | NUMBER |  | Journal entry |
 | `JE_LINE_NUM` | NUMBER |  | Journal line number |
-| `JGZZ_RECON_ID` | NUMBER |  | Reconciliation record * |
+| `JGZZ_RECON_ID` | NUMBER |  | Reconciliation record |
 | `JGZZ_RECON_STATUS` | VARCHAR2 |  | Reconciliation status * |
 
 **Related tables**
@@ -815,10 +815,10 @@ Allocation batches
 
 | Field | Type | Length | Description |
 |---|---|---|---|
-| `ALLOCATION_BATCH_ID` | NUMBER |  | Allocation batch (GL) * |
-| `NAME` | VARCHAR2 |  | Name * |
-| `CHART_OF_ACCOUNTS_ID` | NUMBER |  | Chart of accounts * |
-| `VALIDATION_STATUS` | VARCHAR2 |  | Validation status * |
+| `ALLOCATION_BATCH_ID` | NUMBER |  | Allocation batch (GL) |
+| `NAME` | VARCHAR2 |  | Name |
+| `CHART_OF_ACCOUNTS_ID` | NUMBER |  | Chart of accounts |
+| `VALIDATION_STATUS` | VARCHAR2 |  | Validation status |
 | `ACTUAL_FLAG` | VARCHAR2 |  | Entry type: actual, budget or encumbrance * |
 | `DESCRIPTION` | VARCHAR2 |  | Description * |
 

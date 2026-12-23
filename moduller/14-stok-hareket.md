@@ -433,18 +433,18 @@ Stok rezervasyonları
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
-| `RESERVATION_ID` | NUMBER |  | Rezervasyon * |
+| `RESERVATION_ID` | NUMBER |  | Rezervasyon |
 | `PRIMARY_RESERVATION_QUANTITY` | NUMBER |  | Rezerve miktar (ana birim) |
 | `DEMAND_SOURCE_HEADER_ID` | NUMBER |  | Talep kaynağının başlığı |
 | `INVENTORY_ITEM_ID` | NUMBER |  | Stok kimliği |
 | `ORGANIZATION_ID` | NUMBER |  | Organizasyon |
 | `SUBINVENTORY_CODE` | VARCHAR2 |  | Alt depo kodu |
-| `DEMAND_SOURCE_TYPE_ID` | NUMBER |  | Talep kaynağı türü * |
-| `DEMAND_SOURCE_LINE_ID` | NUMBER |  | Talep kaynağının satırı * |
+| `DEMAND_SOURCE_TYPE_ID` | NUMBER |  | Talep kaynağı türü |
+| `DEMAND_SOURCE_LINE_ID` | NUMBER |  | Talep kaynağının satırı |
 | `SUPPLY_SOURCE_TYPE_ID` | NUMBER |  | Karşılama kaynağı türü * |
 | `LOT_NUMBER` | VARCHAR2 |  | Parti (lot) numarası * |
 | `LOCATOR_ID` | NUMBER |  | Konum * |
-| `RESERVATION_QUANTITY` | NUMBER |  | Rezerve miktar * |
+| `RESERVATION_QUANTITY` | NUMBER |  | Rezerve miktar |
 | `RESERVATION_UOM_CODE` | VARCHAR2 |  | Rezervasyon birimi * |
 | `REQUIREMENT_DATE` | DATE |  | İhtiyaç günü * |
 
@@ -652,10 +652,10 @@ Fiziksel sayımlar
 | `PHYSICAL_INVENTORY_ID` | NUMBER |  | Fiziksel sayım |
 | `ORGANIZATION_ID` | NUMBER |  | Organizasyon |
 | `PHYSICAL_INVENTORY_NAME` | VARCHAR2 |  | Fiziksel sayım adı |
-| `DESCRIPTION` | VARCHAR2 |  | Açıklama * |
-| `PHYSICAL_INVENTORY_DATE` | DATE |  | Sayım tarihi * |
-| `LAST_ADJUSTMENT_DATE` | DATE |  | Son düzeltme tarihi * |
-| `FREEZE_DATE` | DATE |  | Stokun dondurulduğu tarih * |
+| `DESCRIPTION` | VARCHAR2 |  | Açıklama |
+| `PHYSICAL_INVENTORY_DATE` | DATE |  | Sayım tarihi |
+| `LAST_ADJUSTMENT_DATE` | DATE |  | Son düzeltme tarihi |
+| `FREEZE_DATE` | DATE |  | Stokun dondurulduğu tarih |
 
 ## MTL_PHYSICAL_INVENTORY_TAGS
 
@@ -814,7 +814,7 @@ Taşıma birimi numaraları (LPN)
 | `LPN_ID` | NUMBER |  | Taşıma birimi (LPN) |
 | `LICENSE_PLATE_NUMBER` | VARCHAR2 |  | Taşıma birimi (LPN) numarası |
 | `PARENT_LPN_ID` | NUMBER |  | Üst taşıma birimi * |
-| `ORGANIZATION_ID` | NUMBER |  | Organizasyon * |
+| `ORGANIZATION_ID` | NUMBER |  | Organizasyon |
 | `SUBINVENTORY_CODE` | VARCHAR2 |  | Alt depo kodu * |
 | `LOCATOR_ID` | NUMBER |  | Konum * |
 | `LPN_CONTEXT` | NUMBER |  | Taşıma biriminin durumu * |

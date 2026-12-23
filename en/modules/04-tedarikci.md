@@ -184,12 +184,12 @@ Supplier contacts
 
 | Field | Type | Length | Description |
 |---|---|---|---|
-| `VENDOR_CONTACT_ID` | NUMBER |  | Vendor contact * |
+| `VENDOR_CONTACT_ID` | NUMBER |  | Vendor contact |
 | `PER_PARTY_ID` | NUMBER |  | Party ID of the contact person |
 | `RELATIONSHIP_ID` | NUMBER |  | Relationship |
-| `VENDOR_SITE_ID` | NUMBER |  | Vendor site * |
-| `ORG_PARTY_SITE_ID` | NUMBER |  | Party site of the supplier * |
-| `INACTIVE_DATE` | DATE |  | Inactive date * |
+| `VENDOR_SITE_ID` | NUMBER |  | Vendor site |
+| `ORG_PARTY_SITE_ID` | NUMBER |  | Party site of the supplier |
+| `INACTIVE_DATE` | DATE |  | Inactive date |
 
 **Related tables**
 
@@ -443,15 +443,15 @@ Payments created (Payments module)
 
 | Field | Type | Length | Description |
 |---|---|---|---|
-| `PAYMENT_ID` | NUMBER |  | Payment * |
+| `PAYMENT_ID` | NUMBER |  | Payment |
 | `PAYMENT_DATE` | DATE |  | Payment date |
 | `PAYMENT_INSTRUCTION_ID` | NUMBER |  | Payment instruction |
-| `PAYMENT_SERVICE_REQUEST_ID` | NUMBER |  | Payment service request * |
-| `PAYMENT_STATUS` | VARCHAR2 |  | Payment status * |
-| `PAYMENT_AMOUNT` | NUMBER |  | Payment amount * |
-| `PAYMENT_CURRENCY_CODE` | VARCHAR2 |  | Payment currency * |
+| `PAYMENT_SERVICE_REQUEST_ID` | NUMBER |  | Payment service request |
+| `PAYMENT_STATUS` | VARCHAR2 |  | Payment status |
+| `PAYMENT_AMOUNT` | NUMBER |  | Payment amount |
+| `PAYMENT_CURRENCY_CODE` | VARCHAR2 |  | Payment currency |
 | `PAPER_DOCUMENT_NUMBER` | VARCHAR2 |  | Printed check number * |
-| `PAYMENT_REFERENCE_NUMBER` | VARCHAR2 |  | Payment reference number * |
+| `PAYMENT_REFERENCE_NUMBER` | VARCHAR2 |  | Payment reference number |
 | `PAYEE_PARTY_NAME` | VARCHAR2 |  | Payee name * |
 
 **Related tables**
@@ -503,6 +503,6 @@ Payment process requests
 | `PAYMENT_SERVICE_REQUEST_ID` | NUMBER |  | Payment service request |
 | `PAYMENT_SERVICE_REQUEST_STATUS` | VARCHAR2 |  | Payment service request status |
 | `CALL_APP_PAY_SERVICE_REQ_CODE` | VARCHAR2 |  | Payment process request name |
-| `CALLING_APP_ID` | NUMBER |  | Calling application * |
-| `PROCESS_TYPE` | VARCHAR2 |  | Process type * |
-| `INTERNAL_BANK_ACCOUNT_ID` | NUMBER |  | Internal bank account * |
+| `CALLING_APP_ID` | NUMBER |  | Calling application |
+| `PROCESS_TYPE` | VARCHAR2 |  | Process type |
+| `INTERNAL_BANK_ACCOUNT_ID` | NUMBER |  | Internal bank account |

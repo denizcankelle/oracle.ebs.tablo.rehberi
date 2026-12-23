@@ -26,7 +26,7 @@ Calculated tax lines
 
 | Field | Type | Length | Description |
 |---|---|---|---|
-| `TAX_LINE_ID` | NUMBER |  | Tax line * |
+| `TAX_LINE_ID` | NUMBER |  | Tax line |
 | `APPLICATION_ID` | NUMBER |  | Application |
 | `ENTITY_CODE` | VARCHAR2 |  | Document kind (such as AP_INVOICES, TRANSACTIONS, PURCHASE_ORDER) |
 | `TAX_RATE` | NUMBER |  | Tax rate |
@@ -38,11 +38,11 @@ Calculated tax lines
 | `EVENT_CLASS_CODE` | VARCHAR2 |  | Event class |
 | `LINE_AMT` | NUMBER |  | Line amount (tax) |
 | `TAX_AMT` | NUMBER |  | Calculated tax |
-| `INTERNAL_ORGANIZATION_ID` | NUMBER |  | Internal organization * |
-| `TAXABLE_AMT` | NUMBER |  | Taxable amount * |
+| `INTERNAL_ORGANIZATION_ID` | NUMBER |  | Internal organization |
+| `TAXABLE_AMT` | NUMBER |  | Taxable amount |
 | `TAX_AMT_FUNCL_CURR` | NUMBER |  | Calculated tax (ledger currency) * |
 | `TAXABLE_AMT_FUNCL_CURR` | NUMBER |  | Taxable amount (ledger currency) * |
-| `TRX_DATE` | DATE |  | Transaction date * |
+| `TRX_DATE` | DATE |  | Transaction date |
 | `CANCEL_FLAG` | VARCHAR2 |  | Cancel flag * |
 
 **Related tables**
@@ -60,11 +60,11 @@ Tax determining factors
 
 | Field | Type | Length | Description |
 |---|---|---|---|
-| `APPLICATION_ID` | NUMBER |  | Application * |
-| `ENTITY_CODE` | VARCHAR2 |  | Entity code (kind of source document) * |
+| `APPLICATION_ID` | NUMBER |  | Application |
+| `ENTITY_CODE` | VARCHAR2 |  | Entity code (kind of source document) |
 | `EVENT_CLASS_CODE` | VARCHAR2 |  | Event class * |
-| `TRX_ID` | NUMBER |  | Transaction * |
-| `TRX_LINE_ID` | NUMBER |  | Transaction line * |
+| `TRX_ID` | NUMBER |  | Transaction |
+| `TRX_LINE_ID` | NUMBER |  | Transaction line |
 | `TRX_LEVEL_TYPE` | VARCHAR2 |  | Transaction level type * |
 | `INTERNAL_ORGANIZATION_ID` | NUMBER |  | Internal organization * |
 | `TRX_NUMBER` | VARCHAR2 |  | Transaction number * |
@@ -75,7 +75,7 @@ Tax determining factors
 | `PRODUCT_CATEGORY` | VARCHAR2 |  | Product category * |
 | `PRODUCT_TYPE` | VARCHAR2 |  | Product type (goods, services) * |
 | `LINE_INTENDED_USE` | VARCHAR2 |  | Intended use * |
-| `DEFAULT_TAXATION_COUNTRY` | VARCHAR2 |  | Country of taxation * |
+| `DEFAULT_TAXATION_COUNTRY` | VARCHAR2 |  | Country of taxation |
 | `INPUT_TAX_CLASSIFICATION_CODE` | VARCHAR2 |  | Input tax classification * |
 | `OUTPUT_TAX_CLASSIFICATION_CODE` | VARCHAR2 |  | Output tax classification * |
 
@@ -103,9 +103,9 @@ Tax rates
 | `EFFECTIVE_TO` | DATE |  | Effective to |
 | `ACTIVE_FLAG` | VARCHAR2 |  | Active flag |
 | `SOURCE_ID` | NUMBER |  | Source |
-| `EFFECTIVE_FROM` | DATE |  | Effective from * |
-| `RECOVERY_TYPE_CODE` | VARCHAR2 |  | Recovery type * |
-| `TAX_REGIME_CODE` | VARCHAR2 |  | Tax regime code * |
+| `EFFECTIVE_FROM` | DATE |  | Effective from |
+| `RECOVERY_TYPE_CODE` | VARCHAR2 |  | Recovery type |
+| `TAX_REGIME_CODE` | VARCHAR2 |  | Tax regime code |
 | `CREATED_BY` | NUMBER |  | Created by |
 | `CREATION_DATE` | DATE |  | Creation date |
 | `LAST_UPDATED_BY` | NUMBER |  | Last updated by |
@@ -122,8 +122,8 @@ Tax rate names
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `DESCRIPTION` | VARCHAR2 |  | Description * |
-| `TAX_RATE_ID` | NUMBER |  | Tax rate * |
-| `TAX_RATE_NAME` | VARCHAR2 |  | Tax rate name * |
+| `TAX_RATE_ID` | NUMBER |  | Tax rate |
+| `TAX_RATE_NAME` | VARCHAR2 |  | Tax rate name |
 | `LANGUAGE` | VARCHAR2 |  | Language * |
 
 **Related tables**
@@ -142,9 +142,9 @@ Tax statuses
 |---|---|---|---|
 | `EFFECTIVE_FROM` | DATE |  | Effective from * |
 | `EFFECTIVE_TO` | DATE |  | Effective to * |
-| `TAX` | VARCHAR2 |  | Tax * |
-| `TAX_REGIME_CODE` | VARCHAR2 |  | Tax regime code * |
-| `TAX_STATUS_CODE` | VARCHAR2 |  | Tax status * |
+| `TAX` | VARCHAR2 |  | Tax |
+| `TAX_REGIME_CODE` | VARCHAR2 |  | Tax regime code |
+| `TAX_STATUS_CODE` | VARCHAR2 |  | Tax status |
 | `TAX_STATUS_ID` | NUMBER |  | Tax status record * |
 | `CREATED_BY` | NUMBER |  | Created by |
 | `CREATION_DATE` | DATE |  | Creation date |
@@ -157,14 +157,14 @@ Taxes
 
 | Field | Type | Length | Description |
 |---|---|---|---|
-| `TAX_ID` | NUMBER |  | Tax * |
-| `TAX` | VARCHAR2 |  | Tax * |
-| `TAX_REGIME_CODE` | VARCHAR2 |  | Tax regime code * |
+| `TAX_ID` | NUMBER |  | Tax |
+| `TAX` | VARCHAR2 |  | Tax |
+| `TAX_REGIME_CODE` | VARCHAR2 |  | Tax regime code |
 | `TAX_TYPE_CODE` | VARCHAR2 |  | Tax type * |
-| `CONTENT_OWNER_ID` | NUMBER |  | Party that owns the setup * |
+| `CONTENT_OWNER_ID` | NUMBER |  | Party that owns the setup |
 | `TAX_CURRENCY_CODE` | VARCHAR2 |  | Tax currency * |
-| `EFFECTIVE_FROM` | DATE |  | Effective from * |
-| `EFFECTIVE_TO` | DATE |  | Effective to * |
+| `EFFECTIVE_FROM` | DATE |  | Effective from |
+| `EFFECTIVE_TO` | DATE |  | Effective to |
 
 ## ZX_REGIMES_B
 
@@ -174,11 +174,11 @@ Tax regimes
 
 | Field | Type | Length | Description |
 |---|---|---|---|
-| `TAX_REGIME_ID` | NUMBER |  | Tax regime record * |
-| `TAX_REGIME_CODE` | VARCHAR2 |  | Tax regime code * |
-| `COUNTRY_CODE` | VARCHAR2 |  | Country code * |
-| `EFFECTIVE_FROM` | DATE |  | Effective from * |
-| `EFFECTIVE_TO` | DATE |  | Effective to * |
+| `TAX_REGIME_ID` | NUMBER |  | Tax regime record |
+| `TAX_REGIME_CODE` | VARCHAR2 |  | Tax regime code |
+| `COUNTRY_CODE` | VARCHAR2 |  | Country code |
+| `EFFECTIVE_FROM` | DATE |  | Effective from |
+| `EFFECTIVE_TO` | DATE |  | Effective to |
 
 ## ZX_RULES_B
 

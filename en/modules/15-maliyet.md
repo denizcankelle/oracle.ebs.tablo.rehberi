@@ -309,7 +309,7 @@ Actual cost details of a transaction
 | `ACTUAL_COST` | NUMBER |  | Actual cost |
 | `COST_ELEMENT_ID` | NUMBER |  | Cost element |
 | `TRANSACTION_ID` | NUMBER |  | Transaction |
-| `ORGANIZATION_ID` | NUMBER |  | Organization * |
+| `ORGANIZATION_ID` | NUMBER |  | Organization |
 | `LAYER_ID` | NUMBER |  | Average cost layer * |
 | `LEVEL_TYPE` | VARCHAR2 |  | Level type * |
 | `TRANSACTION_ACTION_ID` | NUMBER |  | Transaction action (1 issue, 2 subinventory transfer, 3 direct organization transfer, 21 intransit shipment, 27 receipt) * |

@@ -286,7 +286,7 @@ Muhasebe olay türleri
 | `APPLICATION_ID` | NUMBER |  | Uygulama kimliği |
 | `NAME` | VARCHAR2 |  | Ad |
 | `ENTITY_CODE` | VARCHAR2 |  | Belge türü kodu (kaynak) |
-| `EVENT_CLASS_CODE` | VARCHAR2 |  | Olay sınıfı * |
+| `EVENT_CLASS_CODE` | VARCHAR2 |  | Olay sınıfı |
 
 **İlişkiler**
 

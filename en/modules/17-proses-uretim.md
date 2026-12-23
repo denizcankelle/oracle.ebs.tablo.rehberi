@@ -79,7 +79,7 @@ Steps of a process batch
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `BATCHSTEP_ID` | NUMBER |  | Batch step * |
-| `BATCH_ID` | NUMBER |  | Process batch * |
+| `BATCH_ID` | NUMBER |  | Process batch |
 | `BATCHSTEP_NO` | NUMBER |  | Step number * |
 | `OPRN_ID` | NUMBER |  | Process operation * |
 | `STEP_STATUS` | VARCHAR2 |  | Step status * |
@@ -131,13 +131,13 @@ Recipes
 
 | Field | Type | Length | Description |
 |---|---|---|---|
-| `RECIPE_ID` | NUMBER |  | Recipe * |
-| `RECIPE_NO` | VARCHAR2 |  | Recipe no * |
-| `RECIPE_VERSION` | NUMBER |  | Recipe version * |
-| `FORMULA_ID` | NUMBER |  | Formula * |
-| `ROUTING_ID` | NUMBER |  | Process routing * |
-| `RECIPE_STATUS` | VARCHAR2 |  | Recipe status * |
-| `OWNER_ORGANIZATION_ID` | NUMBER |  | Owner organization * |
+| `RECIPE_ID` | NUMBER |  | Recipe |
+| `RECIPE_NO` | VARCHAR2 |  | Recipe no |
+| `RECIPE_VERSION` | NUMBER |  | Recipe version |
+| `FORMULA_ID` | NUMBER |  | Formula |
+| `ROUTING_ID` | NUMBER |  | Process routing |
+| `RECIPE_STATUS` | VARCHAR2 |  | Recipe status |
+| `OWNER_ORGANIZATION_ID` | NUMBER |  | Owner organization |
 
 **Related tables**
 
@@ -180,9 +180,9 @@ Formula headers
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `FORMULA_ID` | NUMBER |  | Formula |
-| `FORMULA_NO` | VARCHAR2 |  | Formula no * |
-| `FORMULA_VERS` | NUMBER |  | Formula version * |
-| `FORMULA_STATUS` | VARCHAR2 |  | Formula status * |
+| `FORMULA_NO` | VARCHAR2 |  | Formula no |
+| `FORMULA_VERS` | NUMBER |  | Formula version |
+| `FORMULA_STATUS` | VARCHAR2 |  | Formula status |
 | `TOTAL_OUTPUT_QTY` | NUMBER |  | Total output quantity * |
 | `YIELD_UOM` | VARCHAR2 |  | Yield unit * |
 | `INACTIVE_IND` | VARCHAR2 |  | Inactive indicator * |
@@ -242,9 +242,9 @@ Process cost periods
 | `COST_TYPE_ID` | NUMBER |  | Cost type |
 | `LEGAL_ENTITY_ID` | NUMBER |  | Legal entity |
 | `PERIOD_CODE` | VARCHAR2 |  | Period code |
-| `CALENDAR_CODE` | VARCHAR2 |  | Calendar code * |
-| `START_DATE` | DATE |  | Start date * |
-| `END_DATE` | DATE |  | End date * |
+| `CALENDAR_CODE` | VARCHAR2 |  | Calendar code |
+| `START_DATE` | DATE |  | Start date |
+| `END_DATE` | DATE |  | End date |
 | `PERIOD_STATUS` | VARCHAR2 |  | Period status * |
 
 **Related tables**

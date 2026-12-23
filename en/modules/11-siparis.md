@@ -392,19 +392,19 @@ Order import headers
 
 | Field | Type | Length | Description |
 |---|---|---|---|
-| `ORDER_SOURCE_ID` | NUMBER |  | Order source * |
-| `ORIG_SYS_DOCUMENT_REF` | VARCHAR2 |  | Original system document reference * |
-| `ORG_ID` | NUMBER |  | Operating unit (org_id) * |
-| `ORDER_TYPE_ID` | NUMBER |  | Order type * |
-| `ORDERED_DATE` | DATE |  | Ordered date * |
-| `SOLD_TO_ORG_ID` | NUMBER |  | Sold-to customer account * |
+| `ORDER_SOURCE_ID` | NUMBER |  | Order source |
+| `ORIG_SYS_DOCUMENT_REF` | VARCHAR2 |  | Original system document reference |
+| `ORG_ID` | NUMBER |  | Operating unit (org_id) |
+| `ORDER_TYPE_ID` | NUMBER |  | Order type |
+| `ORDERED_DATE` | DATE |  | Ordered date |
+| `SOLD_TO_ORG_ID` | NUMBER |  | Sold-to customer account |
 | `SHIP_TO_ORG_ID` | NUMBER |  | Ship-to site (customer) * |
 | `INVOICE_TO_ORG_ID` | NUMBER |  | Bill-to site (customer) * |
 | `CUSTOMER_PO_NUMBER` | VARCHAR2 |  | Customer purchase order number (import) * |
 | `PRICE_LIST_ID` | NUMBER |  | Price list * |
 | `TRANSACTIONAL_CURR_CODE` | VARCHAR2 |  | Transactional currency code * |
-| `BOOKED_FLAG` | VARCHAR2 |  | Is it booked? * |
-| `OPERATION_CODE` | VARCHAR2 |  | Operation code * |
+| `BOOKED_FLAG` | VARCHAR2 |  | Is it booked? |
+| `OPERATION_CODE` | VARCHAR2 |  | Operation code |
 | `ERROR_FLAG` | VARCHAR2 |  | Is it in error? * |
 | `REQUEST_ID` | NUMBER |  | Request * |
 
@@ -431,11 +431,11 @@ Order import lines
 
 | Field | Type | Length | Description |
 |---|---|---|---|
-| `ORDER_SOURCE_ID` | NUMBER |  | Order source * |
-| `ORIG_SYS_DOCUMENT_REF` | VARCHAR2 |  | Original system document reference * |
-| `ORIG_SYS_LINE_REF` | VARCHAR2 |  | Original system line reference * |
-| `INVENTORY_ITEM_ID` | NUMBER |  | Inventory item ID * |
-| `ORDERED_QUANTITY` | NUMBER |  | Ordered quantity * |
+| `ORDER_SOURCE_ID` | NUMBER |  | Order source |
+| `ORIG_SYS_DOCUMENT_REF` | VARCHAR2 |  | Original system document reference |
+| `ORIG_SYS_LINE_REF` | VARCHAR2 |  | Original system line reference |
+| `INVENTORY_ITEM_ID` | NUMBER |  | Inventory item ID |
+| `ORDERED_QUANTITY` | NUMBER |  | Ordered quantity |
 | `ORDER_QUANTITY_UOM` | VARCHAR2 |  | Order quantity unit * |
 | `UNIT_LIST_PRICE` | NUMBER |  | Unit list price * |
 | `UNIT_SELLING_PRICE` | NUMBER |  | Unit selling price * |
@@ -443,9 +443,9 @@ Order import lines
 | `SCHEDULE_SHIP_DATE` | DATE |  | Schedule ship date * |
 | `REQUEST_DATE` | DATE |  | Request date * |
 | `SHIP_FROM_ORG_ID` | NUMBER |  | Ship-from organization * |
-| `OPERATION_CODE` | VARCHAR2 |  | Operation code * |
+| `OPERATION_CODE` | VARCHAR2 |  | Operation code |
 | `ERROR_FLAG` | VARCHAR2 |  | Is it in error? * |
-| `ORG_ID` | NUMBER |  | Operating unit (org_id) * |
+| `ORG_ID` | NUMBER |  | Operating unit (org_id) |
 
 **Related tables**
 
@@ -487,8 +487,8 @@ Order lookup codes
 
 | Field | Type | Length | Description |
 |---|---|---|---|
-| `LOOKUP_CODE` | VARCHAR2 |  | Lookup code * |
-| `LOOKUP_TYPE` | VARCHAR2 |  | Lookup type * |
+| `LOOKUP_CODE` | VARCHAR2 |  | Lookup code |
+| `LOOKUP_TYPE` | VARCHAR2 |  | Lookup type |
 | `MEANING` | VARCHAR2 |  | Meaning * |
 | `DESCRIPTION` | VARCHAR2 |  | Description * |
 | `ENABLED_FLAG` | VARCHAR2 |  | Enabled flag * |
@@ -537,16 +537,16 @@ Resources (CRM)
 
 | Field | Type | Length | Description |
 |---|---|---|---|
-| `RESOURCE_ID` | NUMBER |  | Resource person (CRM) * |
+| `RESOURCE_ID` | NUMBER |  | Resource person (CRM) |
 | `SOURCE_NAME` | VARCHAR2 |  | Name of the resource * |
-| `CATEGORY` | VARCHAR2 |  | Kind of resource (such as EMPLOYEE, PARTNER) * |
-| `RESOURCE_NUMBER` | VARCHAR2 |  | Resource number * |
+| `CATEGORY` | VARCHAR2 |  | Kind of resource (such as EMPLOYEE, PARTNER) |
+| `RESOURCE_NUMBER` | VARCHAR2 |  | Resource number |
 | `SOURCE_ID` | NUMBER |  | Source * |
 | `SOURCE_EMAIL` | VARCHAR2 |  | Email of the resource * |
 | `USER_ID` | NUMBER |  | User * |
 | `USER_NAME` | VARCHAR2 |  | User name * |
 | `START_DATE_ACTIVE` | DATE |  | Start date active * |
-| `END_DATE_ACTIVE` | DATE |  | End date active * |
+| `END_DATE_ACTIVE` | DATE |  | End date active |
 
 **Related tables**
 
@@ -565,14 +565,14 @@ Price lists and modifiers
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `LIST_HEADER_ID` | NUMBER |  | List header |
-| `LIST_TYPE_CODE` | VARCHAR2 |  | List type (PRL price list, DLT discount, PRO promotion) * |
-| `CURRENCY_CODE` | VARCHAR2 |  | Currency * |
-| `START_DATE_ACTIVE` | DATE |  | Start date active * |
-| `END_DATE_ACTIVE` | DATE |  | End date active * |
-| `ACTIVE_FLAG` | VARCHAR2 |  | Active flag * |
+| `LIST_TYPE_CODE` | VARCHAR2 |  | List type (PRL price list, DLT discount, PRO promotion) |
+| `CURRENCY_CODE` | VARCHAR2 |  | Currency |
+| `START_DATE_ACTIVE` | DATE |  | Start date active |
+| `END_DATE_ACTIVE` | DATE |  | End date active |
+| `ACTIVE_FLAG` | VARCHAR2 |  | Active flag |
 | `AUTOMATIC_FLAG` | VARCHAR2 |  | Applied automatically? * |
-| `ORIG_ORG_ID` | NUMBER |  | Operating unit that created the record * |
-| `ROUNDING_FACTOR` | NUMBER |  | Rounding factor * |
+| `ORIG_ORG_ID` | NUMBER |  | Operating unit that created the record |
+| `ROUNDING_FACTOR` | NUMBER |  | Rounding factor |
 
 **Related tables**
 
@@ -616,11 +616,11 @@ Price list lines
 | `OPERAND` | NUMBER |  | Price or discount value |
 | `LIST_HEADER_ID` | NUMBER |  | List header |
 | `LIST_LINE_NO` | VARCHAR2 |  | List line no |
-| `START_DATE_ACTIVE` | DATE |  | Start date active * |
-| `END_DATE_ACTIVE` | DATE |  | End date active * |
-| `ARITHMETIC_OPERATOR` | VARCHAR2 |  | Operator (percent, amount) * |
+| `START_DATE_ACTIVE` | DATE |  | Start date active |
+| `END_DATE_ACTIVE` | DATE |  | End date active |
+| `ARITHMETIC_OPERATOR` | VARCHAR2 |  | Operator (percent, amount) |
 | `LIST_PRICE` | NUMBER |  | List price * |
-| `MODIFIER_LEVEL_CODE` | VARCHAR2 |  | Level (order, line) * |
+| `MODIFIER_LEVEL_CODE` | VARCHAR2 |  | Level (order, line) |
 | `AUTOMATIC_FLAG` | VARCHAR2 |  | Applied automatically? * |
 
 **Related tables**
@@ -657,17 +657,17 @@ Qualifiers of price lists
 
 | Field | Type | Length | Description |
 |---|---|---|---|
-| `QUALIFIER_ID` | NUMBER |  | Qualifier record * |
-| `LIST_HEADER_ID` | NUMBER |  | List header * |
-| `LIST_LINE_ID` | NUMBER |  | List line * |
-| `QUALIFIER_CONTEXT` | VARCHAR2 |  | Qualifier context * |
-| `QUALIFIER_ATTRIBUTE` | VARCHAR2 |  | Qualifier attribute * |
-| `QUALIFIER_ATTR_VALUE` | VARCHAR2 |  | Qualifier value * |
+| `QUALIFIER_ID` | NUMBER |  | Qualifier record |
+| `LIST_HEADER_ID` | NUMBER |  | List header |
+| `LIST_LINE_ID` | NUMBER |  | List line |
+| `QUALIFIER_CONTEXT` | VARCHAR2 |  | Qualifier context |
+| `QUALIFIER_ATTRIBUTE` | VARCHAR2 |  | Qualifier attribute |
+| `QUALIFIER_ATTR_VALUE` | VARCHAR2 |  | Qualifier value |
 | `COMPARISON_OPERATOR_CODE` | VARCHAR2 |  | Comparison operator code * |
-| `QUALIFIER_GROUPING_NO` | NUMBER |  | Qualifier group * |
+| `QUALIFIER_GROUPING_NO` | NUMBER |  | Qualifier group |
 | `EXCLUDER_FLAG` | VARCHAR2 |  | Is it an excluder? * |
-| `START_DATE_ACTIVE` | DATE |  | Start date active * |
-| `END_DATE_ACTIVE` | DATE |  | End date active * |
+| `START_DATE_ACTIVE` | DATE |  | Start date active |
+| `END_DATE_ACTIVE` | DATE |  | End date active |
 
 **Related tables**
 

@@ -81,8 +81,8 @@ Satırların sevkiyata atanması
 |---|---|---|---|
 | `DELIVERY_ID` | NUMBER |  | Sevkiyat |
 | `DELIVERY_DETAIL_ID` | NUMBER |  | Sevkiyat satırı |
-| `DELIVERY_ASSIGNMENT_ID` | NUMBER |  | Sevkiyat ataması * |
-| `PARENT_DELIVERY_DETAIL_ID` | NUMBER |  | İçinde bulunduğu koli satırı * |
+| `DELIVERY_ASSIGNMENT_ID` | NUMBER |  | Sevkiyat ataması |
+| `PARENT_DELIVERY_DETAIL_ID` | NUMBER |  | İçinde bulunduğu koli satırı |
 
 **İlişkiler**
 

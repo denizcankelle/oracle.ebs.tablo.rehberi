@@ -157,7 +157,7 @@ Proje ve belge durumları
 | `PROJECT_STATUS_CODE` | VARCHAR2 |  | Proje durumu |
 | `PROJECT_STATUS_NAME` | VARCHAR2 |  | Proje durumu adı |
 | `PROJECT_SYSTEM_STATUS_CODE` | VARCHAR2 |  | Projenin sistem durumu |
-| `STATUS_TYPE` | VARCHAR2 |  | Durum türü * |
+| `STATUS_TYPE` | VARCHAR2 |  | Durum türü |
 
 ## PA_PROJECT_CUSTOMERS
 
@@ -173,7 +173,7 @@ Projenin müşterileri
 | `PROJECT_ID` | NUMBER |  | Proje |
 | `PROJECT_RELATIONSHIP_CODE` | VARCHAR2 |  | Müşterinin projedeki ilişkisi |
 | `BILL_TO_ADDRESS_ID` | NUMBER |  | Fatura adresi * |
-| `CUSTOMER_BILL_SPLIT` | NUMBER |  | Müşterinin fatura payı (yüzde) * |
+| `CUSTOMER_BILL_SPLIT` | NUMBER |  | Müşterinin fatura payı (yüzde) |
 | `RECEIVER_TASK_ID` | NUMBER |  | Alıcı görev * |
 | `CREATION_DATE` | DATE |  | Oluşturulma tarihi |
 | `LAST_UPDATED_BY` | NUMBER |  | Son değiştiren kullanıcı |
@@ -399,7 +399,7 @@ Harcama maliyet dağıtımları
 | `LINE_NUM` | NUMBER |  | Satır numarası |
 | `TRANSFERRED_DATE` | DATE |  | Aktarıldığı tarih |
 | `REQUEST_ID` | NUMBER |  | Eşzamanlı istek * |
-| `TRANSFER_REJECTION_REASON` | VARCHAR2 |  | Aktarım ret nedeni * |
+| `TRANSFER_REJECTION_REASON` | VARCHAR2 |  | Aktarım ret nedeni |
 | `CREATED_BY` | NUMBER |  | Oluşturan kullanıcı |
 | `CREATION_DATE` | DATE |  | Oluşturulma tarihi |
 
@@ -451,7 +451,7 @@ Proje hareketi aktarım tablosu
 | `TASK_NUMBER` | VARCHAR2 |  | Görev numarası |
 | `TRANSACTION_STATUS_CODE` | VARCHAR2 |  | Hareket durumu |
 | `EXPENDITURE_ID` | NUMBER |  | Harcama * |
-| `RAW_COST` | NUMBER |  | Ham maliyet * |
+| `RAW_COST` | NUMBER |  | Ham maliyet |
 | `CREATED_BY` | NUMBER |  | Oluşturan kullanıcı |
 | `CREATION_DATE` | DATE |  | Oluşturulma tarihi |
 
@@ -679,7 +679,7 @@ Taslak proje faturaları
 | `PROGRAM_UPDATE_DATE` | DATE |  | Programın güncelleme tarihi * |
 | `REQUEST_ID` | NUMBER |  | Eşzamanlı istek * |
 | `TRANSFER_REJECTION_REASON` | VARCHAR2 |  | Aktarım ret nedeni * |
-| `TRANSFER_STATUS_CODE` | VARCHAR2 |  | Aktarma durumu * |
+| `TRANSFER_STATUS_CODE` | VARCHAR2 |  | Aktarma durumu |
 | `CREATED_BY` | NUMBER |  | Oluşturan kullanıcı |
 | `CREATION_DATE` | DATE |  | Oluşturulma tarihi |
 | `LAST_UPDATED_BY` | NUMBER |  | Son değiştiren kullanıcı |
@@ -709,7 +709,7 @@ Taslak faturanın satırları
 | `EVENT_NUM` | NUMBER |  | Olay sırası |
 | `LINE_NUM` | NUMBER |  | Satır numarası |
 | `TEXT` | VARCHAR2 |  | Metin |
-| `INVOICE_LINE_TYPE` | VARCHAR2 |  | Fatura satır türü * |
+| `INVOICE_LINE_TYPE` | VARCHAR2 |  | Fatura satır türü |
 | `INV_AMOUNT` | NUMBER |  | Fatura tutarı (proje) * |
 | `INV_EXCHANGE_RATE` | NUMBER |  | Fatura kuru * |
 
@@ -740,11 +740,11 @@ Taslak proje gelirleri
 | `RELEASED_DATE` | DATE |  | Serbest bırakıldığı tarih |
 | `UNBILLED_RECEIVABLE_DR` | NUMBER |  | Faturalanmamış alacak |
 | `UNEARNED_REVENUE_CR` | NUMBER |  | Kazanılmamış gelir |
-| `EVENT_ID` | NUMBER |  | Olay * |
+| `EVENT_ID` | NUMBER |  | Olay |
 | `PROGRAM_UPDATE_DATE` | DATE |  | Programın güncelleme tarihi * |
 | `TRANSFERRED_DATE` | DATE |  | Aktarıldığı tarih * |
 | `TRANSFER_REJECTION_REASON` | VARCHAR2 |  | Aktarım ret nedeni * |
-| `TRANSFER_STATUS_CODE` | VARCHAR2 |  | Aktarma durumu * |
+| `TRANSFER_STATUS_CODE` | VARCHAR2 |  | Aktarma durumu |
 | `CREATED_BY` | NUMBER |  | Oluşturan kullanıcı |
 | `CREATION_DATE` | DATE |  | Oluşturulma tarihi |
 
@@ -767,8 +767,8 @@ Gelir dağıtım satırları
 | `EXPENDITURE_ITEM_ID` | NUMBER |  | Harcama kalemi |
 | `PROJECT_ID` | NUMBER |  | Proje |
 | `DRAFT_REVENUE_NUM` | NUMBER |  | Taslak gelir numarası |
-| `DRAFT_INVOICE_ITEM_LINE_NUM` | NUMBER |  | Taslak fatura satırı * |
-| `DRAFT_INVOICE_NUM` | NUMBER |  | Taslak fatura numarası * |
+| `DRAFT_INVOICE_ITEM_LINE_NUM` | NUMBER |  | Taslak fatura satırı |
+| `DRAFT_INVOICE_NUM` | NUMBER |  | Taslak fatura numarası |
 | `DRAFT_REVENUE_ITEM_LINE_NUM` | NUMBER |  | Taslak gelir satırı * |
 | `LINE_NUM` | NUMBER |  | Satır numarası * |
 

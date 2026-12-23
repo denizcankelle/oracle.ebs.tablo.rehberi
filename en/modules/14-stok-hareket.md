@@ -433,18 +433,18 @@ Stock reservations
 
 | Field | Type | Length | Description |
 |---|---|---|---|
-| `RESERVATION_ID` | NUMBER |  | Reservation * |
+| `RESERVATION_ID` | NUMBER |  | Reservation |
 | `PRIMARY_RESERVATION_QUANTITY` | NUMBER |  | Reserved quantity (primary unit) |
 | `DEMAND_SOURCE_HEADER_ID` | NUMBER |  | Demand source header |
 | `INVENTORY_ITEM_ID` | NUMBER |  | Inventory item ID |
 | `ORGANIZATION_ID` | NUMBER |  | Organization |
 | `SUBINVENTORY_CODE` | VARCHAR2 |  | Subinventory code |
-| `DEMAND_SOURCE_TYPE_ID` | NUMBER |  | Demand source type * |
-| `DEMAND_SOURCE_LINE_ID` | NUMBER |  | Demand source line * |
+| `DEMAND_SOURCE_TYPE_ID` | NUMBER |  | Demand source type |
+| `DEMAND_SOURCE_LINE_ID` | NUMBER |  | Demand source line |
 | `SUPPLY_SOURCE_TYPE_ID` | NUMBER |  | Supply source type * |
 | `LOT_NUMBER` | VARCHAR2 |  | Lot number * |
 | `LOCATOR_ID` | NUMBER |  | Locator * |
-| `RESERVATION_QUANTITY` | NUMBER |  | Reserved quantity * |
+| `RESERVATION_QUANTITY` | NUMBER |  | Reserved quantity |
 | `RESERVATION_UOM_CODE` | VARCHAR2 |  | Unit of the reservation * |
 | `REQUIREMENT_DATE` | DATE |  | Requirement date * |
 
@@ -652,10 +652,10 @@ Physical inventories
 | `PHYSICAL_INVENTORY_ID` | NUMBER |  | Physical inventory |
 | `ORGANIZATION_ID` | NUMBER |  | Organization |
 | `PHYSICAL_INVENTORY_NAME` | VARCHAR2 |  | Physical inventory name |
-| `DESCRIPTION` | VARCHAR2 |  | Description * |
-| `PHYSICAL_INVENTORY_DATE` | DATE |  | Physical inventory date * |
-| `LAST_ADJUSTMENT_DATE` | DATE |  | Last adjustment date * |
-| `FREEZE_DATE` | DATE |  | Date the quantities were frozen * |
+| `DESCRIPTION` | VARCHAR2 |  | Description |
+| `PHYSICAL_INVENTORY_DATE` | DATE |  | Physical inventory date |
+| `LAST_ADJUSTMENT_DATE` | DATE |  | Last adjustment date |
+| `FREEZE_DATE` | DATE |  | Date the quantities were frozen |
 
 ## MTL_PHYSICAL_INVENTORY_TAGS
 
@@ -814,7 +814,7 @@ License plate numbers (LPN)
 | `LPN_ID` | NUMBER |  | LPN |
 | `LICENSE_PLATE_NUMBER` | VARCHAR2 |  | License plate number |
 | `PARENT_LPN_ID` | NUMBER |  | Parent LPN * |
-| `ORGANIZATION_ID` | NUMBER |  | Organization * |
+| `ORGANIZATION_ID` | NUMBER |  | Organization |
 | `SUBINVENTORY_CODE` | VARCHAR2 |  | Subinventory code * |
 | `LOCATOR_ID` | NUMBER |  | Locator * |
 | `LPN_CONTEXT` | NUMBER |  | State of the license plate * |

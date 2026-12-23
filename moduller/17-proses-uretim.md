@@ -79,7 +79,7 @@ Proses üretim partileri (batch)
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `BATCHSTEP_ID` | NUMBER |  | Üretim partisi adımı * |
-| `BATCH_ID` | NUMBER |  | Üretim partisi * |
+| `BATCH_ID` | NUMBER |  | Üretim partisi |
 | `BATCHSTEP_NO` | NUMBER |  | Adım numarası * |
 | `OPRN_ID` | NUMBER |  | Proses operasyonu * |
 | `STEP_STATUS` | VARCHAR2 |  | Adımın durumu * |
@@ -131,13 +131,13 @@ Reçeteler
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
-| `RECIPE_ID` | NUMBER |  | Reçete * |
-| `RECIPE_NO` | VARCHAR2 |  | Reçete numarası * |
-| `RECIPE_VERSION` | NUMBER |  | Reçete sürümü * |
-| `FORMULA_ID` | NUMBER |  | Formül * |
-| `ROUTING_ID` | NUMBER |  | Proses rotası * |
-| `RECIPE_STATUS` | VARCHAR2 |  | Reçete durumu * |
-| `OWNER_ORGANIZATION_ID` | NUMBER |  | Sahip kuruluş * |
+| `RECIPE_ID` | NUMBER |  | Reçete |
+| `RECIPE_NO` | VARCHAR2 |  | Reçete numarası |
+| `RECIPE_VERSION` | NUMBER |  | Reçete sürümü |
+| `FORMULA_ID` | NUMBER |  | Formül |
+| `ROUTING_ID` | NUMBER |  | Proses rotası |
+| `RECIPE_STATUS` | VARCHAR2 |  | Reçete durumu |
+| `OWNER_ORGANIZATION_ID` | NUMBER |  | Sahip kuruluş |
 
 **İlişkiler**
 
@@ -180,9 +180,9 @@ Formül başlıkları
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `FORMULA_ID` | NUMBER |  | Formül |
-| `FORMULA_NO` | VARCHAR2 |  | Formül numarası * |
-| `FORMULA_VERS` | NUMBER |  | Formül sürümü * |
-| `FORMULA_STATUS` | VARCHAR2 |  | Formül durumu * |
+| `FORMULA_NO` | VARCHAR2 |  | Formül numarası |
+| `FORMULA_VERS` | NUMBER |  | Formül sürümü |
+| `FORMULA_STATUS` | VARCHAR2 |  | Formül durumu |
 | `TOTAL_OUTPUT_QTY` | NUMBER |  | Toplam çıktı miktarı * |
 | `YIELD_UOM` | VARCHAR2 |  | Çıktı birimi * |
 | `INACTIVE_IND` | VARCHAR2 |  | Pasif işareti * |
@@ -242,9 +242,9 @@ Proses maliyet dönemleri
 | `COST_TYPE_ID` | NUMBER |  | Maliyet türü kimliği |
 | `LEGAL_ENTITY_ID` | NUMBER |  | Tüzel kişi |
 | `PERIOD_CODE` | VARCHAR2 |  | Dönem kodu |
-| `CALENDAR_CODE` | VARCHAR2 |  | Takvim kodu * |
-| `START_DATE` | DATE |  | Başlangıç tarihi * |
-| `END_DATE` | DATE |  | Bitiş tarihi * |
+| `CALENDAR_CODE` | VARCHAR2 |  | Takvim kodu |
+| `START_DATE` | DATE |  | Başlangıç tarihi |
+| `END_DATE` | DATE |  | Bitiş tarihi |
 | `PERIOD_STATUS` | VARCHAR2 |  | Dönemin durumu * |
 
 **İlişkiler**

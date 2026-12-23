@@ -22,6 +22,10 @@
 | [User responsibilities](16-kullanici-yetkileri.sql) | Active users and their current responsibilities |
 | [Failed concurrent requests](17-hatali-istekler.sql) | Programs that recently ended with an error, warning or termination |
 | [Status of accounting periods](18-donem-durumu.sql) | Which periods are open in each module |
+| [Item profitability](19-urun-karliligi.sql) | Net sales, cost, profit and margin by item |
+| [Inventory turnover](20-stok-devir-hizi.sql) | Issues divided by average stock, and days on hand |
+| [Purchasing performance](21-satinalma-performansi.sql) | On-time delivery, delay and fill rate by vendor |
+| [VAT check](22-kdv-kontrolu.sql) | Differences between recorded VAT and VAT calculated from the rate |
 
 ## Before you run them
 
