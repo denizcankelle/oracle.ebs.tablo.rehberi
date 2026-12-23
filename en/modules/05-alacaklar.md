@@ -259,13 +259,13 @@ Transaction types
 | `GL_ID_REV` | NUMBER |  | Revenue account |
 | `CREDIT_MEMO_TYPE_ID` | NUMBER |  | Credit memo type |
 | `GL_ID_REC` | NUMBER |  | Receivable account |
-| `END_DATE` | DATE |  | End date * |
-| `GL_ID_CLEARING` | NUMBER |  | Clearing account * |
-| `GL_ID_FREIGHT` | NUMBER |  | Freight account * |
-| `GL_ID_TAX` | NUMBER |  | Tax account * |
-| `GL_ID_UNBILLED` | NUMBER |  | Unbilled receivable account * |
-| `GL_ID_UNEARNED` | NUMBER |  | Unearned revenue account * |
-| `START_DATE` | DATE |  | Start date * |
+| `END_DATE` | DATE |  | End date |
+| `GL_ID_CLEARING` | NUMBER |  | Clearing account |
+| `GL_ID_FREIGHT` | NUMBER |  | Freight account |
+| `GL_ID_TAX` | NUMBER |  | Tax account |
+| `GL_ID_UNBILLED` | NUMBER |  | Unbilled receivable account |
+| `GL_ID_UNEARNED` | NUMBER |  | Unearned revenue account |
+| `START_DATE` | DATE |  | Start date |
 | `CREATED_BY` | NUMBER |  | Created by |
 | `CREATION_DATE` | DATE |  | Creation date |
 
@@ -313,7 +313,7 @@ Transaction batch sources
 | `NAME` | VARCHAR2 |  | Name |
 | `DESCRIPTION` | VARCHAR2 |  | Description |
 | `DEFAULT_INV_TRX_TYPE` | VARCHAR2 |  | Default invoice type * |
-| `STATUS` | VARCHAR2 |  | Status (A active, I inactive) * |
+| `STATUS` | VARCHAR2 |  | Status (A active, I inactive) |
 | `CREATED_BY` | NUMBER |  | Created by |
 | `CREATION_DATE` | DATE |  | Creation date |
 
@@ -362,8 +362,8 @@ Base record of customer payment terms
 | `PRINTING_LEAD_DAYS` | NUMBER |  | Printing lead days |
 | `BILLING_CYCLE_ID` | NUMBER |  | Billing cycle * |
 | `DUE_CUTOFF_DAY` | NUMBER |  | Cut-off day of the month * |
-| `END_DATE_ACTIVE` | DATE |  | End date active * |
-| `START_DATE_ACTIVE` | DATE |  | Start date active * |
+| `END_DATE_ACTIVE` | DATE |  | End date active |
+| `START_DATE_ACTIVE` | DATE |  | Start date active |
 | `CREATED_BY` | NUMBER |  | Created by |
 | `CREATION_DATE` | DATE |  | Creation date |
 | `LAST_UPDATE_DATE` | DATE |  | Last update date |
@@ -484,7 +484,7 @@ Invoice import errors
 | `MESSAGE_TEXT` | VARCHAR2 |  | Message text |
 | `INTERFACE_SALESCREDIT_ID` | NUMBER |  | Imported sales credit * |
 | `INTERFACE_DISTRIBUTION_ID` | NUMBER |  | Imported distribution * |
-| `INVALID_VALUE` | VARCHAR2 |  | Invalid value * |
+| `INVALID_VALUE` | VARCHAR2 |  | Invalid value |
 | `ORG_ID` | NUMBER |  | Operating unit (org_id) * |
 
 **Related tables**
@@ -682,7 +682,7 @@ Applications of receipts and credit memos
 | `RECEIVABLES_TRX_ID` | NUMBER |  | Receivables transaction |
 | `REVERSAL_GL_DATE` | DATE |  | Reversal GL date |
 | `SET_OF_BOOKS_ID` | NUMBER |  | Set of books (11i) |
-| `GL_POSTED_DATE` | DATE |  | GL posted date * |
+| `GL_POSTED_DATE` | DATE |  | GL posted date |
 | `CREATED_BY` | NUMBER |  | Created by |
 | `CREATION_DATE` | DATE |  | Creation date |
 | `LAST_UPDATED_BY` | NUMBER |  | Last updated by |
@@ -713,7 +713,7 @@ Miscellaneous receipt distributions
 | `CASH_RECEIPT_ID` | NUMBER |  | Cash receipt |
 | `MISC_CASH_DISTRIBUTION_ID` | NUMBER |  | Miscellaneous receipt distribution |
 | `CODE_COMBINATION_ID` | NUMBER |  | Account combination ID * |
-| `GL_DATE` | DATE |  | Accounting (GL) date * |
+| `GL_DATE` | DATE |  | Accounting (GL) date |
 | `PERCENT` | NUMBER |  | Percentage * |
 | `COMMENTS` | VARCHAR2 |  | Comments * |
 
@@ -771,8 +771,8 @@ Accounting lines of receipts and adjustments
 | `SOURCE_TYPE` | VARCHAR2 |  | Source type |
 | `SOURCE_ID` | NUMBER |  | Source |
 | `SOURCE_TABLE` | VARCHAR2 |  | Source table |
-| `ACCTD_AMOUNT_CR` | NUMBER |  | Credit amount (ledger currency) * |
-| `ACCTD_AMOUNT_DR` | NUMBER |  | Debit amount (ledger currency) * |
+| `ACCTD_AMOUNT_CR` | NUMBER |  | Credit amount (ledger currency) |
+| `ACCTD_AMOUNT_DR` | NUMBER |  | Debit amount (ledger currency) |
 | `CREATION_DATE` | DATE |  | Creation date |
 | `LAST_UPDATE_DATE` | DATE |  | Last update date |
 
@@ -840,7 +840,7 @@ Receipt methods
 | `PAYMENT_CHANNEL_CODE` | VARCHAR2 |  | Payment channel code |
 | `PRINTED_NAME` | VARCHAR2 |  | Printed name * |
 | `START_DATE` | DATE |  | Start date * |
-| `END_DATE` | DATE |  | End date * |
+| `END_DATE` | DATE |  | End date |
 
 **Related tables**
 
@@ -930,14 +930,14 @@ Standard memo lines
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `TAX_PRODUCT_CATEGORY` | VARCHAR2 |  | Tax product category |
-| `GL_ID_REV` | NUMBER |  | Revenue account * |
-| `MEMO_LINE_ID` | NUMBER |  | Standard memo line * |
-| `ORG_ID` | NUMBER |  | Operating unit (org_id) * |
-| `LINE_TYPE` | VARCHAR2 |  | Line type * |
-| `UNIT_STD_PRICE` | NUMBER |  | Standard unit price * |
-| `UOM_CODE` | VARCHAR2 |  | Unit code * |
-| `START_DATE` | DATE |  | Start date * |
-| `END_DATE` | DATE |  | End date * |
+| `GL_ID_REV` | NUMBER |  | Revenue account |
+| `MEMO_LINE_ID` | NUMBER |  | Standard memo line |
+| `ORG_ID` | NUMBER |  | Operating unit (org_id) |
+| `LINE_TYPE` | VARCHAR2 |  | Line type |
+| `UNIT_STD_PRICE` | NUMBER |  | Standard unit price |
+| `UOM_CODE` | VARCHAR2 |  | Unit code |
+| `START_DATE` | DATE |  | Start date |
+| `END_DATE` | DATE |  | End date |
 
 **Related tables**
 

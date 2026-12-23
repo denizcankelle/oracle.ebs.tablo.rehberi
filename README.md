@@ -41,7 +41,7 @@ Oracle Fusion Cloud ERP ayrı bir programdır; bazı tablo adları benzese de bu
 
 - [Bütün tabloların listesi](https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/tablolar.html): her tablo için ayrı sayfa
 - [Hızlı başlangıç: en çok kullanılan tablolar, bağlanma, temel kavramlar, 11i ve 12 farkları, kod listeleri](ebs/tablolar.md)
-- [Hazır raporlar](ebs/raporlar/README.md): yaşlandırma, açık faturalar, mizan, muavin, stok, açık siparişler, aylık satış, iş emirleri, vergi, duran varlık, ödemeler, yetkiler
+- [Hazır raporlar](ebs/raporlar/README.md): yaşlandırma, açık faturalar, mizan, muavin, stok, açık siparişler, aylık satış, iş emirleri, vergi, duran varlık, ödemeler, yetkiler, kârlılık, stok devir hızı, satınalma performansı, KDV kontrolü
 - [Tablo ilişki şeması](ebs/iliski-semasi.md)
 - [Sık yapılan hatalar](ebs/sik-yapilan-hatalar.md)
 - [Kendi sisteminizle doğrulama](dogrulama/README.md)

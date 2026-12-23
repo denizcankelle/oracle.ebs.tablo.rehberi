@@ -178,7 +178,7 @@ Person types
 |---|---|---|---|
 | `PERSON_TYPE_ID` | NUMBER |  | Person type |
 | `SYSTEM_PERSON_TYPE` | VARCHAR2 |  | System person type (EMP, APL, CWK) |
-| `USER_PERSON_TYPE` | VARCHAR2 |  | Person type name * |
+| `USER_PERSON_TYPE` | VARCHAR2 |  | Person type name |
 | `BUSINESS_GROUP_ID` | NUMBER |  | Business group * |
 | `ACTIVE_FLAG` | VARCHAR2 |  | Active flag * |
 
@@ -240,7 +240,7 @@ Jobs
 | `NAME` | VARCHAR2 |  | Name |
 | `BUSINESS_GROUP_ID` | NUMBER |  | Business group |
 | `DATE_TO` | DATE |  | Valid to |
-| `DATE_FROM` | DATE |  | Valid from * |
+| `DATE_FROM` | DATE |  | Valid from |
 | `JOB_DEFINITION_ID` | NUMBER |  | Job definition segments * |
 | `CREATION_DATE` | DATE |  | Creation date |
 
@@ -277,8 +277,8 @@ Positions
 | `NAME` | VARCHAR2 |  | Name |
 | `BUSINESS_GROUP_ID` | NUMBER |  | Business group * |
 | `JOB_ID` | NUMBER |  | Job (position type) * |
-| `ORGANIZATION_ID` | NUMBER |  | Organization * |
-| `DATE_EFFECTIVE` | DATE |  | Effective from (timestamp) * |
+| `ORGANIZATION_ID` | NUMBER |  | Organization |
+| `DATE_EFFECTIVE` | DATE |  | Effective from (timestamp) |
 | `DATE_END` | DATE |  | End date (record) * |
 
 **Related tables**
@@ -300,10 +300,10 @@ Positions (date-tracked)
 | `EFFECTIVE_END_DATE` | DATE |  | Effective end date |
 | `EFFECTIVE_START_DATE` | DATE |  | Effective start date |
 | `JOB_ID` | NUMBER |  | Job (position type) |
-| `POSITION_ID` | NUMBER |  | Position * |
-| `NAME` | VARCHAR2 |  | Name * |
-| `ORGANIZATION_ID` | NUMBER |  | Organization * |
-| `BUSINESS_GROUP_ID` | NUMBER |  | Business group * |
+| `POSITION_ID` | NUMBER |  | Position |
+| `NAME` | VARCHAR2 |  | Name |
+| `ORGANIZATION_ID` | NUMBER |  | Organization |
+| `BUSINESS_GROUP_ID` | NUMBER |  | Business group |
 
 **Related tables**
 
@@ -323,9 +323,9 @@ Salary proposals
 | `CHANGE_DATE` | DATE |  | Change date |
 | `PROPOSED_SALARY_N` | NUMBER |  | Proposed salary |
 | `APPROVED` | VARCHAR2 |  | Is it approved? |
-| `PAY_PROPOSAL_ID` | NUMBER |  | Salary proposal * |
-| `PROPOSAL_REASON` | VARCHAR2 |  | Reason for the salary change * |
-| `LAST_CHANGE_DATE` | DATE |  | Date of the previous change * |
+| `PAY_PROPOSAL_ID` | NUMBER |  | Salary proposal |
+| `PROPOSAL_REASON` | VARCHAR2 |  | Reason for the salary change |
+| `LAST_CHANGE_DATE` | DATE |  | Date of the previous change |
 | `NEXT_SAL_REVIEW_DATE` | DATE |  | Next salary review date * |
 
 **Related tables**
@@ -393,8 +393,8 @@ Absence types
 
 | Field | Type | Length | Description |
 |---|---|---|---|
-| `ABSENCE_ATTENDANCE_TYPE_ID` | NUMBER |  | Absence attendance type * |
-| `NAME` | VARCHAR2 |  | Name * |
+| `ABSENCE_ATTENDANCE_TYPE_ID` | NUMBER |  | Absence attendance type |
+| `NAME` | VARCHAR2 |  | Name |
 | `ABSENCE_CATEGORY` | VARCHAR2 |  | Absence category * |
 | `BUSINESS_GROUP_ID` | NUMBER |  | Business group * |
 | `DATE_EFFECTIVE` | DATE |  | Effective from (timestamp) * |
@@ -409,9 +409,9 @@ Organization hierarchy elements
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `ORG_STRUCTURE_ELEMENT_ID` | NUMBER |  | Hierarchy element * |
-| `ORG_STRUCTURE_VERSION_ID` | NUMBER |  | Hierarchy version * |
-| `ORGANIZATION_ID_PARENT` | NUMBER |  | Parent organization * |
-| `ORGANIZATION_ID_CHILD` | NUMBER |  | Child organization * |
+| `ORG_STRUCTURE_VERSION_ID` | NUMBER |  | Hierarchy version |
+| `ORGANIZATION_ID_PARENT` | NUMBER |  | Parent organization |
+| `ORGANIZATION_ID_CHILD` | NUMBER |  | Child organization |
 | `BUSINESS_GROUP_ID` | NUMBER |  | Business group * |
 
 ## PER_BUSINESS_GROUPS
@@ -425,7 +425,7 @@ Business groups
 | `NAME` | VARCHAR2 |  | Name |
 | `BUSINESS_GROUP_ID` | NUMBER |  | Business group |
 | `ORGANIZATION_ID` | NUMBER |  | Organization * |
-| `LEGISLATION_CODE` | VARCHAR2 |  | Legislation (country) code * |
+| `LEGISLATION_CODE` | VARCHAR2 |  | Legislation (country) code |
 | `CURRENCY_CODE` | VARCHAR2 |  | Currency * |
 
 **Related tables**
@@ -449,7 +449,7 @@ Payroll definitions
 | `PAYROLL_NAME` | VARCHAR2 |  | Payroll name |
 | `PAYROLL_ID` | NUMBER |  | Payroll |
 | `PERIOD_TYPE` | VARCHAR2 |  | Period type |
-| `BUSINESS_GROUP_ID` | NUMBER |  | Business group * |
+| `BUSINESS_GROUP_ID` | NUMBER |  | Business group |
 
 ## PAY_PAYROLL_ACTIONS
 
@@ -573,8 +573,8 @@ Input values of an element
 | `INPUT_VALUE_ID` | NUMBER |  | Input value |
 | `ELEMENT_TYPE_ID` | NUMBER |  | Element type |
 | `NAME` | VARCHAR2 |  | Name |
-| `UOM` | VARCHAR2 |  | Unit * |
-| `DISPLAY_SEQUENCE` | NUMBER |  | Display order * |
+| `UOM` | VARCHAR2 |  | Unit |
+| `DISPLAY_SEQUENCE` | NUMBER |  | Display order |
 
 ## PAY_RUN_RESULTS
 
@@ -590,7 +590,7 @@ Payroll run results
 | `ASSIGNMENT_ACTION_ID` | NUMBER |  | Assignment action |
 | `ELEMENT_TYPE_ID` | NUMBER |  | Element type |
 | `STATUS` | VARCHAR2 |  | Status * |
-| `SOURCE_ID` | NUMBER |  | Source * |
+| `SOURCE_ID` | NUMBER |  | Source |
 | `SOURCE_TYPE` | VARCHAR2 |  | Source type * |
 
 **Related tables**
@@ -647,8 +647,8 @@ Payroll periods
 | `PERIOD_NAME` | VARCHAR2 |  | Period name |
 | `END_DATE` | DATE |  | End date |
 | `START_DATE` | DATE |  | Start date |
-| `PAYROLL_ID` | NUMBER |  | Payroll * |
+| `PAYROLL_ID` | NUMBER |  | Payroll |
 | `PERIOD_NUM` | NUMBER |  | Period number * |
-| `PERIOD_TYPE` | VARCHAR2 |  | Period type * |
-| `REGULAR_PAYMENT_DATE` | DATE |  | Regular payment date * |
-| `CUT_OFF_DATE` | DATE |  | Cut off date * |
+| `PERIOD_TYPE` | VARCHAR2 |  | Period type |
+| `REGULAR_PAYMENT_DATE` | DATE |  | Regular payment date |
+| `CUT_OFF_DATE` | DATE |  | Cut off date |

@@ -26,7 +26,7 @@ Hesaplanan vergi satırları
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
-| `TAX_LINE_ID` | NUMBER |  | Vergi satırı * |
+| `TAX_LINE_ID` | NUMBER |  | Vergi satırı |
 | `APPLICATION_ID` | NUMBER |  | Uygulama kimliği |
 | `ENTITY_CODE` | VARCHAR2 |  | Belge türü (AP_INVOICES, TRANSACTIONS, PURCHASE_ORDER gibi) |
 | `TAX_RATE` | NUMBER |  | Vergi oranı |
@@ -38,11 +38,11 @@ Hesaplanan vergi satırları
 | `EVENT_CLASS_CODE` | VARCHAR2 |  | Olay sınıfı |
 | `LINE_AMT` | NUMBER |  | Satır tutarı (vergi) |
 | `TAX_AMT` | NUMBER |  | Hesaplanan vergi |
-| `INTERNAL_ORGANIZATION_ID` | NUMBER |  | İç organizasyon * |
-| `TAXABLE_AMT` | NUMBER |  | Vergi matrahı * |
+| `INTERNAL_ORGANIZATION_ID` | NUMBER |  | İç organizasyon |
+| `TAXABLE_AMT` | NUMBER |  | Vergi matrahı |
 | `TAX_AMT_FUNCL_CURR` | NUMBER |  | Hesaplanan vergi (defter para birimi) * |
 | `TAXABLE_AMT_FUNCL_CURR` | NUMBER |  | Vergi matrahı (defter para birimi) * |
-| `TRX_DATE` | DATE |  | Fatura (işlem) tarihi * |
+| `TRX_DATE` | DATE |  | Fatura (işlem) tarihi |
 | `CANCEL_FLAG` | VARCHAR2 |  | İptal mi? * |
 
 **İlişkiler**
@@ -60,11 +60,11 @@ Vergi belirleme etkenleri
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
-| `APPLICATION_ID` | NUMBER |  | Uygulama kimliği * |
-| `ENTITY_CODE` | VARCHAR2 |  | Belge türü kodu (kaynak) * |
+| `APPLICATION_ID` | NUMBER |  | Uygulama kimliği |
+| `ENTITY_CODE` | VARCHAR2 |  | Belge türü kodu (kaynak) |
 | `EVENT_CLASS_CODE` | VARCHAR2 |  | Olay sınıfı * |
-| `TRX_ID` | NUMBER |  | Vergi hesaplanan belge * |
-| `TRX_LINE_ID` | NUMBER |  | Belge satırı * |
+| `TRX_ID` | NUMBER |  | Vergi hesaplanan belge |
+| `TRX_LINE_ID` | NUMBER |  | Belge satırı |
 | `TRX_LEVEL_TYPE` | VARCHAR2 |  | Belge düzeyi * |
 | `INTERNAL_ORGANIZATION_ID` | NUMBER |  | İç organizasyon * |
 | `TRX_NUMBER` | VARCHAR2 |  | Belge numarası * |
@@ -75,7 +75,7 @@ Vergi belirleme etkenleri
 | `PRODUCT_CATEGORY` | VARCHAR2 |  | Ürün kategorisi * |
 | `PRODUCT_TYPE` | VARCHAR2 |  | Ürün türü (mal, hizmet) * |
 | `LINE_INTENDED_USE` | VARCHAR2 |  | Kullanım amacı * |
-| `DEFAULT_TAXATION_COUNTRY` | VARCHAR2 |  | Vergilendirme ülkesi * |
+| `DEFAULT_TAXATION_COUNTRY` | VARCHAR2 |  | Vergilendirme ülkesi |
 | `INPUT_TAX_CLASSIFICATION_CODE` | VARCHAR2 |  | Alış vergi sınıfı * |
 | `OUTPUT_TAX_CLASSIFICATION_CODE` | VARCHAR2 |  | Satış vergi sınıfı * |
 
@@ -103,9 +103,9 @@ Vergi oranları
 | `EFFECTIVE_TO` | DATE |  | Yürürlük bitişi |
 | `ACTIVE_FLAG` | VARCHAR2 |  | Etkin mi? |
 | `SOURCE_ID` | NUMBER |  | Kaynak kayıt |
-| `EFFECTIVE_FROM` | DATE |  | Yürürlük başlangıcı * |
-| `RECOVERY_TYPE_CODE` | VARCHAR2 |  | Vergi indirim türü * |
-| `TAX_REGIME_CODE` | VARCHAR2 |  | Vergi rejimi * |
+| `EFFECTIVE_FROM` | DATE |  | Yürürlük başlangıcı |
+| `RECOVERY_TYPE_CODE` | VARCHAR2 |  | Vergi indirim türü |
+| `TAX_REGIME_CODE` | VARCHAR2 |  | Vergi rejimi |
 | `CREATED_BY` | NUMBER |  | Oluşturan kullanıcı |
 | `CREATION_DATE` | DATE |  | Oluşturulma tarihi |
 | `LAST_UPDATED_BY` | NUMBER |  | Son değiştiren kullanıcı |
@@ -122,8 +122,8 @@ Vergi oranı adları
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `DESCRIPTION` | VARCHAR2 |  | Açıklama * |
-| `TAX_RATE_ID` | NUMBER |  | Vergi oranı kimliği * |
-| `TAX_RATE_NAME` | VARCHAR2 |  | Vergi oranının adı * |
+| `TAX_RATE_ID` | NUMBER |  | Vergi oranı kimliği |
+| `TAX_RATE_NAME` | VARCHAR2 |  | Vergi oranının adı |
 | `LANGUAGE` | VARCHAR2 |  | Dil * |
 
 **İlişkiler**
@@ -142,9 +142,9 @@ Vergi durumları
 |---|---|---|---|
 | `EFFECTIVE_FROM` | DATE |  | Yürürlük başlangıcı * |
 | `EFFECTIVE_TO` | DATE |  | Yürürlük bitişi * |
-| `TAX` | VARCHAR2 |  | Vergi * |
-| `TAX_REGIME_CODE` | VARCHAR2 |  | Vergi rejimi * |
-| `TAX_STATUS_CODE` | VARCHAR2 |  | Vergi durumu * |
+| `TAX` | VARCHAR2 |  | Vergi |
+| `TAX_REGIME_CODE` | VARCHAR2 |  | Vergi rejimi |
+| `TAX_STATUS_CODE` | VARCHAR2 |  | Vergi durumu |
 | `TAX_STATUS_ID` | NUMBER |  | Vergi durumu kaydı * |
 | `CREATED_BY` | NUMBER |  | Oluşturan kullanıcı |
 | `CREATION_DATE` | DATE |  | Oluşturulma tarihi |
@@ -157,14 +157,14 @@ Vergiler
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
-| `TAX_ID` | NUMBER |  | Vergi kimliği * |
-| `TAX` | VARCHAR2 |  | Vergi * |
-| `TAX_REGIME_CODE` | VARCHAR2 |  | Vergi rejimi * |
+| `TAX_ID` | NUMBER |  | Vergi kimliği |
+| `TAX` | VARCHAR2 |  | Vergi |
+| `TAX_REGIME_CODE` | VARCHAR2 |  | Vergi rejimi |
 | `TAX_TYPE_CODE` | VARCHAR2 |  | Vergi türü * |
-| `CONTENT_OWNER_ID` | NUMBER |  | Ayarın sahibi olan taraf * |
+| `CONTENT_OWNER_ID` | NUMBER |  | Ayarın sahibi olan taraf |
 | `TAX_CURRENCY_CODE` | VARCHAR2 |  | Vergi para birimi * |
-| `EFFECTIVE_FROM` | DATE |  | Yürürlük başlangıcı * |
-| `EFFECTIVE_TO` | DATE |  | Yürürlük bitişi * |
+| `EFFECTIVE_FROM` | DATE |  | Yürürlük başlangıcı |
+| `EFFECTIVE_TO` | DATE |  | Yürürlük bitişi |
 
 ## ZX_REGIMES_B
 
@@ -174,11 +174,11 @@ Vergi rejimleri
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
-| `TAX_REGIME_ID` | NUMBER |  | Vergi rejimi kaydı * |
-| `TAX_REGIME_CODE` | VARCHAR2 |  | Vergi rejimi * |
-| `COUNTRY_CODE` | VARCHAR2 |  | Ülke kodu * |
-| `EFFECTIVE_FROM` | DATE |  | Yürürlük başlangıcı * |
-| `EFFECTIVE_TO` | DATE |  | Yürürlük bitişi * |
+| `TAX_REGIME_ID` | NUMBER |  | Vergi rejimi kaydı |
+| `TAX_REGIME_CODE` | VARCHAR2 |  | Vergi rejimi |
+| `COUNTRY_CODE` | VARCHAR2 |  | Ülke kodu |
+| `EFFECTIVE_FROM` | DATE |  | Yürürlük başlangıcı |
+| `EFFECTIVE_TO` | DATE |  | Yürürlük bitişi |
 
 ## ZX_RULES_B
 

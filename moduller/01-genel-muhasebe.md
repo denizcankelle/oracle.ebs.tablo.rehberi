@@ -99,8 +99,8 @@ Defter kümelerine bağlı defterler
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
-| `LEDGER_SET_ID` | NUMBER |  | Defter kümesi * |
-| `LEDGER_ID` | NUMBER |  | Defter * |
+| `LEDGER_SET_ID` | NUMBER |  | Defter kümesi |
+| `LEDGER_ID` | NUMBER |  | Defter |
 | `STATUS_CODE` | VARCHAR2 |  | Durum kodu * |
 
 **İlişkiler**
@@ -321,9 +321,9 @@ Yevmiye kaynakları (Payables, Receivables gibi)
 |---|---|---|---|
 | `JE_SOURCE_NAME` | VARCHAR2 |  | Yevmiye kaynağı (kod) |
 | `USER_JE_SOURCE_NAME` | VARCHAR2 |  | Yevmiye kaynağı adı |
-| `DESCRIPTION` | VARCHAR2 |  | Açıklama * |
-| `JOURNAL_APPROVAL_FLAG` | VARCHAR2 |  | Yevmiye onayı gerekli mi? * |
-| `LANGUAGE` | VARCHAR2 |  | Dil * |
+| `DESCRIPTION` | VARCHAR2 |  | Açıklama |
+| `JOURNAL_APPROVAL_FLAG` | VARCHAR2 |  | Yevmiye onayı gerekli mi? |
+| `LANGUAGE` | VARCHAR2 |  | Dil |
 | `CREATED_BY` | NUMBER |  | Oluşturan kullanıcı |
 | `CREATION_DATE` | DATE |  | Oluşturulma tarihi |
 | `LAST_UPDATED_BY` | NUMBER |  | Son değiştiren kullanıcı |
@@ -341,9 +341,9 @@ Yevmiye kategorileri
 |---|---|---|---|
 | `JE_CATEGORY_NAME` | VARCHAR2 |  | Yevmiye kategorisi (kod) |
 | `USER_JE_CATEGORY_NAME` | VARCHAR2 |  | Yevmiye kategorisi adı |
-| `DESCRIPTION` | VARCHAR2 |  | Açıklama * |
-| `JE_CATEGORY_KEY` | VARCHAR2 |  | Kategori anahtarı * |
-| `LANGUAGE` | VARCHAR2 |  | Dil * |
+| `DESCRIPTION` | VARCHAR2 |  | Açıklama |
+| `JE_CATEGORY_KEY` | VARCHAR2 |  | Kategori anahtarı |
+| `LANGUAGE` | VARCHAR2 |  | Dil |
 | `CREATED_BY` | NUMBER |  | Oluşturan kullanıcı |
 | `CREATION_DATE` | DATE |  | Oluşturulma tarihi |
 | `LAST_UPDATED_BY` | NUMBER |  | Son değiştiren kullanıcı |
@@ -624,7 +624,7 @@ Bütçeler
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
-| `BUDGET_NAME` | VARCHAR2 |  | Bütçe adı * |
+| `BUDGET_NAME` | VARCHAR2 |  | Bütçe adı |
 | `BUDGET_TYPE` | VARCHAR2 |  | Bütçe türü * |
 | `LEDGER_ID` | NUMBER |  | Defter * |
 | `STATUS` | VARCHAR2 |  | Durum * |
@@ -713,7 +713,7 @@ Taahhüt türleri
 | `ENCUMBRANCE_TYPE_ID` | NUMBER |  | Taahhüt türü kimliği |
 | `ENCUMBRANCE_TYPE` | VARCHAR2 |  | Taahhüt türü |
 | `ENABLED_FLAG` | VARCHAR2 |  | Etkin işareti * |
-| `DESCRIPTION` | VARCHAR2 |  | Açıklama * |
+| `DESCRIPTION` | VARCHAR2 |  | Açıklama |
 
 ## GL_BC_PACKETS
 
@@ -777,11 +777,11 @@ Defter erişim kümeleri
 |---|---|---|---|
 | `ACCESS_SET_ID` | NUMBER |  | Defter erişim kümesi |
 | `CHART_OF_ACCOUNTS_ID` | NUMBER |  | Hesap planı |
-| `NAME` | VARCHAR2 |  | Ad * |
-| `DESCRIPTION` | VARCHAR2 |  | Açıklama * |
-| `PERIOD_SET_NAME` | VARCHAR2 |  | Takvim * |
+| `NAME` | VARCHAR2 |  | Ad |
+| `DESCRIPTION` | VARCHAR2 |  | Açıklama |
+| `PERIOD_SET_NAME` | VARCHAR2 |  | Takvim |
 | `ACCOUNTED_PERIOD_TYPE` | VARCHAR2 |  | Defterin dönem türü * |
-| `SECURITY_SEGMENT_CODE` | VARCHAR2 |  | Kısıtlanan segment * |
+| `SECURITY_SEGMENT_CODE` | VARCHAR2 |  | Kısıtlanan segment |
 | `DEFAULT_LEDGER_ID` | NUMBER |  | Varsayılan defter * |
 | `ENABLED_FLAG` | VARCHAR2 |  | Etkin işareti * |
 | `AUTOMATICALLY_CREATED_FLAG` | VARCHAR2 |  | Sistem mi oluşturdu? * |
@@ -798,7 +798,7 @@ Yevmiye satırlarının mutabakatı
 | `JGZZ_RECON_DATE` | DATE |  | Mutabakat tarihi |
 | `JE_HEADER_ID` | NUMBER |  | Yevmiye fişi |
 | `JE_LINE_NUM` | NUMBER |  | Yevmiye satır numarası |
-| `JGZZ_RECON_ID` | NUMBER |  | Mutabakat kaydı * |
+| `JGZZ_RECON_ID` | NUMBER |  | Mutabakat kaydı |
 | `JGZZ_RECON_STATUS` | VARCHAR2 |  | Mutabakat durumu * |
 
 **İlişkiler**
@@ -815,10 +815,10 @@ Dağıtım (allocation) toplu işleri
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
-| `ALLOCATION_BATCH_ID` | NUMBER |  | Dağıtım toplu işi (GL) * |
-| `NAME` | VARCHAR2 |  | Ad * |
-| `CHART_OF_ACCOUNTS_ID` | NUMBER |  | Hesap planı * |
-| `VALIDATION_STATUS` | VARCHAR2 |  | Doğrulama durumu * |
+| `ALLOCATION_BATCH_ID` | NUMBER |  | Dağıtım toplu işi (GL) |
+| `NAME` | VARCHAR2 |  | Ad |
+| `CHART_OF_ACCOUNTS_ID` | NUMBER |  | Hesap planı |
+| `VALIDATION_STATUS` | VARCHAR2 |  | Doğrulama durumu |
 | `ACTUAL_FLAG` | VARCHAR2 |  | Kayıt türü: gerçekleşen, bütçe, taahhüt * |
 | `DESCRIPTION` | VARCHAR2 |  | Açıklama * |
 

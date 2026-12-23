@@ -237,7 +237,7 @@ Application names
 | `APPLICATION_ID` | NUMBER |  | Application |
 | `APPLICATION_NAME` | VARCHAR2 |  | Application name |
 | `LANGUAGE` | VARCHAR2 |  | Language |
-| `DESCRIPTION` | VARCHAR2 |  | Description * |
+| `DESCRIPTION` | VARCHAR2 |  | Description |
 | `CREATION_DATE` | DATE |  | Creation date |
 
 **Related tables**
@@ -395,10 +395,10 @@ Concurrent managers
 | `CONCURRENT_QUEUE_ID` | NUMBER |  | Concurrent queue |
 | `APPLICATION_ID` | NUMBER |  | Application |
 | `CONCURRENT_QUEUE_NAME` | VARCHAR2 |  | Concurrent queue name |
-| `MAX_PROCESSES` | NUMBER |  | Maximum number of processes * |
-| `RUNNING_PROCESSES` | NUMBER |  | Number of running processes * |
+| `MAX_PROCESSES` | NUMBER |  | Maximum number of processes |
+| `RUNNING_PROCESSES` | NUMBER |  | Number of running processes |
 | `ENABLED_FLAG` | VARCHAR2 |  | Enabled flag * |
-| `CONTROL_CODE` | VARCHAR2 |  | Control code * |
+| `CONTROL_CODE` | VARCHAR2 |  | Control code |
 | `NODE_NAME` | VARCHAR2 |  | Node name * |
 
 **Related tables**
@@ -546,7 +546,7 @@ Profile option names
 | `PROFILE_OPTION_NAME` | VARCHAR2 |  | Profile option name |
 | `USER_PROFILE_OPTION_NAME` | VARCHAR2 |  | User profile option name |
 | `LANGUAGE` | VARCHAR2 |  | Language |
-| `DESCRIPTION` | VARCHAR2 |  | Description * |
+| `DESCRIPTION` | VARCHAR2 |  | Description |
 
 ## FND_PROFILE_OPTION_VALUES
 
@@ -609,7 +609,7 @@ Lookup types
 |---|---|---|---|
 | `APPLICATION_ID` | NUMBER |  | Application |
 | `LOOKUP_TYPE` | VARCHAR2 |  | Lookup type |
-| `VIEW_APPLICATION_ID` | NUMBER |  | View application * |
+| `VIEW_APPLICATION_ID` | NUMBER |  | View application |
 
 **Related tables**
 
@@ -775,7 +775,7 @@ Key flexfield structures
 | `APPLICATION_ID` | NUMBER |  | Application |
 | `CONCATENATED_SEGMENT_DELIMITER` | VARCHAR2 |  | Concatenated segment delimiter |
 | `ID_FLEX_CODE` | VARCHAR2 |  | Key flexfield code |
-| `ID_FLEX_STRUCTURE_CODE` | VARCHAR2 |  | Flexfield structure code * |
+| `ID_FLEX_STRUCTURE_CODE` | VARCHAR2 |  | Flexfield structure code |
 
 **Related tables**
 
@@ -845,7 +845,7 @@ Descriptive flexfields
 | `APPLICATION_TABLE_NAME` | VARCHAR2 |  | Application table name |
 | `CONTEXT_COLUMN_NAME` | VARCHAR2 |  | Context column name |
 | `DESCRIPTIVE_FLEXFIELD_NAME` | VARCHAR2 |  | Descriptive flexfield name |
-| `CONTEXT_REQUIRED_FLAG` | VARCHAR2 |  | Is the context required? * |
+| `CONTEXT_REQUIRED_FLAG` | VARCHAR2 |  | Is the context required? |
 | `PROTECTED_FLAG` | VARCHAR2 |  | Protected flag * |
 
 **Related tables**
@@ -869,9 +869,9 @@ Descriptive flexfield segments
 | `APPLICATION_ID` | NUMBER |  | Application |
 | `DESCRIPTIVE_FLEX_CONTEXT_CODE` | VARCHAR2 |  | Descriptive flexfield context code |
 | `FLEX_VALUE_SET_ID` | NUMBER |  | Value set |
-| `COLUMN_SEQ_NUM` | NUMBER |  | Column sequence * |
-| `REQUIRED_FLAG` | VARCHAR2 |  | Required flag * |
-| `SRW_PARAM` | VARCHAR2 |  | Report parameter name * |
+| `COLUMN_SEQ_NUM` | NUMBER |  | Column sequence |
+| `REQUIRED_FLAG` | VARCHAR2 |  | Required flag |
+| `SRW_PARAM` | VARCHAR2 |  | Report parameter name |
 
 **Related tables**
 
@@ -911,7 +911,7 @@ Menus
 |---|---|---|---|
 | `MENU_ID` | NUMBER |  | Menu |
 | `MENU_NAME` | VARCHAR2 |  | Menu name |
-| `TYPE` | VARCHAR2 |  | Type * |
+| `TYPE` | VARCHAR2 |  | Type |
 
 ## FND_MENU_ENTRIES
 
@@ -924,8 +924,8 @@ Menu entries
 | `MENU_ID` | NUMBER |  | Menu |
 | `FUNCTION_ID` | NUMBER |  | Function |
 | `SUB_MENU_ID` | NUMBER |  | Sub menu |
-| `ENTRY_SEQUENCE` | NUMBER |  | Menu order * |
-| `GRANT_FLAG` | VARCHAR2 |  | Is access granted? * |
+| `ENTRY_SEQUENCE` | NUMBER |  | Menu order |
+| `GRANT_FLAG` | VARCHAR2 |  | Is access granted? |
 
 **Related tables**
 
@@ -949,7 +949,7 @@ Form functions
 | `FUNCTION_ID` | NUMBER |  | Function |
 | `FUNCTION_NAME` | VARCHAR2 |  | Function name |
 | `FORM_ID` | NUMBER |  | Form |
-| `TYPE` | VARCHAR2 |  | Type * |
+| `TYPE` | VARCHAR2 |  | Type |
 | `CREATED_BY` | NUMBER |  | Created by |
 | `CREATION_DATE` | DATE |  | Creation date |
 | `LAST_UPDATED_BY` | NUMBER |  | Last updated by |
@@ -1125,8 +1125,8 @@ Login records
 | `END_TIME` | DATE |  | End time |
 | `LOGIN_ID` | NUMBER |  | Login |
 | `LOGIN_TYPE` | VARCHAR2 |  | Login type |
-| `PID` | VARCHAR2 |  | Process number (Oracle) * |
-| `SPID` | VARCHAR2 |  | Process number on the server * |
+| `PID` | VARCHAR2 |  | Process number (Oracle) |
+| `SPID` | VARCHAR2 |  | Process number on the server |
 
 **Related tables**
 
@@ -1142,8 +1142,8 @@ System log messages
 
 | Field | Type | Length | Description |
 |---|---|---|---|
-| `LOG_SEQUENCE` | NUMBER |  | Log sequence * |
-| `TIMESTAMP` | DATE |  | Time * |
+| `LOG_SEQUENCE` | NUMBER |  | Log sequence |
+| `TIMESTAMP` | DATE |  | Time |
 | `MODULE` | VARCHAR2 |  | Program module * |
 | `LOG_LEVEL` | NUMBER |  | Log level * |
 | `MESSAGE_TEXT` | VARCHAR2 |  | Message text * |
@@ -1253,11 +1253,11 @@ Server nodes
 | `SERVER_ADDRESS` | VARCHAR2 |  | Server address |
 | `WEBHOST` | VARCHAR2 |  | Web host name |
 | `NODE_ID` | NUMBER |  | Node ID * |
-| `SUPPORT_CP` | VARCHAR2 |  | Concurrent processing server? * |
-| `SUPPORT_WEB` | VARCHAR2 |  | Web server? * |
-| `SUPPORT_ADMIN` | VARCHAR2 |  | Administration server? * |
-| `SUPPORT_DB` | VARCHAR2 |  | Database server? * |
-| `STATUS` | VARCHAR2 |  | Status * |
+| `SUPPORT_CP` | VARCHAR2 |  | Concurrent processing server? |
+| `SUPPORT_WEB` | VARCHAR2 |  | Web server? |
+| `SUPPORT_ADMIN` | VARCHAR2 |  | Administration server? |
+| `SUPPORT_DB` | VARCHAR2 |  | Database server? |
+| `STATUS` | VARCHAR2 |  | Status |
 
 ## XDO_TEMPLATES_B
 
@@ -1269,11 +1269,11 @@ BI Publisher templates
 
 | Field | Type | Length | Description |
 |---|---|---|---|
-| `APPLICATION_SHORT_NAME` | VARCHAR2 |  | Application short name * |
-| `DATA_SOURCE_CODE` | VARCHAR2 |  | Data definition code * |
-| `TEMPLATE_CODE` | VARCHAR2 |  | Template code * |
-| `TEMPLATE_ID` | NUMBER |  | Template * |
-| `TEMPLATE_TYPE_CODE` | VARCHAR2 |  | Template type * |
+| `APPLICATION_SHORT_NAME` | VARCHAR2 |  | Application short name |
+| `DATA_SOURCE_CODE` | VARCHAR2 |  | Data definition code |
+| `TEMPLATE_CODE` | VARCHAR2 |  | Template code |
+| `TEMPLATE_ID` | NUMBER |  | Template |
+| `TEMPLATE_TYPE_CODE` | VARCHAR2 |  | Template type |
 | `CREATED_BY` | NUMBER |  | Created by |
 | `CREATION_DATE` | DATE |  | Creation date |
 | `LAST_UPDATE_DATE` | DATE |  | Last update date |
@@ -1399,7 +1399,7 @@ Applied patches
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `BUG_ID` | NUMBER |  | Patch record |
-| `BUG_NUMBER` | VARCHAR2 |  | Patch (bug) number * |
+| `BUG_NUMBER` | VARCHAR2 |  | Patch (bug) number |
 | `APPLICATION_SHORT_NAME` | VARCHAR2 |  | Application short name * |
 | `LANGUAGE` | VARCHAR2 |  | Language * |
 | `CREATION_DATE` | DATE |  | Creation date |

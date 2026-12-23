@@ -253,7 +253,7 @@ Satınalma siparişi ve sözleşme başlıkları
 | `NOTE_TO_VENDOR` | VARCHAR2 |  | Tedarikçiye not |
 | `PAY_ON_CODE` | VARCHAR2 |  | Otomatik fatura koşulu |
 | `RATE_TYPE` | VARCHAR2 |  | Oran türü |
-| `WF_ITEM_TYPE` | VARCHAR2 |  | İş akışı kaydının türü * |
+| `WF_ITEM_TYPE` | VARCHAR2 |  | İş akışı kaydının türü |
 | `SEGMENT1` | VARCHAR2 |  | Sipariş veya sözleşme numarası |
 | `CREATED_BY` | NUMBER |  | Oluşturan kullanıcı |
 | `CREATION_DATE` | DATE |  | Oluşturulma tarihi |
@@ -312,7 +312,7 @@ Satınalma siparişi satırları
 | `ORDER_TYPE_LOOKUP_CODE` | VARCHAR2 |  | Belge türü (sipariş veya talep) |
 | `CANCELLED_BY` | NUMBER |  | İptal eden * |
 | `CANCEL_DATE` | DATE |  | İptal günü * |
-| `EXPIRATION_DATE` | DATE |  | Son geçerlilik tarihi * |
+| `EXPIRATION_DATE` | DATE |  | Son geçerlilik tarihi |
 | `START_DATE` | DATE |  | Başlangıç tarihi * |
 | `CREATION_DATE` | DATE |  | Oluşturulma tarihi |
 | `LAST_UPDATED_BY` | NUMBER |  | Son değiştiren kullanıcı |
@@ -598,7 +598,7 @@ Satınalma belge türleri
 | `DOCUMENT_TYPE_CODE` | VARCHAR2 |  | Belge türü (PO, PA, REQUISITION) |
 | `LANGUAGE` | VARCHAR2 |  | Dil |
 | `ORG_ID` | NUMBER |  | Faaliyet birimi (org_id) |
-| `TYPE_NAME` | VARCHAR2 |  | Tür adı * |
+| `TYPE_NAME` | VARCHAR2 |  | Tür adı |
 
 **İlişkiler**
 
@@ -872,8 +872,8 @@ Satınalma aktarım hataları
 |---|---|---|---|
 | `ERROR_MESSAGE` | VARCHAR2 |  | Hata mesajı |
 | `INTERFACE_LINE_ID` | NUMBER |  | Aktarım satırı * |
-| `INTERFACE_TRANSACTION_ID` | NUMBER |  | Aktarım hareketi * |
-| `INTERFACE_TYPE` | VARCHAR2 |  | Aktarım türü * |
+| `INTERFACE_TRANSACTION_ID` | NUMBER |  | Aktarım hareketi |
+| `INTERFACE_TYPE` | VARCHAR2 |  | Aktarım türü |
 | `INTERFACE_HEADER_ID` | NUMBER |  | Aktarım başlığı * |
 | `COLUMN_NAME` | VARCHAR2 |  | Sütun adı * |
 | `ERROR_MESSAGE_NAME` | VARCHAR2 |  | Hata mesajının kodu * |
@@ -896,7 +896,7 @@ Satınalma ayarları
 | `ACCRUED_CODE_COMBINATION_ID` | NUMBER |  | Tahakkuk eden borçlar hesabı * |
 | `MANUAL_PO_NUM_TYPE` | VARCHAR2 |  | Elle verilen sipariş numarası türü * |
 | `MANUAL_REQ_NUM_TYPE` | VARCHAR2 |  | Elle verilen talep numarası türü * |
-| `ORDER_SOURCE_ID` | NUMBER |  | Sipariş kaynağı * |
+| `ORDER_SOURCE_ID` | NUMBER |  | Sipariş kaynağı |
 
 **İlişkiler**
 
@@ -1069,7 +1069,7 @@ Mal kabul aktarım satırları
 | `TRANSACTION_STATUS_CODE` | VARCHAR2 |  | Hareket durumu |
 | `TRANSACTION_TYPE` | VARCHAR2 |  | Hareket türü |
 | `WIP_ENTITY_ID` | NUMBER |  | İş emri |
-| `INTERFACE_TRANSACTION_ID` | NUMBER |  | Aktarım hareketi * |
+| `INTERFACE_TRANSACTION_ID` | NUMBER |  | Aktarım hareketi |
 | `CREATION_DATE` | DATE |  | Oluşturulma tarihi |
 
 **İlişkiler**

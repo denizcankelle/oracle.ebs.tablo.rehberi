@@ -286,7 +286,7 @@ Accounting event types
 | `APPLICATION_ID` | NUMBER |  | Application |
 | `NAME` | VARCHAR2 |  | Name |
 | `ENTITY_CODE` | VARCHAR2 |  | Entity code (kind of source document) |
-| `EVENT_CLASS_CODE` | VARCHAR2 |  | Event class * |
+| `EVENT_CLASS_CODE` | VARCHAR2 |  | Event class |
 
 **Related tables**
 

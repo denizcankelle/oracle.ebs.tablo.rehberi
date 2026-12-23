@@ -49,7 +49,7 @@ Tedarik kuralı atamaları
 | `ASSIGNMENT_SET_ID` | NUMBER |  | Atama kümesi |
 | `INVENTORY_ITEM_ID` | NUMBER |  | Stok kimliği |
 | `ASSIGNMENT_ID` | NUMBER |  | Atama kimliği * |
-| `ASSIGNMENT_TYPE` | VARCHAR2 |  | Atama türü * |
+| `ASSIGNMENT_TYPE` | VARCHAR2 |  | Atama türü |
 | `SOURCING_RULE_TYPE` | VARCHAR2 |  | Tedarik kuralı türü * |
 | `CATEGORY_ID` | NUMBER |  | Kategori * |
 | `CATEGORY_SET_ID` | NUMBER |  | Kategori kümesi * |
@@ -90,8 +90,8 @@ Tedarik kuralının alan organizasyonu
 | `SR_RECEIPT_ID` | NUMBER |  | Alan organizasyon kaydı |
 | `SOURCING_RULE_ID` | NUMBER |  | Tedarik kuralı |
 | `RECEIPT_ORGANIZATION_ID` | NUMBER |  | Malı alan organizasyon |
-| `EFFECTIVE_DATE` | DATE |  | Yürürlük tarihi * |
-| `DISABLE_DATE` | DATE |  | Devre dışı kalma tarihi * |
+| `EFFECTIVE_DATE` | DATE |  | Yürürlük tarihi |
+| `DISABLE_DATE` | DATE |  | Devre dışı kalma tarihi |
 
 **İlişkiler**
 
@@ -111,12 +111,12 @@ Tedarik kuralının kaynağı
 | `SR_RECEIPT_ID` | NUMBER |  | Alan organizasyon kaydı |
 | `SOURCE_ORGANIZATION_ID` | NUMBER |  | Kaynak organizasyon |
 | `SR_SOURCE_ID` | NUMBER |  | Tedarik kaynağı kaydı * |
-| `SOURCE_TYPE` | VARCHAR2 |  | Kaynak türü (belge) * |
-| `VENDOR_ID` | NUMBER |  | Tedarikçi * |
+| `SOURCE_TYPE` | VARCHAR2 |  | Kaynak türü (belge) |
+| `VENDOR_ID` | NUMBER |  | Tedarikçi |
 | `VENDOR_SITE_ID` | NUMBER |  | Tedarikçi adresi * |
-| `ALLOCATION_PERCENT` | NUMBER |  | Pay yüzdesi * |
-| `RANK` | NUMBER |  | Öncelik sırası * |
-| `SHIP_METHOD` | VARCHAR2 |  | Taşıma yöntemi * |
+| `ALLOCATION_PERCENT` | NUMBER |  | Pay yüzdesi |
+| `RANK` | NUMBER |  | Öncelik sırası |
+| `SHIP_METHOD` | VARCHAR2 |  | Taşıma yöntemi |
 
 **İlişkiler**
 
@@ -216,11 +216,11 @@ Ana çizelge kayıtları
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
-| `MPS_TRANSACTION_ID` | NUMBER |  | Çizelge kaydı * |
-| `SCHEDULE_DESIGNATOR` | VARCHAR2 |  | Çizelge adı * |
-| `ORGANIZATION_ID` | NUMBER |  | Organizasyon * |
+| `MPS_TRANSACTION_ID` | NUMBER |  | Çizelge kaydı |
+| `SCHEDULE_DESIGNATOR` | VARCHAR2 |  | Çizelge adı |
+| `ORGANIZATION_ID` | NUMBER |  | Organizasyon |
 | `INVENTORY_ITEM_ID` | NUMBER |  | Stok kimliği * |
-| `SCHEDULE_LEVEL` | NUMBER |  | Çizelge düzeyi * |
+| `SCHEDULE_LEVEL` | NUMBER |  | Çizelge düzeyi |
 | `SCHEDULE_DATE` | DATE |  | Çizelge tarihi * |
 | `SCHEDULE_QUANTITY` | NUMBER |  | Çizelge miktarı * |
 | `ORIGINAL_SCHEDULE_QUANTITY` | NUMBER |  | İlk çizelge miktarı * |

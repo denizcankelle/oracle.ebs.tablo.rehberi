@@ -58,7 +58,7 @@ Items (by inventory organization)
 | `INVENTORY_ASSET_FLAG` | VARCHAR2 |  | Is its value tracked? |
 | `PLANNER_CODE` | VARCHAR2 |  | Planner code |
 | `SOURCE_ORGANIZATION_ID` | NUMBER |  | Source organization |
-| `EXPENSE_ACCOUNT` | NUMBER |  | Expense account * |
+| `EXPENSE_ACCOUNT` | NUMBER |  | Expense account |
 | `SEGMENT1` | VARCHAR2 |  | Item number (when set up as one segment) |
 | `CREATED_BY` | NUMBER |  | Created by |
 | `CREATION_DATE` | DATE |  | Creation date |
@@ -197,8 +197,8 @@ Stock locators
 | `PROJECT_ID` | NUMBER |  | Project |
 | `STATUS_ID` | NUMBER |  | Status |
 | `SEGMENT1` | VARCHAR2 |  | First segment |
-| `SEGMENT2` | VARCHAR2 |  | Second segment * |
-| `SEGMENT3` | VARCHAR2 |  | Third segment * |
+| `SEGMENT2` | VARCHAR2 |  | Second segment |
+| `SEGMENT3` | VARCHAR2 |  | Third segment |
 
 **Related tables**
 
@@ -239,7 +239,7 @@ Categories
 |---|---|---|---|
 | `CATEGORY_ID` | NUMBER |  | Category |
 | `STRUCTURE_ID` | NUMBER |  | Structure |
-| `DISABLE_DATE` | DATE |  | Disable date * |
+| `DISABLE_DATE` | DATE |  | Disable date |
 | `ENABLED_FLAG` | VARCHAR2 |  | Enabled flag * |
 | `SEGMENT1` | VARCHAR2 |  | First segment |
 | `SEGMENT2` | VARCHAR2 |  | Second segment |
@@ -278,10 +278,10 @@ Category sets
 |---|---|---|---|
 | `CATEGORY_SET_ID` | NUMBER |  | Category set |
 | `STRUCTURE_ID` | NUMBER |  | Structure |
-| `DEFAULT_CATEGORY_ID` | NUMBER |  | Default category * |
-| `VALIDATE_FLAG` | VARCHAR2 |  | Is the category list enforced? * |
+| `DEFAULT_CATEGORY_ID` | NUMBER |  | Default category |
+| `VALIDATE_FLAG` | VARCHAR2 |  | Is the category list enforced? |
 | `CONTROL_LEVEL` | NUMBER |  | Control level (1 master, 2 organization) * |
-| `MULT_ITEM_CAT_ASSIGN_FLAG` | VARCHAR2 |  | Can an item have several categories? * |
+| `MULT_ITEM_CAT_ASSIGN_FLAG` | VARCHAR2 |  | Can an item have several categories? |
 
 ## MTL_CATEGORY_SETS_TL
 
@@ -295,7 +295,7 @@ Category set names
 |---|---|---|---|
 | `CATEGORY_SET_ID` | NUMBER |  | Category set |
 | `CATEGORY_SET_NAME` | VARCHAR2 |  | Category set name |
-| `DESCRIPTION` | VARCHAR2 |  | Description * |
+| `DESCRIPTION` | VARCHAR2 |  | Description |
 | `LANGUAGE` | VARCHAR2 |  | Language * |
 
 **Related tables**
@@ -331,8 +331,8 @@ Item status codes
 
 | Field | Type | Length | Description |
 |---|---|---|---|
-| `INVENTORY_ITEM_STATUS_CODE` | VARCHAR2 |  | Inventory item status * |
-| `INVENTORY_ITEM_STATUS_CODE_TL` | VARCHAR2 |  | Item status name * |
+| `INVENTORY_ITEM_STATUS_CODE` | VARCHAR2 |  | Inventory item status |
+| `INVENTORY_ITEM_STATUS_CODE_TL` | VARCHAR2 |  | Item status name |
 | `DESCRIPTION` | VARCHAR2 |  | Description * |
 | `LANGUAGE` | VARCHAR2 |  | Language * |
 
@@ -481,8 +481,8 @@ Units of measure
 | `UOM_CODE` | VARCHAR2 |  | Unit code |
 | `UNIT_OF_MEASURE` | VARCHAR2 |  | Unit of measure |
 | `LANGUAGE` | VARCHAR2 |  | Language |
-| `BASE_UOM_FLAG` | VARCHAR2 |  | Is it the base unit of the class? * |
-| `DESCRIPTION` | VARCHAR2 |  | Description * |
+| `BASE_UOM_FLAG` | VARCHAR2 |  | Is it the base unit of the class? |
+| `DESCRIPTION` | VARCHAR2 |  | Description |
 | `CREATED_BY` | NUMBER |  | Created by |
 | `CREATION_DATE` | DATE |  | Creation date |
 
@@ -517,7 +517,7 @@ Unit classes
 
 | Field | Type | Length | Description |
 |---|---|---|---|
-| `UOM_CLASS` | VARCHAR2 |  | Unit class * |
+| `UOM_CLASS` | VARCHAR2 |  | Unit class |
 | `UOM_CLASS_TL` | VARCHAR2 |  | Unit class name * |
 | `DESCRIPTION` | VARCHAR2 |  | Description * |
 | `DISABLE_DATE` | DATE |  | Disable date * |
@@ -552,9 +552,9 @@ Subinventory settings of an item (min, max)
 
 | Field | Type | Length | Description |
 |---|---|---|---|
-| `INVENTORY_ITEM_ID` | NUMBER |  | Inventory item ID * |
+| `INVENTORY_ITEM_ID` | NUMBER |  | Inventory item ID |
 | `ORGANIZATION_ID` | NUMBER |  | Organization * |
-| `SECONDARY_INVENTORY` | VARCHAR2 |  | Subinventory (setup) * |
+| `SECONDARY_INVENTORY` | VARCHAR2 |  | Subinventory (setup) |
 | `MIN_MINMAX_QUANTITY` | NUMBER |  | Minimum quantity (min-max) * |
 | `MAX_MINMAX_QUANTITY` | NUMBER |  | Maximum quantity (min-max) * |
 | `MINIMUM_ORDER_QUANTITY` | NUMBER |  | Minimum order quantity * |

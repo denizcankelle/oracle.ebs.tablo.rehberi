@@ -38,7 +38,7 @@
 | `ASSET_CODE_COMBINATION_ID` | NUMBER |  | Varlık hesabı |
 | `BANK_ACCOUNT_NAME_ALT` | VARCHAR2 |  | Banka hesabı diğer adı |
 | `MASKED_IBAN` | VARCHAR2 |  | Maskeli IBAN |
-| `ACCOUNT_OWNER_PARTY_ID` | NUMBER |  | Hesap sahibinin taraf kimliği * |
+| `ACCOUNT_OWNER_PARTY_ID` | NUMBER |  | Hesap sahibinin taraf kimliği |
 | `CREATED_BY` | NUMBER |  | Oluşturan kullanıcı |
 | `CREATION_DATE` | DATE |  | Oluşturulma tarihi |
 | `LAST_UPDATED_BY` | NUMBER |  | Son değiştiren kullanıcı |
@@ -68,10 +68,10 @@ Banka hesabının faaliyet birimlerinde kullanımı
 | `ORG_ID` | NUMBER |  | Faaliyet birimi (org_id) |
 | `AP_USE_ENABLE_FLAG` | VARCHAR2 |  | Borçlarda kullanılabilir mi? |
 | `AR_USE_ENABLE_FLAG` | VARCHAR2 |  | Alacaklarda kullanılabilir mi? |
-| `LEGAL_ENTITY_ID` | NUMBER |  | Tüzel kişi * |
-| `PAY_USE_ENABLE_FLAG` | VARCHAR2 |  | Bordroda kullanılabilir mi? * |
-| `XTR_USE_ENABLE_FLAG` | VARCHAR2 |  | Hazinede kullanılabilir mi? * |
-| `END_DATE` | DATE |  | Bitiş tarihi * |
+| `LEGAL_ENTITY_ID` | NUMBER |  | Tüzel kişi |
+| `PAY_USE_ENABLE_FLAG` | VARCHAR2 |  | Bordroda kullanılabilir mi? |
+| `XTR_USE_ENABLE_FLAG` | VARCHAR2 |  | Hazinede kullanılabilir mi? |
+| `END_DATE` | DATE |  | Bitiş tarihi |
 
 **İlişkiler**
 
@@ -121,7 +121,7 @@ Banka hesabının muhasebe hesapları
 | `UNIDENTIFIED_CCID` | NUMBER |  | Kime ait olduğu bilinmeyen tahsilat hesabı |
 | `XTR_ASSET_CCID` | NUMBER |  | Hazine varlık hesabı |
 | `BANK_ERRORS_CCID` | NUMBER |  | Banka hataları hesabı * |
-| `CASH_CLEARING_CCID` | NUMBER |  | Yoldaki para (geçici) hesabı * |
+| `CASH_CLEARING_CCID` | NUMBER |  | Yoldaki para (geçici) hesabı |
 | `FUTURE_DATED_PAYMENT_CCID` | NUMBER |  | Vadeli ödeme hesabı * |
 
 **İlişkiler**
@@ -200,8 +200,8 @@ Ekstre satırlarının mutabakatı
 | `REFERENCE_TYPE` | VARCHAR2 |  | Referans türü |
 | `CURRENT_RECORD_FLAG` | VARCHAR2 |  | Son durum kaydı mı? |
 | `STATUS_FLAG` | VARCHAR2 |  | Durum işareti |
-| `AUTO_RECONCILED_FLAG` | VARCHAR2 |  | Otomatik mi eşleşti? * |
-| `REQUEST_ID` | NUMBER |  | Eşzamanlı istek * |
+| `AUTO_RECONCILED_FLAG` | VARCHAR2 |  | Otomatik mi eşleşti? |
+| `REQUEST_ID` | NUMBER |  | Eşzamanlı istek |
 | `CREATION_DATE` | DATE |  | Oluşturulma tarihi |
 
 **İlişkiler**
@@ -221,11 +221,11 @@ Ekstre aktarım başlıkları
 | `BANK_ACCOUNT_NUM` | VARCHAR2 |  | Banka hesap numarası |
 | `CURRENCY_CODE` | VARCHAR2 |  | Para birimi |
 | `STATEMENT_NUMBER` | VARCHAR2 |  | Ekstre numarası |
-| `STATEMENT_DATE` | DATE |  | Ekstre tarihi * |
-| `CONTROL_BEGIN_BALANCE` | NUMBER |  | Ekstre açılış bakiyesi * |
-| `CONTROL_END_BALANCE` | NUMBER |  | Ekstre kapanış bakiyesi * |
-| `RECORD_STATUS_FLAG` | VARCHAR2 |  | Aktarım durumu * |
-| `ORG_ID` | NUMBER |  | Faaliyet birimi (org_id) * |
+| `STATEMENT_DATE` | DATE |  | Ekstre tarihi |
+| `CONTROL_BEGIN_BALANCE` | NUMBER |  | Ekstre açılış bakiyesi |
+| `CONTROL_END_BALANCE` | NUMBER |  | Ekstre kapanış bakiyesi |
+| `RECORD_STATUS_FLAG` | VARCHAR2 |  | Aktarım durumu |
+| `ORG_ID` | NUMBER |  | Faaliyet birimi (org_id) |
 
 **İlişkiler**
 
@@ -244,14 +244,14 @@ Ekstre aktarım satırları
 |---|---|---|---|
 | `BANK_ACCOUNT_NUM` | VARCHAR2 |  | Banka hesap numarası * |
 | `STATEMENT_NUMBER` | VARCHAR2 |  | Ekstre numarası * |
-| `LINE_NUMBER` | NUMBER |  | Satır no * |
-| `TRX_DATE` | DATE |  | Fatura (işlem) tarihi * |
-| `TRX_CODE` | VARCHAR2 |  | Banka hareket kodu * |
+| `LINE_NUMBER` | NUMBER |  | Satır no |
+| `TRX_DATE` | DATE |  | Fatura (işlem) tarihi |
+| `TRX_CODE` | VARCHAR2 |  | Banka hareket kodu |
 | `EFFECTIVE_DATE` | DATE |  | Yürürlük tarihi * |
-| `TRX_TEXT` | VARCHAR2 |  | Hareket açıklaması * |
+| `TRX_TEXT` | VARCHAR2 |  | Hareket açıklaması |
 | `INVOICE_TEXT` | VARCHAR2 |  | Bankanın verdiği fatura numarası * |
 | `CUSTOMER_TEXT` | VARCHAR2 |  | Bankanın verdiği müşteri adı * |
-| `AMOUNT` | NUMBER |  | Tutar * |
+| `AMOUNT` | NUMBER |  | Tutar |
 | `CURRENCY_CODE` | VARCHAR2 |  | Para birimi * |
 | `BANK_TRX_NUMBER` | VARCHAR2 |  | Banka hareket numarası * |
 
@@ -273,7 +273,7 @@ Ekstre aktarım satırları
 | `PAYMENT_DOCUMENT_NAME` | VARCHAR2 |  | Ödeme belgesi adı |
 | `ATTRIBUTE_CATEGORY` | VARCHAR2 |  | Açıklayıcı alan bağlamı * |
 | `FORMAT_CODE` | VARCHAR2 |  | Biçim kodu * |
-| `INTERNAL_BANK_ACCOUNT_ID` | NUMBER |  | Şirketin banka hesabı * |
+| `INTERNAL_BANK_ACCOUNT_ID` | NUMBER |  | Şirketin banka hesabı |
 | `FIRST_AVAILABLE_DOCUMENT_NUM` | NUMBER |  | İlk kullanılabilir çek numarası * |
 | `LAST_AVAILABLE_DOCUMENT_NUMBER` | NUMBER |  | Son kullanılabilir çek numarası * |
 | `INACTIVE_DATE` | DATE |  | Pasif olma tarihi * |

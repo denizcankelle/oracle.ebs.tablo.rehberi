@@ -178,7 +178,7 @@ Kişi türleri
 |---|---|---|---|
 | `PERSON_TYPE_ID` | NUMBER |  | Kişi türü |
 | `SYSTEM_PERSON_TYPE` | VARCHAR2 |  | Sistemdeki kişi türü (EMP, APL, CWK) |
-| `USER_PERSON_TYPE` | VARCHAR2 |  | Kişi türü adı * |
+| `USER_PERSON_TYPE` | VARCHAR2 |  | Kişi türü adı |
 | `BUSINESS_GROUP_ID` | NUMBER |  | İş grubu * |
 | `ACTIVE_FLAG` | VARCHAR2 |  | Etkin mi? * |
 
@@ -240,7 +240,7 @@ Kişi telefonları
 | `NAME` | VARCHAR2 |  | Ad |
 | `BUSINESS_GROUP_ID` | NUMBER |  | İş grubu |
 | `DATE_TO` | DATE |  | Geçerlilik bitişi |
-| `DATE_FROM` | DATE |  | Geçerlilik başlangıcı * |
+| `DATE_FROM` | DATE |  | Geçerlilik başlangıcı |
 | `JOB_DEFINITION_ID` | NUMBER |  | İş tanımı segmentleri * |
 | `CREATION_DATE` | DATE |  | Oluşturulma tarihi |
 
@@ -277,8 +277,8 @@ Pozisyonlar
 | `NAME` | VARCHAR2 |  | Ad |
 | `BUSINESS_GROUP_ID` | NUMBER |  | İş grubu * |
 | `JOB_ID` | NUMBER |  | İş * |
-| `ORGANIZATION_ID` | NUMBER |  | Organizasyon * |
-| `DATE_EFFECTIVE` | DATE |  | Yürürlük başlangıç anı * |
+| `ORGANIZATION_ID` | NUMBER |  | Organizasyon |
+| `DATE_EFFECTIVE` | DATE |  | Yürürlük başlangıç anı |
 | `DATE_END` | DATE |  | Bitiş tarihi (kayıt) * |
 
 **İlişkiler**
@@ -300,10 +300,10 @@ Pozisyonlar (tarih geçmişli)
 | `EFFECTIVE_END_DATE` | DATE |  | Geçerlilik bitiş tarihi |
 | `EFFECTIVE_START_DATE` | DATE |  | Geçerlilik başlangıç tarihi |
 | `JOB_ID` | NUMBER |  | İş |
-| `POSITION_ID` | NUMBER |  | Pozisyon * |
-| `NAME` | VARCHAR2 |  | Ad * |
-| `ORGANIZATION_ID` | NUMBER |  | Organizasyon * |
-| `BUSINESS_GROUP_ID` | NUMBER |  | İş grubu * |
+| `POSITION_ID` | NUMBER |  | Pozisyon |
+| `NAME` | VARCHAR2 |  | Ad |
+| `ORGANIZATION_ID` | NUMBER |  | Organizasyon |
+| `BUSINESS_GROUP_ID` | NUMBER |  | İş grubu |
 
 **İlişkiler**
 
@@ -323,9 +323,9 @@ Maaş önerileri
 | `CHANGE_DATE` | DATE |  | Değişiklik tarihi |
 | `PROPOSED_SALARY_N` | NUMBER |  | Önerilen maaş |
 | `APPROVED` | VARCHAR2 |  | Onaylı mı? |
-| `PAY_PROPOSAL_ID` | NUMBER |  | Maaş önerisi * |
-| `PROPOSAL_REASON` | VARCHAR2 |  | Maaş değişikliği nedeni * |
-| `LAST_CHANGE_DATE` | DATE |  | Önceki değişiklik tarihi * |
+| `PAY_PROPOSAL_ID` | NUMBER |  | Maaş önerisi |
+| `PROPOSAL_REASON` | VARCHAR2 |  | Maaş değişikliği nedeni |
+| `LAST_CHANGE_DATE` | DATE |  | Önceki değişiklik tarihi |
 | `NEXT_SAL_REVIEW_DATE` | DATE |  | Sonraki maaş gözden geçirme tarihi * |
 
 **İlişkiler**
@@ -393,8 +393,8 @@ Devamsızlık türleri
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
-| `ABSENCE_ATTENDANCE_TYPE_ID` | NUMBER |  | Devamsızlık türü * |
-| `NAME` | VARCHAR2 |  | Ad * |
+| `ABSENCE_ATTENDANCE_TYPE_ID` | NUMBER |  | Devamsızlık türü |
+| `NAME` | VARCHAR2 |  | Ad |
 | `ABSENCE_CATEGORY` | VARCHAR2 |  | Devamsızlık kategorisi * |
 | `BUSINESS_GROUP_ID` | NUMBER |  | İş grubu * |
 | `DATE_EFFECTIVE` | DATE |  | Yürürlük başlangıç anı * |
@@ -409,9 +409,9 @@ Kuruluş hiyerarşisi bağları
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `ORG_STRUCTURE_ELEMENT_ID` | NUMBER |  | Hiyerarşi bağı * |
-| `ORG_STRUCTURE_VERSION_ID` | NUMBER |  | Hiyerarşi sürümü * |
-| `ORGANIZATION_ID_PARENT` | NUMBER |  | Üst kuruluş * |
-| `ORGANIZATION_ID_CHILD` | NUMBER |  | Alt kuruluş * |
+| `ORG_STRUCTURE_VERSION_ID` | NUMBER |  | Hiyerarşi sürümü |
+| `ORGANIZATION_ID_PARENT` | NUMBER |  | Üst kuruluş |
+| `ORGANIZATION_ID_CHILD` | NUMBER |  | Alt kuruluş |
 | `BUSINESS_GROUP_ID` | NUMBER |  | İş grubu * |
 
 ## PER_BUSINESS_GROUPS
@@ -425,7 +425,7 @@ Kuruluş hiyerarşisi bağları
 | `NAME` | VARCHAR2 |  | Ad |
 | `BUSINESS_GROUP_ID` | NUMBER |  | İş grubu |
 | `ORGANIZATION_ID` | NUMBER |  | Organizasyon * |
-| `LEGISLATION_CODE` | VARCHAR2 |  | Mevzuat (ülke) kodu * |
+| `LEGISLATION_CODE` | VARCHAR2 |  | Mevzuat (ülke) kodu |
 | `CURRENCY_CODE` | VARCHAR2 |  | Para birimi * |
 
 **İlişkiler**
@@ -449,7 +449,7 @@ Bordro tanımları
 | `PAYROLL_NAME` | VARCHAR2 |  | Bordro adı |
 | `PAYROLL_ID` | NUMBER |  | Bordro |
 | `PERIOD_TYPE` | VARCHAR2 |  | Dönem türü |
-| `BUSINESS_GROUP_ID` | NUMBER |  | İş grubu * |
+| `BUSINESS_GROUP_ID` | NUMBER |  | İş grubu |
 
 ## PAY_PAYROLL_ACTIONS
 
@@ -573,8 +573,8 @@ Bordro ögesinin giriş değerleri
 | `INPUT_VALUE_ID` | NUMBER |  | Giriş değeri |
 | `ELEMENT_TYPE_ID` | NUMBER |  | Bordro ögesi |
 | `NAME` | VARCHAR2 |  | Ad |
-| `UOM` | VARCHAR2 |  | Birim * |
-| `DISPLAY_SEQUENCE` | NUMBER |  | Görüntüleme sırası * |
+| `UOM` | VARCHAR2 |  | Birim |
+| `DISPLAY_SEQUENCE` | NUMBER |  | Görüntüleme sırası |
 
 ## PAY_RUN_RESULTS
 
@@ -590,7 +590,7 @@ Bordro hesap sonuçları
 | `ASSIGNMENT_ACTION_ID` | NUMBER |  | Atama bordro işlemi |
 | `ELEMENT_TYPE_ID` | NUMBER |  | Bordro ögesi |
 | `STATUS` | VARCHAR2 |  | Durum * |
-| `SOURCE_ID` | NUMBER |  | Kaynak kayıt * |
+| `SOURCE_ID` | NUMBER |  | Kaynak kayıt |
 | `SOURCE_TYPE` | VARCHAR2 |  | Kaynak türü (belge) * |
 
 **İlişkiler**
@@ -647,8 +647,8 @@ Bordro dönemleri
 | `PERIOD_NAME` | VARCHAR2 |  | Dönem adı |
 | `END_DATE` | DATE |  | Bitiş tarihi |
 | `START_DATE` | DATE |  | Başlangıç tarihi |
-| `PAYROLL_ID` | NUMBER |  | Bordro * |
+| `PAYROLL_ID` | NUMBER |  | Bordro |
 | `PERIOD_NUM` | NUMBER |  | Dönem numarası * |
-| `PERIOD_TYPE` | VARCHAR2 |  | Dönem türü * |
-| `REGULAR_PAYMENT_DATE` | DATE |  | Normal ödeme tarihi * |
-| `CUT_OFF_DATE` | DATE |  | Kesim tarihi * |
+| `PERIOD_TYPE` | VARCHAR2 |  | Dönem türü |
+| `REGULAR_PAYMENT_DATE` | DATE |  | Normal ödeme tarihi |
+| `CUT_OFF_DATE` | DATE |  | Kesim tarihi |

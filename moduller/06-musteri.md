@@ -419,8 +419,8 @@ Müşteri profil sınıfları
 |---|---|---|---|
 | `PROFILE_CLASS_ID` | NUMBER |  | Profil sınıfı |
 | `NAME` | VARCHAR2 |  | Ad |
-| `DESCRIPTION` | VARCHAR2 |  | Açıklama * |
-| `STATUS` | VARCHAR2 |  | Durum (A etkin, I pasif) * |
+| `DESCRIPTION` | VARCHAR2 |  | Açıklama |
+| `STATUS` | VARCHAR2 |  | Durum (A etkin, I pasif) |
 | `CREDIT_CHECKING` | VARCHAR2 |  | Kredi denetimi yapılsın mı? * |
 | `COLLECTOR_ID` | NUMBER |  | Tahsilat sorumlusu * |
 | `STANDARD_TERMS` | NUMBER |  | Varsayılan ödeme koşulu * |
@@ -486,14 +486,14 @@ Kişi profilleri
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `PERSON_PROFILE_ID` | NUMBER |  | Kişi profili * |
-| `PARTY_ID` | NUMBER |  | Taraf * |
-| `PERSON_NAME` | VARCHAR2 |  | Kişinin adı soyadı * |
+| `PARTY_ID` | NUMBER |  | Taraf |
+| `PERSON_NAME` | VARCHAR2 |  | Kişinin adı soyadı |
 | `PERSON_FIRST_NAME` | VARCHAR2 |  | Kişinin adı * |
 | `PERSON_LAST_NAME` | VARCHAR2 |  | Kişinin soyadı * |
 | `MARITAL_STATUS` | VARCHAR2 |  | Medeni hâl * |
 | `DATE_OF_BIRTH` | DATE |  | Doğum tarihi * |
 | `EFFECTIVE_START_DATE` | DATE |  | Geçerlilik başlangıç tarihi * |
-| `EFFECTIVE_END_DATE` | DATE |  | Geçerlilik bitiş tarihi * |
+| `EFFECTIVE_END_DATE` | DATE |  | Geçerlilik bitiş tarihi |
 
 **İlişkiler**
 

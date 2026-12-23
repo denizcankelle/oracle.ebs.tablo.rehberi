@@ -38,7 +38,7 @@ Internal bank accounts
 | `ASSET_CODE_COMBINATION_ID` | NUMBER |  | Asset account |
 | `BANK_ACCOUNT_NAME_ALT` | VARCHAR2 |  | Bank account name (alternate) |
 | `MASKED_IBAN` | VARCHAR2 |  | Masked IBAN |
-| `ACCOUNT_OWNER_PARTY_ID` | NUMBER |  | Account owner party * |
+| `ACCOUNT_OWNER_PARTY_ID` | NUMBER |  | Account owner party |
 | `CREATED_BY` | NUMBER |  | Created by |
 | `CREATION_DATE` | DATE |  | Creation date |
 | `LAST_UPDATED_BY` | NUMBER |  | Last updated by |
@@ -68,10 +68,10 @@ Use of bank accounts by operating unit
 | `ORG_ID` | NUMBER |  | Operating unit (org_id) |
 | `AP_USE_ENABLE_FLAG` | VARCHAR2 |  | Payables use enable flag |
 | `AR_USE_ENABLE_FLAG` | VARCHAR2 |  | Can it be used in receivables? |
-| `LEGAL_ENTITY_ID` | NUMBER |  | Legal entity * |
-| `PAY_USE_ENABLE_FLAG` | VARCHAR2 |  | Can it be used in payroll? * |
-| `XTR_USE_ENABLE_FLAG` | VARCHAR2 |  | Can it be used in treasury? * |
-| `END_DATE` | DATE |  | End date * |
+| `LEGAL_ENTITY_ID` | NUMBER |  | Legal entity |
+| `PAY_USE_ENABLE_FLAG` | VARCHAR2 |  | Can it be used in payroll? |
+| `XTR_USE_ENABLE_FLAG` | VARCHAR2 |  | Can it be used in treasury? |
+| `END_DATE` | DATE |  | End date |
 
 **Related tables**
 
@@ -121,7 +121,7 @@ Accounting accounts of a bank account
 | `UNIDENTIFIED_CCID` | NUMBER |  | Unidentified receipts account |
 | `XTR_ASSET_CCID` | NUMBER |  | Treasury asset account |
 | `BANK_ERRORS_CCID` | NUMBER |  | Bank errors account * |
-| `CASH_CLEARING_CCID` | NUMBER |  | Cash clearing account * |
+| `CASH_CLEARING_CCID` | NUMBER |  | Cash clearing account |
 | `FUTURE_DATED_PAYMENT_CCID` | NUMBER |  | Future dated payment account * |
 
 **Related tables**
@@ -200,8 +200,8 @@ Reconciliation of statement lines
 | `REFERENCE_TYPE` | VARCHAR2 |  | Reference type |
 | `CURRENT_RECORD_FLAG` | VARCHAR2 |  | Is it the latest status record? |
 | `STATUS_FLAG` | VARCHAR2 |  | Status flag |
-| `AUTO_RECONCILED_FLAG` | VARCHAR2 |  | Matched automatically? * |
-| `REQUEST_ID` | NUMBER |  | Request * |
+| `AUTO_RECONCILED_FLAG` | VARCHAR2 |  | Matched automatically? |
+| `REQUEST_ID` | NUMBER |  | Request |
 | `CREATION_DATE` | DATE |  | Creation date |
 
 **Related tables**
@@ -221,11 +221,11 @@ Statement import headers
 | `BANK_ACCOUNT_NUM` | VARCHAR2 |  | Bank account number |
 | `CURRENCY_CODE` | VARCHAR2 |  | Currency |
 | `STATEMENT_NUMBER` | VARCHAR2 |  | Statement number |
-| `STATEMENT_DATE` | DATE |  | Statement date * |
-| `CONTROL_BEGIN_BALANCE` | NUMBER |  | Statement opening balance * |
-| `CONTROL_END_BALANCE` | NUMBER |  | Statement closing balance * |
-| `RECORD_STATUS_FLAG` | VARCHAR2 |  | Import status * |
-| `ORG_ID` | NUMBER |  | Operating unit (org_id) * |
+| `STATEMENT_DATE` | DATE |  | Statement date |
+| `CONTROL_BEGIN_BALANCE` | NUMBER |  | Statement opening balance |
+| `CONTROL_END_BALANCE` | NUMBER |  | Statement closing balance |
+| `RECORD_STATUS_FLAG` | VARCHAR2 |  | Import status |
+| `ORG_ID` | NUMBER |  | Operating unit (org_id) |
 
 **Related tables**
 
@@ -244,14 +244,14 @@ Statement import lines
 |---|---|---|---|
 | `BANK_ACCOUNT_NUM` | VARCHAR2 |  | Bank account number * |
 | `STATEMENT_NUMBER` | VARCHAR2 |  | Statement number * |
-| `LINE_NUMBER` | NUMBER |  | Line no. * |
-| `TRX_DATE` | DATE |  | Transaction date * |
-| `TRX_CODE` | VARCHAR2 |  | Transaction code * |
+| `LINE_NUMBER` | NUMBER |  | Line no. |
+| `TRX_DATE` | DATE |  | Transaction date |
+| `TRX_CODE` | VARCHAR2 |  | Transaction code |
 | `EFFECTIVE_DATE` | DATE |  | Effective date * |
-| `TRX_TEXT` | VARCHAR2 |  | Transaction description * |
+| `TRX_TEXT` | VARCHAR2 |  | Transaction description |
 | `INVOICE_TEXT` | VARCHAR2 |  | Invoice number given by the bank * |
 | `CUSTOMER_TEXT` | VARCHAR2 |  | Customer name given by the bank * |
-| `AMOUNT` | NUMBER |  | Amount * |
+| `AMOUNT` | NUMBER |  | Amount |
 | `CURRENCY_CODE` | VARCHAR2 |  | Currency * |
 | `BANK_TRX_NUMBER` | VARCHAR2 |  | Bank transaction reference * |
 
@@ -273,7 +273,7 @@ Payment documents (check stocks)
 | `PAYMENT_DOCUMENT_NAME` | VARCHAR2 |  | Payment document name |
 | `ATTRIBUTE_CATEGORY` | VARCHAR2 |  | Attribute category * |
 | `FORMAT_CODE` | VARCHAR2 |  | Format code * |
-| `INTERNAL_BANK_ACCOUNT_ID` | NUMBER |  | Internal bank account * |
+| `INTERNAL_BANK_ACCOUNT_ID` | NUMBER |  | Internal bank account |
 | `FIRST_AVAILABLE_DOCUMENT_NUM` | NUMBER |  | First available check number * |
 | `LAST_AVAILABLE_DOCUMENT_NUMBER` | NUMBER |  | Last available check number * |
 | `INACTIVE_DATE` | DATE |  | Inactive date * |

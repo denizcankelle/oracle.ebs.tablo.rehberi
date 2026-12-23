@@ -146,7 +146,7 @@ Asset categories
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `CATEGORY_ID` | NUMBER |  | Category |
-| `ENABLED_FLAG` | VARCHAR2 |  | Enabled flag * |
+| `ENABLED_FLAG` | VARCHAR2 |  | Enabled flag |
 | `END_DATE_ACTIVE` | DATE |  | End date active * |
 | `START_DATE_ACTIVE` | DATE |  | Start date active * |
 | `SEGMENT1` | VARCHAR2 |  | First segment |
@@ -290,7 +290,7 @@ Asset retirements
 |---|---|---|---|
 | `RETIREMENT_ID` | NUMBER |  | Retirement record * |
 | `BOOK_TYPE_CODE` | VARCHAR2 |  | Book type * |
-| `ASSET_ID` | NUMBER |  | Asset * |
+| `ASSET_ID` | NUMBER |  | Asset |
 | `TRANSACTION_HEADER_ID_IN` | NUMBER |  | Asset transaction that opened the record * |
 | `TRANSACTION_HEADER_ID_OUT` | NUMBER |  | Asset transaction that closed the record * |
 | `DATE_RETIRED` | DATE |  | Retirement date * |
@@ -329,7 +329,7 @@ Depreciation summary by asset
 | `DEPRN_RESERVE` | NUMBER |  | Accumulated depreciation |
 | `YTD_DEPRN` | NUMBER |  | Year-to-date depreciation |
 | `DEPRN_AMOUNT` | NUMBER |  | Depreciation of the period |
-| `DEPRN_RUN_DATE` | DATE |  | Depreciation run date * |
+| `DEPRN_RUN_DATE` | DATE |  | Depreciation run date |
 
 **Related tables**
 
@@ -487,9 +487,9 @@ Asset keys
 
 | Field | Type | Length | Description |
 |---|---|---|---|
-| `CODE_COMBINATION_ID` | NUMBER |  | Asset key ID * |
+| `CODE_COMBINATION_ID` | NUMBER |  | Asset key ID |
 | `ENABLED_FLAG` | VARCHAR2 |  | Enabled flag * |
-| `SEGMENT1` | VARCHAR2 |  | First segment * |
+| `SEGMENT1` | VARCHAR2 |  | First segment |
 
 **Related tables**
 

@@ -146,7 +146,7 @@ Varlık kategorileri
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `CATEGORY_ID` | NUMBER |  | Kategori |
-| `ENABLED_FLAG` | VARCHAR2 |  | Etkin işareti * |
+| `ENABLED_FLAG` | VARCHAR2 |  | Etkin işareti |
 | `END_DATE_ACTIVE` | DATE |  | Etkinliğin bitiş tarihi * |
 | `START_DATE_ACTIVE` | DATE |  | Etkinliğin başlangıç tarihi * |
 | `SEGMENT1` | VARCHAR2 |  | Birinci segment |
@@ -290,7 +290,7 @@ Varlık elden çıkarmaları
 |---|---|---|---|
 | `RETIREMENT_ID` | NUMBER |  | Elden çıkarma kaydı * |
 | `BOOK_TYPE_CODE` | VARCHAR2 |  | Varlık defteri * |
-| `ASSET_ID` | NUMBER |  | Varlık kimliği * |
+| `ASSET_ID` | NUMBER |  | Varlık kimliği |
 | `TRANSACTION_HEADER_ID_IN` | NUMBER |  | Kaydı açan varlık hareketi * |
 | `TRANSACTION_HEADER_ID_OUT` | NUMBER |  | Kaydı kapatan varlık hareketi * |
 | `DATE_RETIRED` | DATE |  | Elden çıkarma tarihi * |
@@ -329,7 +329,7 @@ Varlık bazında amortisman özeti
 | `DEPRN_RESERVE` | NUMBER |  | Birikmiş amortisman |
 | `YTD_DEPRN` | NUMBER |  | Yılbaşından bugüne amortisman |
 | `DEPRN_AMOUNT` | NUMBER |  | Dönem amortismanı |
-| `DEPRN_RUN_DATE` | DATE |  | Amortisman çalıştırma tarihi * |
+| `DEPRN_RUN_DATE` | DATE |  | Amortisman çalıştırma tarihi |
 
 **İlişkiler**
 
@@ -487,9 +487,9 @@ Varlık anahtarları
 
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
-| `CODE_COMBINATION_ID` | NUMBER |  | Varlık anahtarı kimliği * |
+| `CODE_COMBINATION_ID` | NUMBER |  | Varlık anahtarı kimliği |
 | `ENABLED_FLAG` | VARCHAR2 |  | Etkin işareti * |
-| `SEGMENT1` | VARCHAR2 |  | Birinci segment * |
+| `SEGMENT1` | VARCHAR2 |  | Birinci segment |
 
 **İlişkiler**
 

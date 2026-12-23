@@ -259,13 +259,13 @@ Fatura (işlem) türleri
 | `GL_ID_REV` | NUMBER |  | Gelir hesabı |
 | `CREDIT_MEMO_TYPE_ID` | NUMBER |  | Alacak dekontu türü |
 | `GL_ID_REC` | NUMBER |  | Alacak hesabı |
-| `END_DATE` | DATE |  | Bitiş tarihi * |
-| `GL_ID_CLEARING` | NUMBER |  | Geçici hesap * |
-| `GL_ID_FREIGHT` | NUMBER |  | Navlun hesabı * |
-| `GL_ID_TAX` | NUMBER |  | Vergi hesabı * |
-| `GL_ID_UNBILLED` | NUMBER |  | Faturalanmamış alacak hesabı * |
-| `GL_ID_UNEARNED` | NUMBER |  | Kazanılmamış gelir hesabı * |
-| `START_DATE` | DATE |  | Başlangıç tarihi * |
+| `END_DATE` | DATE |  | Bitiş tarihi |
+| `GL_ID_CLEARING` | NUMBER |  | Geçici hesap |
+| `GL_ID_FREIGHT` | NUMBER |  | Navlun hesabı |
+| `GL_ID_TAX` | NUMBER |  | Vergi hesabı |
+| `GL_ID_UNBILLED` | NUMBER |  | Faturalanmamış alacak hesabı |
+| `GL_ID_UNEARNED` | NUMBER |  | Kazanılmamış gelir hesabı |
+| `START_DATE` | DATE |  | Başlangıç tarihi |
 | `CREATED_BY` | NUMBER |  | Oluşturan kullanıcı |
 | `CREATION_DATE` | DATE |  | Oluşturulma tarihi |
 
@@ -313,7 +313,7 @@ Fatura kaynakları
 | `NAME` | VARCHAR2 |  | Ad |
 | `DESCRIPTION` | VARCHAR2 |  | Açıklama |
 | `DEFAULT_INV_TRX_TYPE` | VARCHAR2 |  | Varsayılan fatura türü * |
-| `STATUS` | VARCHAR2 |  | Durum (A etkin, I pasif) * |
+| `STATUS` | VARCHAR2 |  | Durum (A etkin, I pasif) |
 | `CREATED_BY` | NUMBER |  | Oluşturan kullanıcı |
 | `CREATION_DATE` | DATE |  | Oluşturulma tarihi |
 
@@ -362,8 +362,8 @@ Müşteri ödeme koşullarının ana kaydı
 | `PRINTING_LEAD_DAYS` | NUMBER |  | Yazdırma öncesi gün |
 | `BILLING_CYCLE_ID` | NUMBER |  | Faturalama döngüsü * |
 | `DUE_CUTOFF_DAY` | NUMBER |  | Ay kesim günü * |
-| `END_DATE_ACTIVE` | DATE |  | Etkinliğin bitiş tarihi * |
-| `START_DATE_ACTIVE` | DATE |  | Etkinliğin başlangıç tarihi * |
+| `END_DATE_ACTIVE` | DATE |  | Etkinliğin bitiş tarihi |
+| `START_DATE_ACTIVE` | DATE |  | Etkinliğin başlangıç tarihi |
 | `CREATED_BY` | NUMBER |  | Oluşturan kullanıcı |
 | `CREATION_DATE` | DATE |  | Oluşturulma tarihi |
 | `LAST_UPDATE_DATE` | DATE |  | Son değişiklik tarihi |
@@ -484,7 +484,7 @@ Fatura aktarım hataları
 | `MESSAGE_TEXT` | VARCHAR2 |  | Mesaj metni |
 | `INTERFACE_SALESCREDIT_ID` | NUMBER |  | Aktarılan temsilci kaydı * |
 | `INTERFACE_DISTRIBUTION_ID` | NUMBER |  | Aktarılan dağıtım * |
-| `INVALID_VALUE` | VARCHAR2 |  | Geçersiz değer * |
+| `INVALID_VALUE` | VARCHAR2 |  | Geçersiz değer |
 | `ORG_ID` | NUMBER |  | Faaliyet birimi (org_id) * |
 
 **İlişkiler**
@@ -682,7 +682,7 @@ Tahsilat ve dekontların faturalara uygulanması
 | `RECEIVABLES_TRX_ID` | NUMBER |  | Alacak aktivitesi |
 | `REVERSAL_GL_DATE` | DATE |  | Ters kaydın muhasebe tarihi |
 | `SET_OF_BOOKS_ID` | NUMBER |  | Defter kimliği (11i, SOB) |
-| `GL_POSTED_DATE` | DATE |  | Muhasebeye aktarma tarihi * |
+| `GL_POSTED_DATE` | DATE |  | Muhasebeye aktarma tarihi |
 | `CREATED_BY` | NUMBER |  | Oluşturan kullanıcı |
 | `CREATION_DATE` | DATE |  | Oluşturulma tarihi |
 | `LAST_UPDATED_BY` | NUMBER |  | Son değiştiren kullanıcı |
@@ -713,7 +713,7 @@ Tahsilat ve dekontların faturalara uygulanması
 | `CASH_RECEIPT_ID` | NUMBER |  | Tahsilat |
 | `MISC_CASH_DISTRIBUTION_ID` | NUMBER |  | Çeşitli tahsilat dağıtımı |
 | `CODE_COMBINATION_ID` | NUMBER |  | Hesap birleşimi kimliği * |
-| `GL_DATE` | DATE |  | Muhasebe (GL) tarihi * |
+| `GL_DATE` | DATE |  | Muhasebe (GL) tarihi |
 | `PERCENT` | NUMBER |  | Yüzde * |
 | `COMMENTS` | VARCHAR2 |  | Açıklamalar * |
 
@@ -771,8 +771,8 @@ Tahsilat ve düzeltme muhasebe satırları
 | `SOURCE_TYPE` | VARCHAR2 |  | Kaynak türü (belge) |
 | `SOURCE_ID` | NUMBER |  | Kaynak kayıt |
 | `SOURCE_TABLE` | VARCHAR2 |  | Kaynak tablo |
-| `ACCTD_AMOUNT_CR` | NUMBER |  | Alacak tutarı (defter para birimi) * |
-| `ACCTD_AMOUNT_DR` | NUMBER |  | Borç tutarı (defter para birimi) * |
+| `ACCTD_AMOUNT_CR` | NUMBER |  | Alacak tutarı (defter para birimi) |
+| `ACCTD_AMOUNT_DR` | NUMBER |  | Borç tutarı (defter para birimi) |
 | `CREATION_DATE` | DATE |  | Oluşturulma tarihi |
 | `LAST_UPDATE_DATE` | DATE |  | Son değişiklik tarihi |
 
@@ -840,7 +840,7 @@ Tahsilat yöntemleri
 | `PAYMENT_CHANNEL_CODE` | VARCHAR2 |  | Ödeme kanalı |
 | `PRINTED_NAME` | VARCHAR2 |  | Basılan ad * |
 | `START_DATE` | DATE |  | Başlangıç tarihi * |
-| `END_DATE` | DATE |  | Bitiş tarihi * |
+| `END_DATE` | DATE |  | Bitiş tarihi |
 
 **İlişkiler**
 
@@ -930,14 +930,14 @@ Standart fatura kalemleri
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `TAX_PRODUCT_CATEGORY` | VARCHAR2 |  | Vergi ürün kategorisi |
-| `GL_ID_REV` | NUMBER |  | Gelir hesabı * |
-| `MEMO_LINE_ID` | NUMBER |  | Standart fatura kalemi * |
-| `ORG_ID` | NUMBER |  | Faaliyet birimi (org_id) * |
-| `LINE_TYPE` | VARCHAR2 |  | Satır türü * |
-| `UNIT_STD_PRICE` | NUMBER |  | Standart birim fiyatı * |
-| `UOM_CODE` | VARCHAR2 |  | Birim kodu * |
-| `START_DATE` | DATE |  | Başlangıç tarihi * |
-| `END_DATE` | DATE |  | Bitiş tarihi * |
+| `GL_ID_REV` | NUMBER |  | Gelir hesabı |
+| `MEMO_LINE_ID` | NUMBER |  | Standart fatura kalemi |
+| `ORG_ID` | NUMBER |  | Faaliyet birimi (org_id) |
+| `LINE_TYPE` | VARCHAR2 |  | Satır türü |
+| `UNIT_STD_PRICE` | NUMBER |  | Standart birim fiyatı |
+| `UOM_CODE` | VARCHAR2 |  | Birim kodu |
+| `START_DATE` | DATE |  | Başlangıç tarihi |
+| `END_DATE` | DATE |  | Bitiş tarihi |
 
 **İlişkiler**
 

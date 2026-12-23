@@ -157,7 +157,7 @@ Project and document statuses
 | `PROJECT_STATUS_CODE` | VARCHAR2 |  | Project status |
 | `PROJECT_STATUS_NAME` | VARCHAR2 |  | Project status name |
 | `PROJECT_SYSTEM_STATUS_CODE` | VARCHAR2 |  | Project system status |
-| `STATUS_TYPE` | VARCHAR2 |  | Status type * |
+| `STATUS_TYPE` | VARCHAR2 |  | Status type |
 
 ## PA_PROJECT_CUSTOMERS
 
@@ -173,7 +173,7 @@ Customers of a project
 | `PROJECT_ID` | NUMBER |  | Project |
 | `PROJECT_RELATIONSHIP_CODE` | VARCHAR2 |  | Relationship of the customer to the project |
 | `BILL_TO_ADDRESS_ID` | NUMBER |  | Bill to address * |
-| `CUSTOMER_BILL_SPLIT` | NUMBER |  | Customer billing share (percent) * |
+| `CUSTOMER_BILL_SPLIT` | NUMBER |  | Customer billing share (percent) |
 | `RECEIVER_TASK_ID` | NUMBER |  | Receiver task * |
 | `CREATION_DATE` | DATE |  | Creation date |
 | `LAST_UPDATED_BY` | NUMBER |  | Last updated by |
@@ -399,7 +399,7 @@ Cost distribution lines
 | `LINE_NUM` | NUMBER |  | Line number |
 | `TRANSFERRED_DATE` | DATE |  | Transferred date |
 | `REQUEST_ID` | NUMBER |  | Request * |
-| `TRANSFER_REJECTION_REASON` | VARCHAR2 |  | Transfer rejection reason * |
+| `TRANSFER_REJECTION_REASON` | VARCHAR2 |  | Transfer rejection reason |
 | `CREATED_BY` | NUMBER |  | Created by |
 | `CREATION_DATE` | DATE |  | Creation date |
 
@@ -451,7 +451,7 @@ Project transaction import interface
 | `TASK_NUMBER` | VARCHAR2 |  | Task number |
 | `TRANSACTION_STATUS_CODE` | VARCHAR2 |  | Transaction status |
 | `EXPENDITURE_ID` | NUMBER |  | Expenditure * |
-| `RAW_COST` | NUMBER |  | Raw cost * |
+| `RAW_COST` | NUMBER |  | Raw cost |
 | `CREATED_BY` | NUMBER |  | Created by |
 | `CREATION_DATE` | DATE |  | Creation date |
 
@@ -679,7 +679,7 @@ Draft project invoices
 | `PROGRAM_UPDATE_DATE` | DATE |  | Program update date * |
 | `REQUEST_ID` | NUMBER |  | Request * |
 | `TRANSFER_REJECTION_REASON` | VARCHAR2 |  | Transfer rejection reason * |
-| `TRANSFER_STATUS_CODE` | VARCHAR2 |  | Transfer status * |
+| `TRANSFER_STATUS_CODE` | VARCHAR2 |  | Transfer status |
 | `CREATED_BY` | NUMBER |  | Created by |
 | `CREATION_DATE` | DATE |  | Creation date |
 | `LAST_UPDATED_BY` | NUMBER |  | Last updated by |
@@ -709,7 +709,7 @@ Draft invoice lines
 | `EVENT_NUM` | NUMBER |  | Event sequence |
 | `LINE_NUM` | NUMBER |  | Line number |
 | `TEXT` | VARCHAR2 |  | Text |
-| `INVOICE_LINE_TYPE` | VARCHAR2 |  | Invoice line type * |
+| `INVOICE_LINE_TYPE` | VARCHAR2 |  | Invoice line type |
 | `INV_AMOUNT` | NUMBER |  | Invoice amount (project) * |
 | `INV_EXCHANGE_RATE` | NUMBER |  | Invoice exchange rate * |
 
@@ -740,11 +740,11 @@ Draft project revenues
 | `RELEASED_DATE` | DATE |  | Released date |
 | `UNBILLED_RECEIVABLE_DR` | NUMBER |  | Unbilled receivable debit |
 | `UNEARNED_REVENUE_CR` | NUMBER |  | Unearned revenue credit |
-| `EVENT_ID` | NUMBER |  | Event * |
+| `EVENT_ID` | NUMBER |  | Event |
 | `PROGRAM_UPDATE_DATE` | DATE |  | Program update date * |
 | `TRANSFERRED_DATE` | DATE |  | Transferred date * |
 | `TRANSFER_REJECTION_REASON` | VARCHAR2 |  | Transfer rejection reason * |
-| `TRANSFER_STATUS_CODE` | VARCHAR2 |  | Transfer status * |
+| `TRANSFER_STATUS_CODE` | VARCHAR2 |  | Transfer status |
 | `CREATED_BY` | NUMBER |  | Created by |
 | `CREATION_DATE` | DATE |  | Creation date |
 
@@ -767,8 +767,8 @@ Revenue distribution lines
 | `EXPENDITURE_ITEM_ID` | NUMBER |  | Expenditure item |
 | `PROJECT_ID` | NUMBER |  | Project |
 | `DRAFT_REVENUE_NUM` | NUMBER |  | Draft revenue number |
-| `DRAFT_INVOICE_ITEM_LINE_NUM` | NUMBER |  | Draft invoice line * |
-| `DRAFT_INVOICE_NUM` | NUMBER |  | Draft invoice number * |
+| `DRAFT_INVOICE_ITEM_LINE_NUM` | NUMBER |  | Draft invoice line |
+| `DRAFT_INVOICE_NUM` | NUMBER |  | Draft invoice number |
 | `DRAFT_REVENUE_ITEM_LINE_NUM` | NUMBER |  | Draft revenue line * |
 | `LINE_NUM` | NUMBER |  | Line number * |
 
