@@ -42,6 +42,7 @@ Oracle Fusion Cloud ERP is a different product. Some table names look alike, but
 - [List of all tables](https://denizcankelle.github.io/oracle.ebs.tablo.rehberi/en/tablolar.html): a separate page for each table
 - [Quick start: most used tables, connecting, basic concepts, 11i and 12 differences, code lists](guide/tables.md)
 - [Reports](reports/README.md): aging, open invoices, trial balance, account transactions, stock, open orders, monthly sales, jobs, tax, fixed assets, payments, access, profitability, inventory turnover, purchasing performance, VAT check
+- How to: [Oracle EBS: open purchase orders query](https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/oracle-ebs-acik-satinalma-siparisleri.html), [Oracle EBS: open customer invoices query](https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/oracle-ebs-musteri-acik-faturalari.html), [Oracle EBS: which table holds on-hand quantity?](https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/oracle-ebs-stok-miktari.html)
 - [Table relations](guide/relations.md)
 - [Common mistakes](guide/common-mistakes.md)
 - [Checking against your own system](../dogrulama/README.md) (Turkish)
