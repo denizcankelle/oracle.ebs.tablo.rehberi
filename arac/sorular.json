@@ -1,0 +1,13 @@
+[
+["oracle-ebs-acik-is-emirleri", "Oracle EBS açık iş emirleri SQL sorgusu", "Oracle EBS: open work orders SQL query", ["MTL_PARAMETERS", "WIP_DISCRETE_JOBS", "WIP_ENTITIES", "MTL_SYSTEM_ITEMS_B"]],
+["oracle-ebs-acik-satinalma-siparisleri", "Oracle EBS açık satınalma siparişleri sorgusu", "Oracle EBS: open purchase orders query", ["PO_HEADERS_ALL", "PO_LINES_ALL", "PO_LINE_LOCATIONS_ALL", "AP_SUPPLIERS"]],
+["oracle-ebs-acik-satis-siparisleri", "Oracle EBS açık satış siparişleri SQL sorgusu", "Oracle EBS: open sales orders SQL query", ["OE_ORDER_HEADERS_ALL", "OE_ORDER_LINES_ALL", "HZ_CUST_ACCOUNTS", "HZ_PARTIES"]],
+["oracle-ebs-aylik-satis", "Oracle EBS aylık satış SQL sorgusu", "Oracle EBS: monthly sales SQL query", ["RA_CUSTOMER_TRX_ALL", "RA_CUSTOMER_TRX_LINES_ALL", "HZ_CUST_ACCOUNTS", "HZ_PARTIES"]],
+["oracle-ebs-duran-varlik-degeri", "Oracle EBS duran varlık değeri SQL sorgusu", "Oracle EBS: fixed asset value SQL query", ["FA_BOOKS", "FA_ADDITIONS_B", "FA_ADDITIONS_TL", "FA_DEPRN_SUMMARY"]],
+["oracle-ebs-hareketsiz-stok", "Oracle EBS hareketsiz stok SQL sorgusu", "Oracle EBS: slow-moving stock SQL query", ["MTL_PARAMETERS", "MTL_SYSTEM_ITEMS_B", "MTL_ONHAND_QUANTITIES_DETAIL", "MTL_MATERIAL_TRANSACTIONS"]],
+["oracle-ebs-kdv-ozeti", "Oracle EBS vergi özeti SQL sorgusu", "Oracle EBS: tax summary SQL query", ["ZX_LINES"]],
+["oracle-ebs-mizan", "Oracle EBS mizan SQL sorgusu", "Oracle EBS: trial balance SQL query", ["GL_LEDGERS", "GL_BALANCES", "GL_CODE_COMBINATIONS_KFV"]],
+["oracle-ebs-musteri-acik-faturalari", "Oracle EBS müşteri açık faturaları sorgusu", "Oracle EBS: open customer invoices query", ["AR_PAYMENT_SCHEDULES_ALL", "HZ_CUST_ACCOUNTS", "HZ_PARTIES"]],
+["oracle-ebs-stok-miktari", "Oracle EBS eldeki stok hangi tabloda?", "Oracle EBS: which table holds on-hand quantity?", ["MTL_ONHAND_QUANTITIES_DETAIL", "MTL_SYSTEM_ITEMS_B", "MTL_PARAMETERS"]],
+["oracle-ebs-tedarikci-odemeleri", "Oracle EBS tedarikçi ödemeleri SQL sorgusu", "Oracle EBS: supplier payments SQL query", ["AP_CHECKS_ALL", "AP_INVOICE_PAYMENTS_ALL", "AP_INVOICES_ALL"]]
+]

@@ -17,6 +17,7 @@
 <nav><a href="../">Oracle E-Business Suite Table Guide</a> / <a href="../tablolar.html#m0">General Ledger (GL)</a></nav>
 <h1><code>GL_PERIOD_STATUSES</code> table</h1>
 <p>Open or closed status of periods by application. Part of the General Ledger (GL) module in the Oracle EBS database.</p>
+<p><a href="#sorgular">Ready queries that use this table: 1</a></p>
 <p class="not">Fields seen in queries, without a description: <code>START_PERIOD</code></p>
 <p>Primary key: <code>APPLICATION_ID, LEDGER_ID, PERIOD_NAME</code></p>
 <h2>Fields</h2>
@@ -43,6 +44,8 @@
 <tr><td><code>LEDGER_ID</code></td><td><a href="GL_LEDGERS.html"><code>GL_LEDGERS</code></a></td><td>matches LEDGER_ID</td></tr>
 <tr><td><code>SET_OF_BOOKS_ID</code></td><td><a href="GL_LEDGERS.html"><code>GL_LEDGERS</code></a></td><td>matches LEDGER_ID</td></tr>
 </tbody></table>
+<h2 id="sorgular">Ready queries that use this table</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Status%20of%20accounting%20periods">Status of accounting periods</a></li></ul>
 <p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/en/modules/01-genel-muhasebe.md#gl_period_statuses">Open on GitHub</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
 <p>Table and field names were collected from public EBS queries; the descriptions were written for this guide. Types are estimates and field lists are not complete. Not official Oracle documentation. Oracle and E-Business Suite are trademarks of Oracle.</p>

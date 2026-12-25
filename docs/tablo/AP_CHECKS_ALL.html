@@ -17,6 +17,7 @@
 <nav><a href="../">Oracle E-Business Suite Tablo Rehberi</a> / <a href="../tablolar.html#m2">Borçlar (AP)</a></nav>
 <h1><code>AP_CHECKS_ALL</code> tablosu</h1>
 <p>Ödemeler (çek, havale, EFT). Oracle EBS veritabanında, Borçlar (AP) modülünde yer alır.</p>
+<p><a href="#sorgular">Bu tabloyu kullanan 2 hazır sorgu var</a></p>
 <p class="not">Bütün faaliyet birimlerini birlikte tutar: <code>ORG_ID</code> süzgeci yazın.</p>
 <p class="not">Sorgularda görülen, açıklaması yazılmayan alanlar: <code>CLEARED_BASE_AMOUNT</code>, <code>CLEARED_DATE</code>, <code>MAX_AIPA_INVOICE_ID</code>, <code>REMIT_TO_SUPPLIER_NAME</code>, <code>REMIT_TO_SUPPLIER_SITE</code></p>
 <p>Birincil anahtar: <code>CHECK_ID</code></p>
@@ -69,6 +70,8 @@
 <tr><td><code>PARTY_SITE_ID</code></td><td><a href="HZ_PARTY_SITES.html"><code>HZ_PARTY_SITES</code></a></td><td>PARTY_SITE_ID ile eşleşir</td></tr>
 <tr><td><code>VENDOR_SITE_ID</code></td><td><a href="AP_SUPPLIER_SITES_ALL.html"><code>AP_SUPPLIER_SITES_ALL</code></a></td><td>VENDOR_SITE_ID ile eşleşir</td></tr>
 </tbody></table>
+<h2 id="sorgular">Bu tabloyu kullanan hazır sorgular</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Tedarik%C3%A7i%20%C3%B6demeleri">Tedarikçi ödemeleri</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/nasil/oracle-ebs-tedarikci-odemeleri.html">Oracle EBS tedarikçi ödemeleri SQL sorgusu</a></li></ul>
 <h2>Bu tabloya bağlanan tablolar</h2>
 <p><a href="AP_INVOICE_PAYMENTS_ALL.html"><code>AP_INVOICE_PAYMENTS_ALL</code></a>, <a href="AP_PAYMENT_HISTORY_ALL.html"><code>AP_PAYMENT_HISTORY_ALL</code></a></p>
 <p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/moduller/03-borclar.md#ap_checks_all">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>

@@ -17,6 +17,7 @@
 <nav><a href="../">Oracle E-Business Suite Table Guide</a> / <a href="../tablolar.html#m4">Receivables (AR)</a></nav>
 <h1><code>AR_CASH_RECEIPTS_ALL</code> table</h1>
 <p>Receipts. Part of the Receivables (AR) module in the Oracle EBS database.</p>
+<p><a href="#sorgular">Ready queries that use this table: 1</a></p>
 <p class="not">Holds all operating units together: filter on <code>ORG_ID</code>.</p>
 <p class="not">Fields seen in queries, without a description: <code>ANTICIPATED_CLEARING_DATE</code>, <code>ISSUE_DATE</code>, <code>REVERSAL_DATE</code></p>
 <p>Primary key: <code>CASH_RECEIPT_ID</code></p>
@@ -63,6 +64,8 @@
 <tr><td><code>ORG_ID</code></td><td><a href="HR_OPERATING_UNITS.html"><code>HR_OPERATING_UNITS</code></a></td><td>matches ORGANIZATION_ID</td></tr>
 <tr><td><code>LEGAL_ENTITY_ID</code></td><td><a href="XLE_ENTITY_PROFILES.html"><code>XLE_ENTITY_PROFILES</code></a></td><td>matches LEGAL_ENTITY_ID</td></tr>
 </tbody></table>
+<h2 id="sorgular">Ready queries that use this table</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Unapplied%20receipts">Unapplied receipts</a></li></ul>
 <h2>Tables that refer to this table</h2>
 <p><a href="AR_PAYMENT_SCHEDULES_ALL.html"><code>AR_PAYMENT_SCHEDULES_ALL</code></a>, <a href="AR_CASH_RECEIPT_HISTORY_ALL.html"><code>AR_CASH_RECEIPT_HISTORY_ALL</code></a>, <a href="AR_RECEIVABLE_APPLICATIONS_ALL.html"><code>AR_RECEIVABLE_APPLICATIONS_ALL</code></a>, <a href="AR_MISC_CASH_DISTRIBUTIONS_ALL.html"><code>AR_MISC_CASH_DISTRIBUTIONS_ALL</code></a></p>
 <p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/en/modules/05-alacaklar.md#ar_cash_receipts_all">Open on GitHub</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>

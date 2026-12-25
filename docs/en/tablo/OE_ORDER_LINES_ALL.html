@@ -17,6 +17,7 @@
 <nav><a href="../">Oracle E-Business Suite Table Guide</a> / <a href="../tablolar.html#m10">Order Management (OM)</a></nav>
 <h1><code>OE_ORDER_LINES_ALL</code> table</h1>
 <p>Sales order lines. Part of the Order Management (OM) module in the Oracle EBS database.</p>
+<p><a href="#sorgular">Ready queries that use this table: 3</a></p>
 <p class="not">Holds all operating units together: filter on <code>ORG_ID</code>.</p>
 <p class="not">Fields seen in queries, without a description: <code>BLANKET_LINE_NUMBER</code>, <code>BLANKET_NUMBER</code>, <code>CALCULATE_PRICE_FLAG</code>, <code>EXTENDED_PRICE</code>, <code>INTMED_SHIP_TO_ORG_ID</code>, <code>ITEM_IDENTIFIER_TYPE</code>, <code>LINE_CHARGES</code>, <code>ORDERED_ITEM_ID</code>, <code>OVERRIDE_ATP_DATE_CODE</code>, <code>RETURN_REASON_CODE</code>, <code>SHIPPABLE_FLAG</code></p>
 <p>Primary key: <code>LINE_ID</code></p>
@@ -90,6 +91,8 @@
 <tr><td><code>TASK_ID</code></td><td><a href="PA_TASKS.html"><code>PA_TASKS</code></a></td><td>matches TASK_ID</td></tr>
 <tr><td><code>INVOICE_TO_ORG_ID</code></td><td><a href="HZ_CUST_SITE_USES_ALL.html"><code>HZ_CUST_SITE_USES_ALL</code></a></td><td>matches SITE_USE_ID</td></tr>
 </tbody></table>
+<h2 id="sorgular">Ready queries that use this table</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Open%20sales%20orders">Open sales orders</a></li><li><a href="../?g=sorgular&amp;q=Item%20profitability">Item profitability</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/oracle-ebs-acik-satis-siparisleri.html">Oracle EBS: open sales orders SQL query</a></li></ul>
 <h2>Tables that refer to this table</h2>
 <p><a href="OE_ORDER_HOLDS_ALL.html"><code>OE_ORDER_HOLDS_ALL</code></a>, <a href="OE_PRICE_ADJUSTMENTS.html"><code>OE_PRICE_ADJUSTMENTS</code></a>, <a href="WSH_DELIVERY_DETAILS.html"><code>WSH_DELIVERY_DETAILS</code></a>, <a href="MTL_MATERIAL_TRANSACTIONS.html"><code>MTL_MATERIAL_TRANSACTIONS</code></a></p>
 <p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/en/modules/11-siparis.md#oe_order_lines_all">Open on GitHub</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>

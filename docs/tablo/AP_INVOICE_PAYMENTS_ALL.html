@@ -17,6 +17,7 @@
 <nav><a href="../">Oracle E-Business Suite Tablo Rehberi</a> / <a href="../tablolar.html#m2">Borçlar (AP)</a></nav>
 <h1><code>AP_INVOICE_PAYMENTS_ALL</code> tablosu</h1>
 <p>Fatura ile ödeme eşleşmesi. Oracle EBS veritabanında, Borçlar (AP) modülünde yer alır.</p>
+<p><a href="#sorgular">Bu tabloyu kullanan 2 hazır sorgu var</a></p>
 <p class="not">Bütün faaliyet birimlerini birlikte tutar: <code>ORG_ID</code> süzgeci yazın.</p>
 <p class="not">Sorgularda görülen, açıklaması yazılmayan alanlar: <code>ASSETS_ADDITION_FLAG</code>, <code>DISCOUNT_LOST</code>, <code>INVOICE_PAYMENT_TYPE</code></p>
 <p>Birincil anahtar: <code>INVOICE_PAYMENT_ID</code></p>
@@ -53,6 +54,8 @@
 <tr><td><code>ASSET_CODE_COMBINATION_ID</code></td><td><a href="GL_CODE_COMBINATIONS.html"><code>GL_CODE_COMBINATIONS</code></a></td><td>CODE_COMBINATION_ID ile eşleşir</td></tr>
 <tr><td><code>JE_BATCH_ID</code></td><td><a href="GL_JE_BATCHES.html"><code>GL_JE_BATCHES</code></a></td><td>JE_BATCH_ID ile eşleşir</td></tr>
 </tbody></table>
+<h2 id="sorgular">Bu tabloyu kullanan hazır sorgular</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Tedarik%C3%A7i%20%C3%B6demeleri">Tedarikçi ödemeleri</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/nasil/oracle-ebs-tedarikci-odemeleri.html">Oracle EBS tedarikçi ödemeleri SQL sorgusu</a></li></ul>
 <p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/moduller/03-borclar.md#ap_invoice_payments_all">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Tablo ve alan adları herkese açık EBS sorgularından derlendi, açıklamalar bu rehber için yazıldı. Tipler tahminidir, alan listeleri eksiksiz değildir. Oracle'ın resmî dokümanı değildir. Oracle ve E-Business Suite, Oracle'ın markalarıdır.</p>

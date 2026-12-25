@@ -17,6 +17,7 @@
 <nav><a href="../">Oracle E-Business Suite Table Guide</a> / <a href="../tablolar.html#m21">System Administration (FND)</a></nav>
 <h1><code>FND_CONCURRENT_REQUESTS</code> table</h1>
 <p>Concurrent requests (reports). Part of the System Administration (FND) module in the Oracle EBS database.</p>
+<p><a href="#sorgular">Ready queries that use this table: 1</a></p>
 <p class="not">Fields seen in queries, without a description: <code>ARGUMENT10</code>, <code>ARGUMENT11</code>, <code>ARGUMENT12</code>, <code>ARGUMENT13</code>, <code>ARGUMENT14</code>, <code>ARGUMENT15</code>, <code>ARGUMENT16</code>, <code>ARGUMENT17</code>, <code>ARGUMENT18</code>, <code>ARGUMENT19</code>, <code>ARGUMENT20</code>, <code>ARGUMENT21</code>, <code>ARGUMENT22</code>, <code>ARGUMENT23</code>, <code>ARGUMENT24</code>, <code>ARGUMENT25</code>, <code>ARGUMENT4</code>, <code>ARGUMENT5</code>, <code>ARGUMENT6</code>, <code>ARGUMENT7</code>, <code>ARGUMENT8</code>, <code>ARGUMENT9</code>, <code>COMPLETION_CODE</code>, <code>LOGFILE_NODE_NAME</code>, <code>NON_CONFLICT_WAIT_SECONDS</code>, <code>NUMBER_OF_ARGUMENTS</code>, <code>NUMBER_OF_COPIES</code>, <code>PRINTER</code>, <code>PRINT_STYLE</code>, <code>RESUBMIT_INTERVAL</code>, <code>RESUBMIT_INTERVAL_TYPE_CODE</code>, <code>RESUBMIT_INTERVAL_UNIT_CODE</code>, <code>RESUB_COUNT</code>, <code>ROOT_REQUEST_ID</code>, <code>WAIT_SECONDS</code></p>
 <p>Primary key: <code>REQUEST_ID</code></p>
 <h2>Fields</h2>
@@ -68,6 +69,8 @@
 <tr><td><code>PARENT_REQUEST_ID</code></td><td><a href="FND_CONCURRENT_REQUESTS.html"><code>FND_CONCURRENT_REQUESTS</code></a></td><td>matches REQUEST_ID (same table)</td></tr>
 <tr><td><code>RESPONSIBILITY_APPLICATION_ID</code></td><td><a href="FND_APPLICATION.html"><code>FND_APPLICATION</code></a></td><td>matches APPLICATION_ID</td></tr>
 </tbody></table>
+<h2 id="sorgular">Ready queries that use this table</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Failed%20concurrent%20requests">Failed concurrent requests</a></li></ul>
 <p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/en/modules/22-sistem.md#fnd_concurrent_requests">Open on GitHub</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
 <p>Table and field names were collected from public EBS queries; the descriptions were written for this guide. Types are estimates and field lists are not complete. Not official Oracle documentation. Oracle and E-Business Suite are trademarks of Oracle.</p>
