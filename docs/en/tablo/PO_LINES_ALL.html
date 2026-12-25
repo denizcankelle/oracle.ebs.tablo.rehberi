@@ -17,6 +17,7 @@
 <nav><a href="../">Oracle E-Business Suite Table Guide</a> / <a href="../tablolar.html#m9">Purchasing (PO)</a></nav>
 <h1><code>PO_LINES_ALL</code> table</h1>
 <p>Purchase order lines. Part of the Purchasing (PO) module in the Oracle EBS database.</p>
+<p><a href="#sorgular">Ready queries that use this table: 2</a></p>
 <p class="not">Holds all operating units together: filter on <code>ORG_ID</code>.</p>
 <p class="not">Fields seen in queries, without a description: <code>CLOSED_BY</code>, <code>CLOSED_FLAG</code>, <code>CLOSED_REASON</code>, <code>MATCHING_BASIS</code>, <code>PRICE_BREAK_LOOKUP_CODE</code></p>
 <p>Primary key: <code>PO_LINE_ID</code></p>
@@ -61,6 +62,8 @@
 <tr><td><code>ORG_ID</code></td><td><a href="HR_OPERATING_UNITS.html"><code>HR_OPERATING_UNITS</code></a></td><td>matches ORGANIZATION_ID</td></tr>
 <tr><td><code>LINE_TYPE_ID</code></td><td><a href="PO_LINE_TYPES_TL.html"><code>PO_LINE_TYPES_TL</code></a></td><td>matches LINE_TYPE_ID</td></tr>
 </tbody></table>
+<h2 id="sorgular">Ready queries that use this table</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Open%20purchase%20orders">Open purchase orders</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/oracle-ebs-acik-satinalma-siparisleri.html">Oracle EBS: open purchase orders query</a></li></ul>
 <h2>Tables that refer to this table</h2>
 <p><a href="AP_INVOICE_LINES_ALL.html"><code>AP_INVOICE_LINES_ALL</code></a>, <a href="PO_LINE_LOCATIONS_ALL.html"><code>PO_LINE_LOCATIONS_ALL</code></a>, <a href="PO_DISTRIBUTIONS_ALL.html"><code>PO_DISTRIBUTIONS_ALL</code></a>, <a href="RCV_TRANSACTIONS.html"><code>RCV_TRANSACTIONS</code></a>, <a href="MTL_SUPPLY.html"><code>MTL_SUPPLY</code></a>, <a href="WIP_TRANSACTIONS.html"><code>WIP_TRANSACTIONS</code></a></p>
 <p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/en/modules/10-satinalma.md#po_lines_all">Open on GitHub</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>

@@ -17,6 +17,7 @@
 <nav><a href="../">Oracle E-Business Suite Table Guide</a> / <a href="../tablolar.html#m9">Purchasing (PO)</a></nav>
 <h1><code>RCV_TRANSACTIONS</code> table</h1>
 <p>Receiving transactions (receive, return, deliver). Part of the Purchasing (PO) module in the Oracle EBS database.</p>
+<p><a href="#sorgular">Ready queries that use this table: 1</a></p>
 <p class="not">Fields seen in queries, without a description: <code>CHILD_TRANSACTION_ID</code>, <code>RMA_REFERENCE</code></p>
 <p>Primary key: <code>TRANSACTION_ID</code></p>
 <h2>Fields</h2>
@@ -72,6 +73,8 @@
 <tr><td><code>CURRENCY_CODE</code></td><td><a href="FND_CURRENCIES.html"><code>FND_CURRENCIES</code></a></td><td>matches CURRENCY_CODE</td></tr>
 <tr><td><code>VENDOR_SITE_ID</code></td><td><a href="AP_SUPPLIER_SITES_ALL.html"><code>AP_SUPPLIER_SITES_ALL</code></a></td><td>matches VENDOR_SITE_ID</td></tr>
 </tbody></table>
+<h2 id="sorgular">Ready queries that use this table</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Purchasing%20performance">Purchasing performance</a></li></ul>
 <h2>Tables that refer to this table</h2>
 <p><a href="AP_INVOICE_DISTRIBUTIONS_ALL.html"><code>AP_INVOICE_DISTRIBUTIONS_ALL</code></a>, <a href="RCV_RECEIVING_SUB_LEDGER.html"><code>RCV_RECEIVING_SUB_LEDGER</code></a>, <a href="MTL_MATERIAL_TRANSACTIONS.html"><code>MTL_MATERIAL_TRANSACTIONS</code></a></p>
 <p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/en/modules/10-satinalma.md#rcv_transactions">Open on GitHub</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>

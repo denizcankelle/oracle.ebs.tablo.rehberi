@@ -17,6 +17,7 @@
 <nav><a href="../">Oracle E-Business Suite Table Guide</a> / <a href="../tablolar.html#m15">Manufacturing (WIP and BOM)</a></nav>
 <h1><code>WIP_DISCRETE_JOBS</code> table</h1>
 <p>Discrete jobs. Part of the Manufacturing (WIP and BOM) module in the Oracle EBS database.</p>
+<p><a href="#sorgular">Ready queries that use this table: 2</a></p>
 <p class="not">Fields seen in queries, without a description: <code>ACTIVITY_CAUSE</code>, <code>ACTIVITY_SOURCE</code>, <code>ACTIVITY_TYPE</code>, <code>ESTIMATION_STATUS</code>, <code>EST_SCRAP_ACCOUNT</code>, <code>ISSUE_ZERO_COST_FLAG</code>, <code>MAINTENANCE_OBJECT_SOURCE</code>, <code>NET_QUANTITY</code>, <code>SHUTDOWN_TYPE</code>, <code>WORK_ORDER_TYPE</code></p>
 <p>Primary key: <code>WIP_ENTITY_ID, ORGANIZATION_ID</code></p>
 <h2>Fields</h2>
@@ -78,6 +79,8 @@
 <tr><td><code>LINE_ID</code></td><td><a href="WIP_LINES.html"><code>WIP_LINES</code></a></td><td>matches LINE_ID</td></tr>
 <tr><td><code>COMPLETION_LOCATOR_ID</code></td><td><a href="MTL_ITEM_LOCATIONS.html"><code>MTL_ITEM_LOCATIONS</code></a></td><td>matches INVENTORY_LOCATION_ID</td></tr>
 </tbody></table>
+<h2 id="sorgular">Ready queries that use this table</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Open%20jobs">Open jobs</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/oracle-ebs-acik-is-emirleri.html">Oracle EBS: open work orders SQL query</a></li></ul>
 <p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/en/modules/16-uretim.md#wip_discrete_jobs">Open on GitHub</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
 <p>Table and field names were collected from public EBS queries; the descriptions were written for this guide. Types are estimates and field lists are not complete. Not official Oracle documentation. Oracle and E-Business Suite are trademarks of Oracle.</p>

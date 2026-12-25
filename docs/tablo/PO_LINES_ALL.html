@@ -17,6 +17,7 @@
 <nav><a href="../">Oracle E-Business Suite Tablo Rehberi</a> / <a href="../tablolar.html#m9">Satınalma (PO)</a></nav>
 <h1><code>PO_LINES_ALL</code> tablosu</h1>
 <p>Satınalma siparişi satırları. Oracle EBS veritabanında, Satınalma (PO) modülünde yer alır.</p>
+<p><a href="#sorgular">Bu tabloyu kullanan 2 hazır sorgu var</a></p>
 <p class="not">Bütün faaliyet birimlerini birlikte tutar: <code>ORG_ID</code> süzgeci yazın.</p>
 <p class="not">Sorgularda görülen, açıklaması yazılmayan alanlar: <code>CLOSED_BY</code>, <code>CLOSED_FLAG</code>, <code>CLOSED_REASON</code>, <code>MATCHING_BASIS</code>, <code>PRICE_BREAK_LOOKUP_CODE</code></p>
 <p>Birincil anahtar: <code>PO_LINE_ID</code></p>
@@ -61,6 +62,8 @@
 <tr><td><code>ORG_ID</code></td><td><a href="HR_OPERATING_UNITS.html"><code>HR_OPERATING_UNITS</code></a></td><td>ORGANIZATION_ID ile eşleşir</td></tr>
 <tr><td><code>LINE_TYPE_ID</code></td><td><a href="PO_LINE_TYPES_TL.html"><code>PO_LINE_TYPES_TL</code></a></td><td>LINE_TYPE_ID ile eşleşir</td></tr>
 </tbody></table>
+<h2 id="sorgular">Bu tabloyu kullanan hazır sorgular</h2>
+<ul><li><a href="../?g=sorgular&amp;q=A%C3%A7%C4%B1k%20sat%C4%B1nalma%20sipari%C5%9Fleri">Açık satınalma siparişleri</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/nasil/oracle-ebs-acik-satinalma-siparisleri.html">Oracle EBS açık satınalma siparişleri sorgusu</a></li></ul>
 <h2>Bu tabloya bağlanan tablolar</h2>
 <p><a href="AP_INVOICE_LINES_ALL.html"><code>AP_INVOICE_LINES_ALL</code></a>, <a href="PO_LINE_LOCATIONS_ALL.html"><code>PO_LINE_LOCATIONS_ALL</code></a>, <a href="PO_DISTRIBUTIONS_ALL.html"><code>PO_DISTRIBUTIONS_ALL</code></a>, <a href="RCV_TRANSACTIONS.html"><code>RCV_TRANSACTIONS</code></a>, <a href="MTL_SUPPLY.html"><code>MTL_SUPPLY</code></a>, <a href="WIP_TRANSACTIONS.html"><code>WIP_TRANSACTIONS</code></a></p>
 <p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/moduller/10-satinalma.md#po_lines_all">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>

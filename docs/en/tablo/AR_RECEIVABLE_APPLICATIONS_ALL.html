@@ -17,6 +17,7 @@
 <nav><a href="../">Oracle E-Business Suite Table Guide</a> / <a href="../tablolar.html#m4">Receivables (AR)</a></nav>
 <h1><code>AR_RECEIVABLE_APPLICATIONS_ALL</code> table</h1>
 <p>Applications of receipts and credit memos. Part of the Receivables (AR) module in the Oracle EBS database.</p>
+<p><a href="#sorgular">Ready queries that use this table: 1</a></p>
 <p class="not">Holds all operating units together: filter on <code>ORG_ID</code>.</p>
 <p class="not">Fields seen in queries, without a description: <code>ACCTD_EARNED_DISCOUNT_TAKEN</code>, <code>ACCTD_UNEARNED_DISCOUNT_TAKEN</code>, <code>APPLICATION_RULE</code>, <code>EARNED_DISCOUNT_CCID</code>, <code>EARNED_DISCOUNT_TAKEN</code>, <code>ON_ACCT_CUST_ID</code>, <code>TRANS_TO_RECEIPT_RATE</code>, <code>UNEARNED_DISCOUNT_CCID</code></p>
 <p>Primary key: <code>RECEIVABLE_APPLICATION_ID</code></p>
@@ -61,6 +62,8 @@
 <tr><td><code>CODE_COMBINATION_ID</code></td><td><a href="GL_CODE_COMBINATIONS.html"><code>GL_CODE_COMBINATIONS</code></a></td><td>matches CODE_COMBINATION_ID</td></tr>
 <tr><td><code>SET_OF_BOOKS_ID</code></td><td><a href="GL_LEDGERS.html"><code>GL_LEDGERS</code></a></td><td>matches LEDGER_ID</td></tr>
 </tbody></table>
+<h2 id="sorgular">Ready queries that use this table</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Unapplied%20receipts">Unapplied receipts</a></li></ul>
 <p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/en/modules/05-alacaklar.md#ar_receivable_applications_all">Open on GitHub</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>
 <p>Table and field names were collected from public EBS queries; the descriptions were written for this guide. Types are estimates and field lists are not complete. Not official Oracle documentation. Oracle and E-Business Suite are trademarks of Oracle.</p>

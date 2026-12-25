@@ -17,6 +17,7 @@
 <nav><a href="../">Oracle E-Business Suite Table Guide</a> / <a href="../tablolar.html#m13">Inventory Transactions (INV)</a></nav>
 <h1><code>MTL_MATERIAL_TRANSACTIONS</code> table</h1>
 <p>Material transactions. Part of the Inventory Transactions (INV) module in the Oracle EBS database.</p>
+<p><a href="#sorgular">Ready queries that use this table: 4</a></p>
 <p class="not">Fields seen in queries, without a description: <code>OWNING_TP_TYPE</code>, <code>PLANNING_ORGANIZATION_ID</code>, <code>SECONDARY_UOM_CODE</code>, <code>STOCK_IN_12M</code>, <code>STOCK_IN_24M</code>, <code>STOCK_IN_36M</code>, <code>STOCK_IN_3M</code>, <code>STOCK_IN_6M</code>, <code>STOCK_MVMT_12M</code>, <code>STOCK_MVMT_24M</code>, <code>STOCK_MVMT_36M</code>, <code>STOCK_MVMT_3M</code>, <code>STOCK_MVMT_6M</code>, <code>STOCK_OUT_12M</code>, <code>STOCK_OUT_24M</code>, <code>STOCK_OUT_36M</code>, <code>STOCK_OUT_3M</code>, <code>STOCK_OUT_6M</code>, <code>TO_PROJECT_ID</code>, <code>TO_TASK_ID</code></p>
 <p>Primary key: <code>TRANSACTION_ID</code></p>
 <h2>Fields</h2>
@@ -100,6 +101,8 @@
 <tr><td><code>CURRENCY_CODE</code></td><td><a href="FND_CURRENCIES.html"><code>FND_CURRENCIES</code></a></td><td>matches CURRENCY_CODE</td></tr>
 <tr><td><code>LPN_ID</code></td><td><a href="WMS_LICENSE_PLATE_NUMBERS.html"><code>WMS_LICENSE_PLATE_NUMBERS</code></a></td><td>matches LPN_ID</td></tr>
 </tbody></table>
+<h2 id="sorgular">Ready queries that use this table</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Slow%20moving%20stock">Slow-moving stock</a></li><li><a href="../?g=sorgular&amp;q=Item%20profitability">Item profitability</a></li><li><a href="../?g=sorgular&amp;q=Inventory%20turnover">Inventory turnover</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/oracle-ebs-hareketsiz-stok.html">Oracle EBS: slow-moving stock SQL query</a></li></ul>
 <h2>Tables that refer to this table</h2>
 <p><a href="MTL_TRANSACTION_ACCOUNTS.html"><code>MTL_TRANSACTION_ACCOUNTS</code></a>, <a href="MTL_TRANSACTION_LOT_NUMBERS.html"><code>MTL_TRANSACTION_LOT_NUMBERS</code></a>, <a href="MTL_UNIT_TRANSACTIONS.html"><code>MTL_UNIT_TRANSACTIONS</code></a>, <a href="MTL_CST_ACTUAL_COST_DETAILS.html"><code>MTL_CST_ACTUAL_COST_DETAILS</code></a></p>
 <p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/en/modules/14-stok-hareket.md#mtl_material_transactions">Open on GitHub</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>

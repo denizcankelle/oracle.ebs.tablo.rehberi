@@ -17,6 +17,7 @@
 <nav><a href="../">Oracle E-Business Suite Tablo Rehberi</a> / <a href="../tablolar.html#m4">Alacaklar (AR)</a></nav>
 <h1><code>AR_RECEIVABLE_APPLICATIONS_ALL</code> tablosu</h1>
 <p>Tahsilat ve dekontların faturalara uygulanması. Oracle EBS veritabanında, Alacaklar (AR) modülünde yer alır.</p>
+<p><a href="#sorgular">Bu tabloyu kullanan 1 hazır sorgu var</a></p>
 <p class="not">Bütün faaliyet birimlerini birlikte tutar: <code>ORG_ID</code> süzgeci yazın.</p>
 <p class="not">Sorgularda görülen, açıklaması yazılmayan alanlar: <code>ACCTD_EARNED_DISCOUNT_TAKEN</code>, <code>ACCTD_UNEARNED_DISCOUNT_TAKEN</code>, <code>APPLICATION_RULE</code>, <code>EARNED_DISCOUNT_CCID</code>, <code>EARNED_DISCOUNT_TAKEN</code>, <code>ON_ACCT_CUST_ID</code>, <code>TRANS_TO_RECEIPT_RATE</code>, <code>UNEARNED_DISCOUNT_CCID</code></p>
 <p>Birincil anahtar: <code>RECEIVABLE_APPLICATION_ID</code></p>
@@ -61,6 +62,8 @@
 <tr><td><code>CODE_COMBINATION_ID</code></td><td><a href="GL_CODE_COMBINATIONS.html"><code>GL_CODE_COMBINATIONS</code></a></td><td>CODE_COMBINATION_ID ile eşleşir</td></tr>
 <tr><td><code>SET_OF_BOOKS_ID</code></td><td><a href="GL_LEDGERS.html"><code>GL_LEDGERS</code></a></td><td>LEDGER_ID ile eşleşir</td></tr>
 </tbody></table>
+<h2 id="sorgular">Bu tabloyu kullanan hazır sorgular</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Uygulanmam%C4%B1%C5%9F%20tahsilatlar">Uygulanmamış tahsilatlar</a></li></ul>
 <p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/moduller/05-alacaklar.md#ar_receivable_applications_all">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>Tablo ve alan adları herkese açık EBS sorgularından derlendi, açıklamalar bu rehber için yazıldı. Tipler tahminidir, alan listeleri eksiksiz değildir. Oracle'ın resmî dokümanı değildir. Oracle ve E-Business Suite, Oracle'ın markalarıdır.</p>

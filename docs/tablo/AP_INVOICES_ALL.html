@@ -17,6 +17,7 @@
 <nav><a href="../">Oracle E-Business Suite Tablo Rehberi</a> / <a href="../tablolar.html#m2">Borçlar (AP)</a></nav>
 <h1><code>AP_INVOICES_ALL</code> tablosu</h1>
 <p>Tedarikçi faturası başlıkları. Oracle EBS veritabanında, Borçlar (AP) modülünde yer alır.</p>
+<p><a href="#sorgular">Bu tabloyu kullanan 3 hazır sorgu var</a></p>
 <p class="not">Bütün faaliyet birimlerini birlikte tutar: <code>ORG_ID</code> süzgeci yazın.</p>
 <p class="not">Sorgularda görülen, açıklaması yazılmayan alanlar: <code>DISCOUNT_AMOUNT_TAKEN</code>, <code>DISPUTE_REASON</code>, <code>INVOICE_RECEIVED_DATE</code>, <code>ORIGINAL_INVOICE_AMOUNT</code>, <code>PAYMENT_CROSS_RATE_TYPE</code>, <code>PAY_CURR_INVOICE_AMOUNT</code>, <code>RECURRING_PAYMENT_ID</code>, <code>TEMP_CANCELLED_AMOUNT</code>, <code>VALIDATED_TAX_AMOUNT</code></p>
 <p>Birincil anahtar: <code>INVOICE_ID</code></p>
@@ -87,6 +88,8 @@
 <tr><td><code>BATCH_ID</code></td><td><a href="AP_BATCHES_ALL.html"><code>AP_BATCHES_ALL</code></a></td><td>BATCH_ID ile eşleşir</td></tr>
 <tr><td><code>PARTY_SITE_ID</code></td><td><a href="HZ_PARTY_SITES.html"><code>HZ_PARTY_SITES</code></a></td><td>PARTY_SITE_ID ile eşleşir</td></tr>
 </tbody></table>
+<h2 id="sorgular">Bu tabloyu kullanan hazır sorgular</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Tedarik%C3%A7i%20a%C3%A7%C4%B1k%20faturalar%C4%B1">Tedarikçi açık faturaları</a></li><li><a href="../?g=sorgular&amp;q=Tedarik%C3%A7i%20%C3%B6demeleri">Tedarikçi ödemeleri</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/nasil/oracle-ebs-tedarikci-odemeleri.html">Oracle EBS tedarikçi ödemeleri SQL sorgusu</a></li></ul>
 <h2>Bu tabloya bağlanan tablolar</h2>
 <p><a href="AP_INVOICE_LINES_ALL.html"><code>AP_INVOICE_LINES_ALL</code></a>, <a href="AP_INVOICE_DISTRIBUTIONS_ALL.html"><code>AP_INVOICE_DISTRIBUTIONS_ALL</code></a>, <a href="AP_PAYMENT_SCHEDULES_ALL.html"><code>AP_PAYMENT_SCHEDULES_ALL</code></a>, <a href="AP_INVOICE_PAYMENTS_ALL.html"><code>AP_INVOICE_PAYMENTS_ALL</code></a>, <a href="AP_HOLDS_ALL.html"><code>AP_HOLDS_ALL</code></a>, <a href="AP_PREPAY_HISTORY_ALL.html"><code>AP_PREPAY_HISTORY_ALL</code></a>, <a href="AP_INV_APRVL_HIST_ALL.html"><code>AP_INV_APRVL_HIST_ALL</code></a>, <a href="AP_SELECTED_INVOICES_ALL.html"><code>AP_SELECTED_INVOICES_ALL</code></a></p>
 <p><a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/blob/main/moduller/03-borclar.md#ap_invoices_all">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/oracle.ebs.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
