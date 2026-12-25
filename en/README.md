@@ -50,6 +50,8 @@ Oracle Fusion Cloud ERP is a different product. Some table names look alike, but
 
 Search across all programs and table equivalents: [ERP Table Guide](https://denizcankelle.github.io/erp.tablo.rehberi/en/)
 
+AI tools such as Claude can read table and field names straight from this guide: [AI connection (MCP)](https://github.com/denizcankelle/erp.tablo.rehberi/blob/main/mcp/README.md#english)
+
 ## Reading notes
 
 - **`*` mark:** the field was seen in at most one of the queries examined or was written from general knowledge. Fields without the mark are used in at least two query files.
